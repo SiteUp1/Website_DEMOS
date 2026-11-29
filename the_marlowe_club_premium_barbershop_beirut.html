@@ -1,0 +1,2256 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- Primary SEO Meta Tags -->
+  <title>The Marlowe Club | Luxury Barbershop in Hamra, Beirut</title>
+  <meta name="title" content="The Marlowe Club | Luxury Barbershop in Hamra, Beirut" />
+  <meta name="description" content="More Than a Haircut. It's an Experience. Beirut's premier men's grooming sanctuary in Hamra offering precision skin fades, classic haircuts, hot towel shaves, and beard sculpting. Book online in under 60 seconds." />
+  <meta name="keywords" content="Barbershop Beirut, Hamra Barber, Mens Grooming Lebanon, Skin Fade Beirut, Hot Towel Shave Beirut, The Marlowe Club Beirut, حلاق رجالي الحمرا بيروت" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0A0A0A" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="business.business" />
+  <meta property="og:title" content="The Marlowe Club | Premium Barbershop in Hamra, Beirut" />
+  <meta property="og:description" content="More Than a Haircut. It's an Experience. Precision fades, hot towel shaves, and master grooming in Hamra, Beirut." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1200&q=80" />
+  <meta property="business:contact_data:locality" content="Beirut" />
+  <meta property="business:contact_data:country_name" content="Lebanon" />
+
+  <!-- Structured Data (JSON-LD LocalBusiness / HairSalon) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "The Marlowe Club",
+    "alternateName": "ذا مارلو كلوب",
+    "description": "More Than a Haircut. It's an Experience. A modern, masculine, premium barbershop in Hamra, Beirut.",
+    "image": "https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1200&q=80",
+    "telephone": "+961-70-456-789",
+    "email": "bookings@marloweclub.example",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Hamra Main Street",
+      "addressLocality": "Beirut",
+      "addressCountry": "LB"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 33.8963,
+      "longitude": 35.4823
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "09:00",
+        "closes": "21:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "10:00",
+        "closes": "18:00"
+      }
+    ],
+    "sameAs": [
+      "https://instagram.com/marloweclub"
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans (EN) + Amiri & Cairo (AR) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0A0A0A',
+            charcoal: '#141414',
+            slateDark: '#1C1C1C',
+            gold: {
+              DEFAULT: '#D4AF37',
+              light: '#F3E5AB',
+              dark: '#AA8A24',
+              muted: 'rgba(212, 175, 55, 0.14)'
+            }
+          },
+          fontFamily: {
+            serifEn: ['"Playfair Display"', 'Georgia', 'serif'],
+            sansEn: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            serifAr: ['"Amiri"', 'serif'],
+            sansAr: ['"Cairo"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Minimal Custom Utilities for Scrollbar, Gold Shimmer & Reveal Animations -->
+  <style>
+    :root {
+      --bg-obsidian: #0A0A0A;
+      --gold: #D4AF37;
+    }
+
+    body {
+      background-color: #0A0A0A;
+      color: #F5F5F4;
+      overflow-x: hidden;
+    }
+
+    html[lang="en"] body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+    html[lang="en"] .font-display {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    html[lang="ar"] body {
+      font-family: 'Cairo', system-ui, sans-serif;
+    }
+    html[lang="ar"] .font-display {
+      font-family: 'Amiri', serif;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0A0A0A;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #27272A;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #D4AF37;
+    }
+
+    /* Gold Shimmer Text & Button Accent */
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 50%, #AA8A24 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .gold-btn {
+      background: linear-gradient(135deg, #E2C15A 0%, #D4AF37 55%, #B69226 100%);
+      color: #0A0A0A;
+      transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .gold-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 28px -6px rgba(212, 175, 55, 0.45);
+      filter: brightness(1.06);
+    }
+    .gold-btn:active {
+      transform: translateY(0);
+    }
+
+    /* Intersection Reveal */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-item.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Page Transition */
+    .view-panel {
+      animation: fadeSlideIn 0.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes fadeSlideIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Hide scrollbar for horizontal date strip */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-obsidian text-stone-100 antialiased selection:bg-gold selection:text-obsidian">
+
+  <!-- TOP UTILITY & STATUS BAR -->
+  <div class="bg-charcoal border-b border-white/10 text-xs text-stone-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-4">
+        <span class="inline-flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span data-i18n="top_location">Hamra, Beirut, Lebanon</span>
+        </span>
+        <span class="hidden sm:inline text-white/20">|</span>
+        <span class="hidden sm:inline text-stone-400" data-i18n="top_hours">Mon–Sat: 9 AM – 9 PM • Sun: 10 AM – 6 PM</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <!-- Quick Booking Lookup -->
+        <button onclick="openMyBookingsModal()" class="text-stone-300 hover:text-gold transition-colors inline-flex items-center gap-1 font-medium">
+          <svg class="w-3.5 h-3.5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+          <span data-i18n="my_bookings_btn">My Bookings</span>
+          <span id="bookingCountBadge" class="bg-gold/20 text-gold px-1.5 py-0.2 rounded-full text-[10px] font-bold">0</span>
+        </button>
+
+        <span class="text-white/20">|</span>
+
+        <!-- Owner / Portfolio Demo Quick-Edit Trigger -->
+        <button onclick="openPriceManagerModal()" class="text-stone-400 hover:text-gold transition-colors inline-flex items-center gap-1" title="Manage Services & Prices">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>
+          <span class="hidden md:inline" data-i18n="admin_demo_btn">Price Manager</span>
+        </button>
+
+        <span class="text-white/20">|</span>
+
+        <!-- Language Switcher (EN / AR) -->
+        <button onclick="toggleLanguage()" id="langToggleBtn" class="px-2.5 py-1 rounded-full bg-white/5 hover:bg-gold/20 border border-white/10 hover:border-gold/40 text-gold font-semibold transition-all">
+          العربية
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN STICKY NAVIGATION HEADER -->
+  <header class="sticky top-0 z-40 bg-obsidian/90 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo -->
+        <a href="#home" onclick="navigateTo('home'); return false;" class="flex items-center gap-3 group">
+          <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-gold/25 to-charcoal border border-gold/40 flex items-center justify-center shadow-lg group-hover:border-gold transition-colors">
+            <!-- Custom Barber Scissors & Crown Emblem SVG -->
+            <svg class="w-6 h-6 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 7l3 3 5-5 5 5 3-3v10H4V7z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 19h16" />
+            </svg>
+          </div>
+          <div>
+            <span class="font-display text-lg sm:text-xl font-bold tracking-wide text-white block leading-none" data-i18n="brand_name">The Marlowe Club</span>
+            <span class="text-[11px] uppercase tracking-[0.22em] text-gold mt-1 block" data-i18n="brand_sub">Beirut • Est. Hamra</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium">
+          <button onclick="navigateTo('home')" data-nav="home" class="nav-link text-gold transition-colors py-2" data-i18n="nav_home">Home</button>
+          <button onclick="navigateTo('about')" data-nav="about" class="nav-link text-stone-300 hover:text-gold transition-colors py-2" data-i18n="nav_about">About Us</button>
+          <button onclick="navigateTo('services')" data-nav="services" class="nav-link text-stone-300 hover:text-gold transition-colors py-2" data-i18n="nav_services">Services & Pricing</button>
+          <button onclick="navigateTo('barbers')" data-nav="barbers" class="nav-link text-stone-300 hover:text-gold transition-colors py-2" data-i18n="nav_barbers">Our Barbers</button>
+          <button onclick="navigateTo('gallery')" data-nav="gallery" class="nav-link text-stone-300 hover:text-gold transition-colors py-2" data-i18n="nav_gallery">Gallery</button>
+          <button onclick="navigateTo('contact')" data-nav="contact" class="nav-link text-stone-300 hover:text-gold transition-colors py-2" data-i18n="nav_contact">Contact</button>
+        </nav>
+
+        <!-- Primary CTA + Mobile Menu Toggle -->
+        <div class="flex items-center gap-3">
+          <button onclick="navigateTo('booking')" class="gold-btn px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold tracking-wide shadow-md inline-flex items-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+            <span data-i18n="nav_book">Book Now</span>
+          </button>
+
+          <button onclick="toggleMobileMenu()" aria-label="Open Navigation Menu" class="lg:hidden p-2.5 rounded-xl bg-charcoal border border-white/10 text-stone-200 hover:text-gold hover:border-gold/40">
+            <svg id="mobileMenuIcon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenuDrawer" class="hidden lg:hidden bg-charcoal border-t border-white/10 px-4 pt-3 pb-6 space-y-2">
+      <button onclick="navigateTo('home'); toggleMobileMenu();" data-nav="home" class="mobile-nav-link block w-full text-start px-4 py-3 rounded-xl text-gold bg-white/5 font-semibold" data-i18n="nav_home">Home</button>
+      <button onclick="navigateTo('about'); toggleMobileMenu();" data-nav="about" class="mobile-nav-link block w-full text-start px-4 py-3 rounded-xl text-stone-200 hover:bg-white/5" data-i18n="nav_about">About Us</button>
+      <button onclick="navigateTo('services'); toggleMobileMenu();" data-nav="services" class="mobile-nav-link block w-full text-start px-4 py-3 rounded-xl text-stone-200 hover:bg-white/5" data-i18n="nav_services">Services & Pricing</button>
+      <button onclick="navigateTo('barbers'); toggleMobileMenu();" data-nav="barbers" class="mobile-nav-link block w-full text-start px-4 py-3 rounded-xl text-stone-200 hover:bg-white/5" data-i18n="nav_barbers">Our Barbers</button>
+      <button onclick="navigateTo('gallery'); toggleMobileMenu();" data-nav="gallery" class="mobile-nav-link block w-full text-start px-4 py-3 rounded-xl text-stone-200 hover:bg-white/5" data-i18n="nav_gallery">Gallery</button>
+      <button onclick="navigateTo('contact'); toggleMobileMenu();" data-nav="contact" class="mobile-nav-link block w-full text-start px-4 py-3 rounded-xl text-stone-200 hover:bg-white/5" data-i18n="nav_contact">Contact</button>
+      <div class="pt-2 border-t border-white/10 flex items-center justify-between px-2">
+        <a href="tel:+96170456789" class="text-xs text-stone-300 hover:text-gold py-2">+961 70 456 789</a>
+        <a href="https://wa.me/96170456789" target="_blank" rel="noopener" class="text-xs text-emerald-400 font-semibold py-2">WhatsApp Direct →</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN DYNAMIC SPA CONTENT CONTAINER -->
+  <main id="appMain" class="min-h-[75vh]">
+    <!-- Views are rendered dynamically via JS for instant routing, bilingual reactivity, and live state updates -->
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-charcoal border-t border-white/10 mt-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <!-- Brand Col -->
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-gold/15 border border-gold/40 flex items-center justify-center">
+              <svg class="w-5 h-5 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 7l3 3 5-5 5 5 3-3v10H4V7z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 19h16" />
+              </svg>
+            </div>
+            <span class="font-display text-xl font-bold text-white" data-i18n="brand_name">The Marlowe Club</span>
+          </div>
+          <p class="text-sm text-stone-400 leading-relaxed" data-i18n="footer_desc">
+            More Than a Haircut. It's an Experience. Hamra's premier grooming destination crafted for modern gentlemen aged 16–45.
+          </p>
+          <div class="flex items-center gap-3 pt-1">
+            <a href="https://instagram.com/marloweclub" target="_blank" rel="noopener" aria-label="Instagram" class="w-10 h-10 rounded-xl bg-white/5 hover:bg-gold hover:text-obsidian border border-white/10 flex items-center justify-center text-stone-300 transition-all">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="https://wa.me/96170456789" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-10 h-10 rounded-xl bg-white/5 hover:bg-emerald-500 hover:text-white border border-white/10 flex items-center justify-center text-stone-300 transition-all">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Navigation -->
+        <div>
+          <h4 class="font-display text-white font-semibold mb-4" data-i18n="footer_links_title">Navigation</h4>
+          <ul class="space-y-2.5 text-sm text-stone-400">
+            <li><button onclick="navigateTo('home')" class="hover:text-gold transition-colors" data-i18n="nav_home">Home</button></li>
+            <li><button onclick="navigateTo('about')" class="hover:text-gold transition-colors" data-i18n="nav_about">About Us</button></li>
+            <li><button onclick="navigateTo('services')" class="hover:text-gold transition-colors" data-i18n="nav_services">Services & Pricing</button></li>
+            <li><button onclick="navigateTo('barbers')" class="hover:text-gold transition-colors" data-i18n="nav_barbers">Our Barbers</button></li>
+            <li><button onclick="navigateTo('gallery')" class="hover:text-gold transition-colors" data-i18n="nav_gallery">Gallery</button></li>
+            <li><button onclick="navigateTo('booking')" class="text-gold font-medium hover:underline" data-i18n="nav_book">Book an Appointment</button></li>
+          </ul>
+        </div>
+
+        <!-- Opening Hours -->
+        <div>
+          <h4 class="font-display text-white font-semibold mb-4" data-i18n="hours_title">Opening Hours</h4>
+          <ul class="space-y-2.5 text-sm text-stone-400">
+            <li class="flex justify-between border-b border-white/5 pb-2">
+              <span data-i18n="mon_sat">Monday – Saturday</span>
+              <span class="text-white font-medium">9 AM – 9 PM</span>
+            </li>
+            <li class="flex justify-between border-b border-white/5 pb-2">
+              <span data-i18n="sunday">Sunday</span>
+              <span class="text-gold font-medium">10 AM – 6 PM</span>
+            </li>
+            <li class="pt-1 text-xs text-stone-500" data-i18n="walkins_note">Walk-ins welcome subject to availability. Online booking recommended.</li>
+          </ul>
+        </div>
+
+        <!-- Contact Details -->
+        <div>
+          <h4 class="font-display text-white font-semibold mb-4" data-i18n="footer_contact_title">Visit Us in Beirut</h4>
+          <ul class="space-y-3 text-sm text-stone-400">
+            <li class="flex items-start gap-2.5">
+              <svg class="w-4 h-4 text-gold shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              <span data-i18n="address_val">Hamra, Beirut, Lebanon</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <svg class="w-4 h-4 text-gold shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              <a href="tel:+96170456789" dir="ltr" class="hover:text-gold transition-colors">+961 70 456 789</a>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <svg class="w-4 h-4 text-gold shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              <a href="mailto:bookings@marloweclub.example" class="hover:text-gold transition-colors break-all">bookings@marloweclub.example</a>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <span class="text-gold font-bold text-xs">@</span>
+              <a href="https://instagram.com/marloweclub" target="_blank" rel="noopener" class="hover:text-gold transition-colors">@marloweclub</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-white/10 mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-500">
+        <p>© 2026 <span data-i18n="brand_name">The Marlowe Club</span> — Hamra, Beirut. <span data-i18n="rights">All rights reserved.</span></p>
+        <p class="text-stone-500">Bilingual Portfolio Edition • EN / AR</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP & QUICK BOOKING BAR -->
+  <div class="fixed bottom-5 end-5 z-40 flex flex-col items-end gap-3">
+    <a href="https://wa.me/96170456789?text=Hello%20The%20Marlowe%20Club%20Beirut!%20I'd%20like%20to%20inquire%20about%20an%20appointment." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="group flex items-center gap-2.5 bg-emerald-600 hover:bg-emerald-500 text-white px-4 py-3 rounded-full shadow-xl shadow-black/50 transition-all hover:scale-105">
+      <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+      <span class="text-xs font-bold tracking-wide hidden sm:inline" data-i18n="wa_float">WhatsApp</span>
+    </a>
+  </div>
+
+  <!-- TOAST NOTIFICATION BANNER (Replaces alert() completely) -->
+  <div id="toastBanner" class="fixed top-24 end-5 z-50 max-w-sm w-full pointer-events-none opacity-0 translate-y-[-12px] transition-all duration-300">
+    <div class="bg-charcoal border border-gold/50 rounded-2xl p-4 shadow-2xl flex items-start gap-3">
+      <div class="w-8 h-8 rounded-full bg-gold/20 text-gold flex items-center justify-center shrink-0 mt-0.5">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+      </div>
+      <div class="flex-1">
+        <p id="toastTitle" class="text-sm font-bold text-white">Notification</p>
+        <p id="toastMsg" class="text-xs text-stone-300 mt-0.5"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 1: LIGHTBOX GALLERY VIEWER -->
+  <div id="lightboxModal" class="fixed inset-0 z-50 hidden bg-black/95 backdrop-blur-md flex items-center justify-center p-4" onclick="closeLightbox(event)">
+    <div class="relative max-w-4xl w-full bg-charcoal border border-white/15 rounded-2xl overflow-hidden shadow-2xl" onclick="event.stopPropagation()">
+      <button onclick="closeLightbox()" class="absolute top-4 end-4 z-10 w-10 h-10 rounded-full bg-black/70 text-white hover:bg-gold hover:text-obsidian flex items-center justify-center transition-colors">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+      <img id="lightboxImg" src="" alt="Gallery Preview" class="w-full max-h-[72vh] object-cover" />
+      <div class="p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-charcoal">
+        <div>
+          <span id="lightboxCat" class="text-xs uppercase tracking-widest text-gold font-semibold"></span>
+          <h3 id="lightboxTitle" class="font-display text-xl text-white font-bold mt-0.5"></h3>
+        </div>
+        <button onclick="closeLightbox(); navigateTo('booking');" class="gold-btn px-5 py-2.5 rounded-xl text-xs font-bold shrink-0" data-i18n="book_this_look">Book This Look</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: MY BOOKINGS & ANTI-DOUBLE-BOOKING INSPECTOR -->
+  <div id="myBookingsModal" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeMyBookingsModal(event)">
+    <div class="bg-charcoal border border-white/15 rounded-2xl max-w-xl w-full max-h-[85vh] overflow-y-auto p-6 shadow-2xl" onclick="event.stopPropagation()">
+      <div class="flex items-center justify-between border-b border-white/10 pb-4">
+        <div>
+          <h3 class="font-display text-xl font-bold text-white" data-i18n="my_bookings_title">Confirmed Appointments</h3>
+          <p class="text-xs text-stone-400 mt-0.5" data-i18n="my_bookings_sub">Locked time slots are automatically protected against double bookings.</p>
+        </div>
+        <button onclick="closeMyBookingsModal()" class="p-2 rounded-xl bg-white/5 hover:bg-white/10 text-stone-300">✕</button>
+      </div>
+      <div id="myBookingsList" class="py-4 space-y-3"></div>
+      <div class="pt-3 border-t border-white/10 flex justify-between items-center">
+        <button onclick="navigateTo('booking'); closeMyBookingsModal();" class="gold-btn px-4 py-2 rounded-xl text-xs font-bold" data-i18n="new_booking_btn">+ New Appointment</button>
+        <button onclick="closeMyBookingsModal()" class="px-4 py-2 rounded-xl bg-white/5 text-xs text-stone-300 hover:text-white" data-i18n="close_btn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 3: OWNER / PORTFOLIO LIVE SERVICE & PRICE MANAGER -->
+  <div id="priceManagerModal" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-sm flex items-center justify-center p-4" onclick="closePriceManagerModal(event)">
+    <div class="bg-charcoal border border-gold/30 rounded-2xl max-w-2xl w-full max-h-[88vh] overflow-y-auto p-6 shadow-2xl" onclick="event.stopPropagation()">
+      <div class="flex items-center justify-between border-b border-white/10 pb-4">
+        <div>
+          <span class="text-[11px] uppercase tracking-widest text-gold font-bold">Owner Control Panel</span>
+          <h3 class="font-display text-xl font-bold text-white" data-i18n="price_mgr_title">Service & Price Manager</h3>
+          <p class="text-xs text-stone-400 mt-0.5" data-i18n="price_mgr_sub">Update prices or durations below—changes apply immediately across the website and booking engine.</p>
+        </div>
+        <button onclick="closePriceManagerModal()" class="p-2 rounded-xl bg-white/5 hover:bg-white/10 text-stone-300">✕</button>
+      </div>
+      <div id="priceManagerList" class="py-4 space-y-3"></div>
+      <div class="pt-4 border-t border-white/10 flex flex-wrap justify-between items-center gap-3">
+        <button onclick="resetDefaultServices()" class="px-4 py-2 rounded-xl bg-white/5 hover:bg-white/10 text-xs text-stone-300" data-i18n="reset_prices_btn">Reset Default Prices</button>
+        <button onclick="closePriceManagerModal(); showToast('Saved', 'Service menu & booking engine updated.');" class="gold-btn px-5 py-2.5 rounded-xl text-xs font-bold" data-i18n="done_btn">Done & Apply</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- COMPLETE APPLICATION LOGIC, BILINGUAL DICTIONARY, DATA & BOOKING ENGINE -->
+  <script>
+    // =========================================================================
+    // 1. BILINGUAL DICTIONARY (ENGLISH & ARABIC RTL)
+    // =========================================================================
+    const I18N = {
+      en: {
+        brand_name: "The Marlowe Club",
+        brand_sub: "Beirut • Est. Hamra",
+        top_location: "Hamra, Beirut, Lebanon",
+        top_hours: "Mon–Sat: 9 AM – 9 PM • Sun: 10 AM – 6 PM",
+        my_bookings_btn: "My Bookings",
+        admin_demo_btn: "Price Manager",
+        nav_home: "Home",
+        nav_about: "About Us",
+        nav_services: "Services & Pricing",
+        nav_barbers: "Our Barbers",
+        nav_gallery: "Gallery",
+        nav_contact: "Contact",
+        nav_book: "Book Now",
+        wa_float: "WhatsApp",
+        hero_badge: "HAMRA'S PREMIER GROOMING SANCTUARY",
+        hero_tagline: "More Than a Haircut. It's an Experience.",
+        hero_desc: "Precision skin fades, classic scissor work, aromatic hot towel shaves, and Levantine hospitality crafted for the modern gentleman in Beirut.",
+        cta_book: "Book an Appointment",
+        cta_services: "View Services",
+        trust_rating: "4.9★ Rated (420+ Beirut Clients)",
+        trust_speed: "Book in Under 60 Seconds",
+        trust_hygiene: "Hospital-Grade Sterilization",
+        intro_eyebrow: "THE MARLOWE STANDARD",
+        intro_title: "Where Beirut Heritage Meets Modern Precision",
+        intro_body: "Located in the vibrant heart of Hamra, The Marlowe Club was built for men aged 16 to 45 who refuse to settle for an ordinary cut. Step into an atmosphere of dark charcoal, warm brushed gold, complimentary specialty espresso, and master craftsmanship.",
+        popular_eyebrow: "SIGNATURE MENU",
+        popular_title: "Most Requested Services",
+        popular_sub: "Transparent pricing, zero rushed appointments, and tailored consultations with every visit.",
+        view_all_services: "Explore Full Menu & Prices →",
+        book_this: "Book This",
+        barbers_eyebrow: "MASTER CRAFTSMEN",
+        barbers_title: "Meet Our Barbers",
+        barbers_sub: "Decades of combined experience in fades, classic tailoring, and straight-razor artistry.",
+        meet_all_barbers: "View All Barber Profiles →",
+        book_with: "Book with",
+        years_exp: "Years Exp.",
+        reviews_eyebrow: "CLIENT TESTIMONIALS",
+        reviews_title: "Trusted by Beirut's Sharpest Gentlemen",
+        leave_review_btn: "+ Write a Review",
+        hours_title: "Opening Hours",
+        mon_sat: "Monday – Saturday",
+        sunday: "Sunday",
+        walkins_note: "Walk-ins welcome subject to availability. Online booking recommended.",
+        footer_desc: "More Than a Haircut. It's an Experience. Hamra's premier grooming destination crafted for modern gentlemen aged 16–45.",
+        footer_links_title: "Navigation",
+        footer_contact_title: "Visit Us in Beirut",
+        address_val: "Hamra, Beirut, Lebanon",
+        rights: "All rights reserved.",
+        about_eyebrow: "OUR HERITAGE & CRAFT",
+        about_title: "Crafted for Men Who Value Detail",
+        story_title: "Our Story",
+        story_p1: "Founded in Hamra, Beirut, The Marlowe Club began with a clear vision: to elevate men's grooming from a routine errand into a restorative ritual. Blending timeless Mediterranean barbering traditions with contemporary London and New York fade techniques, our chairs have become a sanctuary for students, creatives, entrepreneurs, and executives.",
+        story_p2: "Every detail—from our custom ergonomic Italian barber chairs and acoustic playlist to eucalyptus-infused steamed towels—is designed so you leave looking sharp and feeling recharged.",
+        phil_title: "Our Philosophy",
+        phil_1_t: "Unrushed Precision",
+        phil_1_d: "Every appointment includes a personal face-shape and hair-texture consultation before a single blade touches your hair.",
+        phil_2_t: "Hygiene First",
+        phil_2_d: "Fresh single-use blades, UV-sterilized tools, and sanitized stations for every single client without exception.",
+        phil_3_t: "Beirut Hospitality",
+        phil_3_d: "Enjoy a complimentary double espresso or chilled refreshment while relaxing in our lounge.",
+        exp_badge_1: "12+ Years",
+        exp_badge_1_s: "Combined Craftsmanship",
+        exp_badge_2: "4,800+",
+        exp_badge_2_s: "Sharp Haircuts Delivered",
+        exp_badge_3: "99.2%",
+        exp_badge_3_s: "Repeat Client Satisfaction",
+        services_eyebrow: "TRANSPARENT GROOMING MENU",
+        services_title: "Services & Pricing",
+        services_sub: "Select any service to immediately lock in your appointment in under 60 seconds.",
+        filter_all: "All Services",
+        filter_hair: "Haircuts & Styling",
+        filter_beard: "Beard & Shave",
+        filter_packages: "VIP Packages",
+        mins: "mins",
+        booking_eyebrow: "FAST 60-SECOND RESERVATION",
+        booking_title: "Book Your Appointment",
+        booking_sub: "Real-time slot protection prevents double bookings. Instant confirmation via Email & WhatsApp.",
+        step_1: "1. Choose Service",
+        step_2: "2. Select Barber",
+        step_3: "3. Date & Available Time",
+        step_4: "4. Your Details",
+        any_barber: "First Available Master Barber",
+        any_barber_sub: "Fastest slot with any of our 4 specialists",
+        select_date_lbl: "Select Date",
+        select_time_lbl: "Available Time Slots",
+        slot_booked: "Booked",
+        slot_available: "Available",
+        full_name_lbl: "Full Name *",
+        full_name_ph: "e.g. Kareem Abi Saab",
+        phone_lbl: "Phone / WhatsApp Number *",
+        phone_ph: "+961 70 123 456",
+        notes_lbl: "Special Requests (Optional)",
+        notes_ph: "e.g. Mid skin fade, keep length on top, sensitive skin...",
+        confirm_booking_btn: "Confirm Appointment Now",
+        summary_title: "Appointment Summary",
+        total_lbl: "Estimated Total",
+        confirmed_badge: "APPOINTMENT CONFIRMED",
+        confirmed_title: "You're Booked, Gentleman!",
+        confirmed_sub: "Your time slot has been locked in our schedule so no double booking can occur.",
+        send_email_btn: "Dispatch Confirmation to Business Email",
+        send_wa_btn: "Confirm & Message on WhatsApp",
+        book_another_btn: "Book Another Appointment",
+        gallery_eyebrow: "PORTFOLIO & ATMOSPHERE",
+        gallery_title: "The Lookbook & Lounge",
+        gallery_sub: "Explore our sharpest skin fades, beard sculpting, transformations, and Hamra shop interior.",
+        gal_all: "All Photos",
+        gal_fades: "Fade Styles",
+        gal_transforms: "Transformations",
+        gal_beards: "Beard Styles",
+        gal_interior: "Shop Interior",
+        gal_team: "Team",
+        book_this_look: "Book This Look",
+        contact_eyebrow: "GET IN TOUCH",
+        contact_title: "Contact & Location",
+        contact_sub: "Located in the heart of Hamra, Beirut. Call, message on WhatsApp, or drop a note below.",
+        contact_form_title: "Send Us a Message",
+        contact_msg_lbl: "Your Message",
+        contact_msg_ph: "Ask about group bookings, wedding grooming packages, or directions...",
+        contact_send_btn: "Send Message",
+        my_bookings_title: "Confirmed Appointments",
+        my_bookings_sub: "Locked time slots are automatically protected against double bookings.",
+        new_booking_btn: "+ New Appointment",
+        close_btn: "Close",
+        price_mgr_title: "Service & Price Manager",
+        price_mgr_sub: "Update prices or durations below—changes apply immediately across the website and booking engine.",
+        reset_prices_btn: "Reset Default Prices",
+        done_btn: "Done & Apply"
+      },
+      ar: {
+        brand_name: "ذا مارلو كلوب",
+        brand_sub: "بيروت • الحمرا",
+        top_location: "الحمرا، بيروت، لبنان",
+        top_hours: "الإثنين–السبت: 9 صباحاً – 9 مساءً • الأحد: 10 صباحاً – 6 مساءً",
+        my_bookings_btn: "حجوزاتي",
+        admin_demo_btn: "إدارة الأسعار",
+        nav_home: "الرئيسية",
+        nav_about: "من نحن",
+        nav_services: "الخدمات والأسعار",
+        nav_barbers: "حلاقونا",
+        nav_gallery: "معرض الصور",
+        nav_contact: "تواصل معنا",
+        nav_book: "احجز الآن",
+        wa_float: "واتساب",
+        hero_badge: "الوجهة الأولى للعناية بالرجل في الحمرا",
+        hero_tagline: "أكثر من مجرد قصة شعر. إنها تجربة متكاملة.",
+        hero_desc: "تدرجات شعر احترافية، قصات كلاسيكية دقيقة، حلاقة بالمنشفة الساخنة، وضيافة بيروتية راقية مصممة للرجل العصري.",
+        cta_book: "احجز موعدك الآن",
+        cta_services: "استكشف الخدمات",
+        trust_rating: "تقييم 4.9★ (أكثر من 420 عميل في بيروت)",
+        trust_speed: "احجز في أقل من 60 ثانية",
+        trust_hygiene: "تعقيم طبي متكامل للأدوات",
+        intro_eyebrow: "معايير النخبة",
+        intro_title: "حيث تلتقي أصالة بيروت بالدقة العصرية",
+        intro_body: "في قلب شارع الحمرا النابض بالحياة، صُمم صالون ذا مارلو كلوب للرجال من عمر 16 إلى 45 عاماً الباحثين عن التميز. استمتع بأجواء الفخامة باللون الأسود والذهبي، مع قهوة إسبريسو مجانية ولمسات خبراء الحلاقة.",
+        popular_eyebrow: "الخدمات الأكثر طلباً",
+        popular_title: "قائمة الخدمات المميزة",
+        popular_sub: "أسعار واضحة، مواعيد دقيقة دون انتظار، واستشارة خاصة مع كل زيارة.",
+        view_all_services: "عرض جميع الخدمات والأسعار ←",
+        book_this: "احجز هذه الخدمة",
+        barbers_eyebrow: "نخبة الحلاقين",
+        barbers_title: "تعرّف على فريقنا",
+        barbers_sub: "سنوات طويلة من الخبرة في التدرجات العصرية، القص الكلاسيكي، وتحديد اللحية.",
+        meet_all_barbers: "عرض جميع الحلاقين ←",
+        book_with: "احجز مع",
+        years_exp: "سنوات خبرة",
+        reviews_eyebrow: "آراء عملائنا",
+        reviews_title: "ثقة نخبة الشباب والرجال في بيروت",
+        leave_review_btn: "+ أضف تقييمك",
+        hours_title: "ساعات العمل",
+        mon_sat: "الإثنين – السبت",
+        sunday: "الأحد",
+        walkins_note: "نستقبل الزيارات المباشرة حسب التوافر، ويُفضل الحجز المسبق عبر الموقع.",
+        footer_desc: "أكثر من مجرد قصة شعر. إنها تجربة متكاملة. وجهتك الفاخرة للعناية بالرجل في الحمرا، بيروت.",
+        footer_links_title: "روابط سريعة",
+        footer_contact_title: "زورونا في بيروت",
+        address_val: "الحمرا، بيروت، لبنان",
+        rights: "جميع الحقوق محفوظة.",
+        about_eyebrow: "قصتنا وفلسفتنا",
+        about_title: "صُمم للرجل الذي يقدّر التفاصيل",
+        story_title: "قصتنا",
+        story_p1: "تأسس صالون ذا مارلو كلوب في الحمرا، بيروت برؤية واضحة: الارتقاء بالحلاقة الرجالية من مجرد روتين إلى تجربة استرخاء وأناقة متكاملة. نجمع بين عراقة الحلاقة الشرقية وأحدث تقنيات القص العالمية.",
+        story_p2: "كل تفصيل في صالوننا—من الكراسي الإيطالية المريحة والموسيقى الهادئة إلى المناشف الساخنة المعطرة بالأوكالبتوس—مصمم لتخرج بأفضل إطلالة.",
+        phil_title: "فلسفتنا",
+        phil_1_t: "دقة دون استعجال",
+        phil_1_d: "تبدأ كل جلسة باستشارة مخصصة لشكل الوجه ونوع الشعر قبل البدء بالقص.",
+        phil_2_t: "النظافة أولاً",
+        phil_2_d: "شفرات جديدة لمرة واحدة وأدوات معقمة بالأشعة فوق البنفسجية لكل عميل بلا استثناء.",
+        phil_3_t: "ضيافة بيروتية",
+        phil_3_d: "استمتع بفنجان إسبريسو طازج أو مشروب بارد مجاناً أثناء زيارتك.",
+        exp_badge_1: "+12 سنة",
+        exp_badge_1_s: "خبرة احترافية متراكمة",
+        exp_badge_2: "+4,800",
+        exp_badge_2_s: "قصة شعر متقنة",
+        exp_badge_3: "99.2%",
+        exp_badge_3_s: "نسبة رضا وعودة العملاء",
+        services_eyebrow: "قائمة الأسعار والخدمات",
+        services_title: "الخدمات والأسعار",
+        services_sub: "اختر الخدمة المناسبة واحجز موعدك فوراً في أقل من دقيقة.",
+        filter_all: "جميع الخدمات",
+        filter_hair: "قص وتصفيف الشعر",
+        filter_beard: "اللحية والحلاقة",
+        filter_packages: "باقات VIP",
+        mins: "دقيقة",
+        booking_eyebrow: "حجز سريع في 60 ثانية",
+        booking_title: "احجز موعدك الآن",
+        booking_sub: "نظام ذكي يمنع تضارب المواعيد ويؤكد حجزك فوراً عبر البريد الإلكتروني وواتساب.",
+        step_1: "1. اختر الخدمة",
+        step_2: "2. اختر الحلاق المفضل",
+        step_3: "3. التاريخ والوقت المتاح",
+        step_4: "4. بياناتك الشخصية",
+        any_barber: "أول حلاق متاح",
+        any_barber_sub: "أسرع موعد متاح مع أحد خبرائنا الأربعة",
+        select_date_lbl: "اختر التاريخ",
+        select_time_lbl: "الأوقات المتاحة",
+        slot_booked: "محجوز",
+        slot_available: "متاح",
+        full_name_lbl: "الاسم الكامل *",
+        full_name_ph: "مثال: كريم أبي صعب",
+        phone_lbl: "رقم الهاتف / واتساب *",
+        phone_ph: "+961 70 123 456",
+        notes_lbl: "ملاحظات خاصة (اختياري)",
+        notes_ph: "مثال: تدريج متوسط، تخفيف بسيط من الأعلى...",
+        confirm_booking_btn: "تأكيد الحجز الآن",
+        summary_title: "ملخص الموعد",
+        total_lbl: "الإجمالي التقديري",
+        confirmed_badge: "تم تأكيد الموعد بنجاح",
+        confirmed_title: "تم حجز موعدك بنجاح!",
+        confirmed_sub: "تم تثبيت موعدك في جدولنا لمنع أي حجز مزدوج في نفس الوقت.",
+        send_email_btn: "إرسال التأكيد لبريد الصالون",
+        send_wa_btn: "تأكيد ومراسلة عبر واتساب",
+        book_another_btn: "حجز موعد آخر",
+        gallery_eyebrow: "معرض الأعمال والأجواء",
+        gallery_title: "إطلالاتنا والصالون",
+        gallery_sub: "شاهد أحدث قصات التدرج، تشذيب اللحية، وتصميم الصالون في الحمرا.",
+        gal_all: "الكل",
+        gal_fades: "تدرجات الشعر",
+        gal_transforms: "تحولات قبل وبعد",
+        gal_beards: "ستايـل اللحية",
+        gal_interior: "تصميم الصالون",
+        gal_team: "فريق العمل",
+        book_this_look: "احجز هذه الإطلالة",
+        contact_eyebrow: "ابقَ على تواصل",
+        contact_title: "الموقع والتواصل",
+        contact_sub: "موقعنا في قلب الحمرا، بيروت. اتصل بنا، راسلنا عبر واتساب، أو أرسل استفسارك أدناه.",
+        contact_form_title: "أرسل لنا رسالة",
+        contact_msg_lbl: "رسالتك",
+        contact_msg_ph: "استفسر عن حجوزات المجموعات، باقات العرسان، أو الموقع...",
+        contact_send_btn: "إرسال الرسالة",
+        my_bookings_title: "المواعيد المؤكدة",
+        my_bookings_sub: "الأوقات المحجوزة محمية تلقائياً ضد الحجز المزدوج.",
+        new_booking_btn: "+ حجز موعد جديد",
+        close_btn: "إغلاق",
+        price_mgr_title: "إدارة الخدمات والأسعار",
+        price_mgr_sub: "قم بتعديل الأسعار أو المدة أدناه وسيتم تحديث الموقع ونظام الحجز فوراً.",
+        reset_prices_btn: "استعادة الأسعار الافتراضية",
+        done_btn: "حفظ وتطبيق"
+      }
+    };
+
+    // =========================================================================
+    // 2. CORE DATA (SERVICES, BARBERS, GALLERY, TESTIMONIALS)
+    // =========================================================================
+    const DEFAULT_SERVICES = [
+      {
+        id: 'classic-haircut',
+        category: 'hair',
+        popular: true,
+        price: 15,
+        duration: 35,
+        nameEn: 'Classic Haircut',
+        nameAr: 'قصة شعر كلاسيكية',
+        descEn: 'Tailored scissor and clipper cut, precision neckline razor finish, refreshing wash, and styling.',
+        descAr: 'قصة شعر متقنة بالمقص والماكينة مع تحديد الرقبة بالموس وغسيل منعش وتصفيف.',
+        image: 'https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        id: 'skin-fade',
+        category: 'hair',
+        popular: true,
+        price: 20,
+        duration: 45,
+        nameEn: 'Skin Fade',
+        nameAr: 'سكن فيد (تدرج صفر)',
+        descEn: 'Seamless zero-gap foil fade blended to perfection with sharp temple and hairline detailing.',
+        descAr: 'تدرج احترافي ناعم من الصفر مع دمج مثالي وتحديد حاد للسوالف ومقدمة الرأس.',
+        image: 'https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        id: 'haircut-beard',
+        category: 'packages',
+        popular: true,
+        price: 25,
+        duration: 60,
+        nameEn: 'Haircut + Beard',
+        nameAr: 'قصة شعر + تحديد لحية',
+        descEn: 'Our signature executive combo: bespoke haircut paired with hot-towel beard sculpting and nourishing oil.',
+        descAr: 'الباقة الأكثر طلباً: قصة شعر مخصصة مع نحت اللحية بالمنشفة الساخنة وزيت مغذي.',
+        image: 'https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        id: 'beard-trim',
+        category: 'beard',
+        popular: false,
+        price: 10,
+        duration: 25,
+        nameEn: 'Beard Trim',
+        nameAr: 'تحديد وتشذيب اللحية',
+        descEn: 'Precision symmetry shaping, straight-razor cheek & neck line-up, and cedarwood beard balm finish.',
+        descAr: 'تحديد متناسق للحية بالموس مع ترطيب ببلسم خشب الأرز الفاخر.',
+        image: 'https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        id: 'hot-towel-shave',
+        category: 'beard',
+        popular: true,
+        price: 15,
+        duration: 30,
+        nameEn: 'Hot Towel Shave',
+        nameAr: 'حلاقة بالمنشفة الساخنة',
+        descEn: 'Traditional Levantine straight-razor shave with eucalyptus steamed towels, rich lather, and cooling alum.',
+        descAr: 'حلاقة تقليدية بالموس مع مناشف بخار الأوكالبتوس ورغوة غنية ومرطب مهدئ للبشرة.',
+        image: 'https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        id: 'hair-styling',
+        category: 'hair',
+        popular: false,
+        price: 8,
+        duration: 20,
+        nameEn: 'Hair Styling',
+        nameAr: 'تصفيف وسشوار الشعر',
+        descEn: 'Invigorating scalp wash, blow-dry volume shaping, and matte clay or pomade finish before your night out.',
+        descAr: 'غسيل منعش لفروة الرأس مع سشوار وتصفيف بمنتجات عالية الجودة لمناسباتك.',
+        image: 'https://images.unsplash.com/photo-1519345182560-3f2917c472ef?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        id: 'kids-haircut',
+        category: 'hair',
+        popular: false,
+        price: 12,
+        duration: 30,
+        nameEn: 'Kids Haircut',
+        nameAr: 'قصة شعر للأطفال',
+        descEn: 'Patient, stylish, and comfortable haircuts for young gentlemen under 16 with a clean modern finish.',
+        descAr: 'قصة شعر عصرية ومريحة للصغار دون سن 16 عاماً بعناية وصبر.',
+        image: 'https://images.unsplash.com/photo-1593702288056-7927b442d0fa?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        id: 'haircut-facial',
+        category: 'packages',
+        popular: false,
+        price: 35,
+        duration: 75,
+        nameEn: 'Haircut + Facial',
+        nameAr: 'قصة شعر + تنظيف بشرة',
+        descEn: 'The ultimate VIP reset: full tailored haircut, charcoal deep-pore exfoliation, black mask, and cold-stone massage.',
+        descAr: 'تجربة VIP متكاملة: قصة شعر احترافية مع تنظيف عميق للبشرة وقناع الفحم ومساج منعش.',
+        image: 'https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=800&q=80'
+      }
+    ];
+
+    const BARBERS = [
+      {
+        id: 'karim',
+        nameEn: 'Karim Haddad',
+        nameAr: 'كريم حداد',
+        roleEn: 'Founder & Master Barber',
+        roleAr: 'المؤسس وكبير الحلاقين',
+        exp: 12,
+        specialtiesEn: ['Scissor Tailoring', 'Executive Cuts', 'Hot Towel Shave'],
+        specialtiesAr: ['قص بالمقص', 'قصات كلاسيكية', 'منشفة ساخنة'],
+        bioEn: 'Trained in Beirut and Milan, Karim founded The Marlowe Club to bring bespoke sartorial precision and warm hospitality to Hamra.',
+        bioAr: 'تدرب في بيروت وميلانو، وأسس كريم صالون ذا مارلو كلوب ليجمع بين دقة القص الإيطالية وكرم الضيافة البيروتية في الحمرا.',
+        image: 'https://images.unsplash.com/photo-1534308143481-c55f00be8bd7?auto=format&fit=crop&w=700&q=80'
+      },
+      {
+        id: 'tariq',
+        nameEn: 'Tariq Mansour',
+        nameAr: 'طارق منصور',
+        roleEn: 'Senior Fade Specialist',
+        roleAr: 'أخصائي التدرجات العصرية',
+        exp: 8,
+        specialtiesEn: ['Skin Fades', 'Burst & Taper Fades', 'Razor Line-Ups'],
+        specialtiesAr: ['سكن فيد', 'تيبر فيد', 'تحديد بالموس'],
+        bioEn: 'Known across Beirut for ultra-clean zero fades and razor-sharp geometric hairlines tailored to every head shape.',
+        bioAr: 'معروف في بيروت بتدرجات الصفر فائقة الدقة والتحديد الهندسي الحاد المناسب لكل شكل رأس.',
+        image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=80'
+      },
+      {
+        id: 'rami',
+        nameEn: 'Rami Khoury',
+        nameAr: 'رامي خوري',
+        roleEn: 'Beard & Grooming Artist',
+        roleAr: 'خبير اللحية والعناية بالبشرة',
+        exp: 9,
+        specialtiesEn: ['Beard Sculpting', 'VIP Facials', 'Straight Razor'],
+        specialtiesAr: ['نحت اللحية', 'تنظيف البشرة', 'حلاقة بالموس'],
+        bioEn: 'A perfectionist in beard symmetry and skin therapy, Rami turns every shave and facial into a deeply relaxing ritual.',
+        bioAr: 'خبير في تناسق اللحية والعناية بالبشرة، يحول رامي كل جلسة حلاقة وتنظيف بشرة إلى تجربة استرخاء استثنائية.',
+        image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80'
+      },
+      {
+        id: 'jad',
+        nameEn: 'Jad Nassar',
+        nameAr: 'جاد نصار',
+        roleEn: 'Modern Stylist & Barber',
+        roleAr: 'مصفف شعر عصري',
+        exp: 6,
+        specialtiesEn: ['Textured Crops', 'Curly Hair Shaping', 'Event Styling'],
+        specialtiesAr: ['قصات عصرية', 'الشعر الكيرلي', 'تصفيف المناسبات'],
+        bioEn: 'Specializing in modern textured crops, scissor-over-comb volume, and natural movement for men aged 16–35.',
+        bioAr: 'متخصص في القصات العصرية ذات الكثافة الطبيعية وتصفيف الشعر الكيرلي والمموج للشباب.',
+        image: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=700&q=80'
+      }
+    ];
+
+    const GALLERY_ITEMS = [
+      { id: 1, cat: 'fades', titleEn: 'Mid Skin Fade & Textured Crop', titleAr: 'سكن فيد متوسط مع قصة عصرية', img: 'https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=900&q=80' },
+      { id: 2, cat: 'interior', titleEn: 'Hamra Flagship Lounge & Chairs', titleAr: 'صالة وكراسي فرع الحمرا الفاخرة', img: 'https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=900&q=80' },
+      { id: 3, cat: 'beards', titleEn: 'Precision Beard Sculpt & Razor Line', titleAr: 'نحت وتحديد اللحية بالموس', img: 'https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=900&q=80' },
+      { id: 4, cat: 'transforms', titleEn: 'Executive Scissor Restyle Transformation', titleAr: 'تغيير جذري بقصة كلاسيكية راقية', img: 'https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=900&q=80' },
+      { id: 5, cat: 'fades', titleEn: 'High Taper Fade & Sharp Temple', titleAr: 'تيبر فيد عالي وتحديد السوالف', img: 'https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=900&q=80' },
+      { id: 6, cat: 'interior', titleEn: 'Gold & Charcoal Grooming Stations', titleAr: 'منصات الحلاقة بالأسود والذهبي', img: 'https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=900&q=80' },
+      { id: 7, cat: 'beards', titleEn: 'Eucalyptus Hot Towel Ritual', titleAr: 'جلسة المنشفة الساخنة بالأوكالبتوس', img: 'https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=900&q=80' },
+      { id: 8, cat: 'team', titleEn: 'Master Barbers at Work in Beirut', titleAr: 'فريق الحلاقين المحترفين في بيروت', img: 'https://images.unsplash.com/photo-1593702288056-7927b442d0fa?auto=format&fit=crop&w=900&q=80' },
+      { id: 9, cat: 'transforms', titleEn: 'Before & After: Complete Hair + Beard Reset', titleAr: 'قبل وبعد: تجديد كامل للشعر واللحية', img: 'https://images.unsplash.com/photo-1519345182560-3f2917c472ef?auto=format&fit=crop&w=900&q=80' }
+    ];
+
+    const DEFAULT_REVIEWS = [
+      {
+        name: 'Ziad El-Khoury',
+        service: 'Skin Fade',
+        rating: 5,
+        date: '2 days ago',
+        textEn: 'Hands down the cleanest skin fade in Hamra. Tariq took his time, offered great espresso, and the vibe inside feels like a private members club.',
+        textAr: 'أفضل سكن فيد في الحمرا بلا منازع. طارق دقيق جداً في عمله والضيافة والجو العام في الصالون قمة في الرقي.'
+      },
+      {
+        name: 'Marc Gemayel',
+        service: 'Haircut + Beard',
+        rating: 5,
+        date: '1 week ago',
+        textEn: 'Booked online in 30 seconds before a wedding in Beirut. Zero waiting time, hot towel shave was unreal, and my beard has never looked sharper.',
+        textAr: 'حجزت أونلاين في 30 ثانية قبل حفل زفاف في بيروت. صفر انتظار وحلاقة المنشفة الساخنة رائعة جداً.'
+      },
+      {
+        name: 'Hadi Darwish',
+        service: 'Haircut + Facial',
+        rating: 5,
+        date: '2 weeks ago',
+        textEn: 'The Haircut + Facial package is worth every dollar. Super hygienic tools, classy music, and Karim knows exactly how to tailor a cut to your face.',
+        textAr: 'باقة القصة وتنظيف البشرة تستحق كل دولار. تعقيم ممتاز وموسيقى هادئة وكريم يعرف تماماً ما يناسب شكل وجهك.'
+      }
+    ];
+
+    // =========================================================================
+    // 3. STATE MANAGEMENT (LOCALSTORAGE PERSISTENCE + ANTI-DOUBLE-BOOKING)
+    // =========================================================================
+    let currentLang = localStorage.getItem('gc_lang') || 'en';
+    let currentView = 'home';
+    let servicesFilter = 'all';
+    let galleryFilter = 'all';
+
+    // Load Services (supports live Owner Price Manager updates)
+    let servicesData = JSON.parse(localStorage.getItem('gc_services')) || JSON.parse(JSON.stringify(DEFAULT_SERVICES));
+    let reviewsData = JSON.parse(localStorage.getItem('gc_reviews')) || JSON.parse(JSON.stringify(DEFAULT_REVIEWS));
+
+    // Helper for YYYY-MM-DD local date string
+    function getLocalDateStr(offsetDays = 0) {
+      const d = new Date();
+      d.setDate(d.getDate() + offsetDays);
+      const yyyy = d.getFullYear();
+      const mm = String(d.getMonth() + 1).padStart(2, '0');
+      const dd = String(d.getDate()).padStart(2, '0');
+      return `${yyyy}-${mm}-${dd}`;
+    }
+
+    // Seed realistic pre-existing bookings so anti-double-booking is immediately visible
+    const SEED_BOOKINGS = [
+      { id: 'GC-8412', serviceId: 'skin-fade', barberId: 'karim', date: getLocalDateStr(0), time: '14:00', customerName: 'Nadim S.', customerPhone: '+961 71 220 330', notes: '', seeded: true },
+      { id: 'GC-8419', serviceId: 'haircut-beard', barberId: 'tariq', date: getLocalDateStr(0), time: '16:00', customerName: 'Rayan M.', customerPhone: '+961 76 540 112', notes: '', seeded: true },
+      { id: 'GC-8425', serviceId: 'classic-haircut', barberId: 'rami', date: getLocalDateStr(1), time: '11:30', customerName: 'Fadi K.', customerPhone: '+961 03 889 441', notes: '', seeded: true }
+    ];
+
+    let bookingsData = JSON.parse(localStorage.getItem('gc_bookings')) || SEED_BOOKINGS;
+    if (!localStorage.getItem('gc_bookings')) {
+      localStorage.setItem('gc_bookings', JSON.stringify(bookingsData));
+    }
+
+    // Active Booking Form State
+    let bookingState = {
+      serviceId: servicesData[0].id,
+      barberId: 'karim',
+      date: getLocalDateStr(0),
+      time: '',
+      customerName: '',
+      customerPhone: '',
+      notes: '',
+      lastConfirmedBooking: null
+    };
+
+    // =========================================================================
+    // 4. TRANSLATION & RTL HELPER
+    // =========================================================================
+    function t(key) {
+      return (I18N[currentLang] && I18N[currentLang][key]) || I18N.en[key] || key;
+    }
+
+    function applyStaticTranslations() {
+      const htmlEl = document.documentElement;
+      htmlEl.setAttribute('lang', currentLang);
+      htmlEl.setAttribute('dir', currentLang === 'ar' ? 'rtl' : 'ltr');
+
+      const langBtn = document.getElementById('langToggleBtn');
+      if (langBtn) langBtn.textContent = currentLang === 'en' ? 'العربية' : 'English';
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (I18N[currentLang][key]) {
+          el.textContent = I18N[currentLang][key];
+        }
+      });
+      updateBookingBadge();
+    }
+
+    function toggleLanguage() {
+      currentLang = currentLang === 'en' ? 'ar' : 'en';
+      localStorage.setItem('gc_lang', currentLang);
+      applyStaticTranslations();
+      renderView(currentView);
+    }
+
+    function updateBookingBadge() {
+      const userBookings = bookingsData.filter(b => !b.seeded);
+      const badge = document.getElementById('bookingCountBadge');
+      if (badge) badge.textContent = userBookings.length;
+    }
+
+    // =========================================================================
+    // 5. NAVIGATION & SCROLL REVEAL
+    // =========================================================================
+    function navigateTo(view, options = {}) {
+      currentView = view;
+      if (options.serviceId) bookingState.serviceId = options.serviceId;
+      if (options.barberId) bookingState.barberId = options.barberId;
+      if (view === 'booking' && !options.keepConfirmed) {
+        bookingState.lastConfirmedBooking = null;
+      }
+
+      // Highlight active nav links
+      document.querySelectorAll('.nav-link').forEach(btn => {
+        const isMatch = btn.getAttribute('data-nav') === view;
+        btn.classList.toggle('text-gold', isMatch);
+        btn.classList.toggle('font-bold', isMatch);
+        btn.classList.toggle('text-stone-300', !isMatch);
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach(btn => {
+        const isMatch = btn.getAttribute('data-nav') === view;
+        btn.classList.toggle('text-gold', isMatch);
+        btn.classList.toggle('bg-white/5', isMatch);
+      });
+
+      renderView(view);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleMobileMenu() {
+      const drawer = document.getElementById('mobileMenuDrawer');
+      drawer.classList.toggle('hidden');
+    }
+
+    function initRevealObserver() {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+
+      document.querySelectorAll('.reveal-item').forEach(el => observer.observe(el));
+    }
+
+    // =========================================================================
+    // 6. SLOT GENERATION & DOUBLE-BOOKING PROTECTION ENGINE
+    // =========================================================================
+    function generateTimeSlotsForDate(dateStr) {
+      // Parse YYYY-MM-DD safely
+      const [y, m, d] = dateStr.split('-').map(Number);
+      const dateObj = new Date(y, m - 1, d);
+      const dayOfWeek = dateObj.getDay(); // 0 = Sunday, 1..6 = Mon..Sat
+
+      // Sunday: 10 AM (10) to 6 PM (18) -> last slot 17:30
+      // Mon-Sat: 9 AM (9) to 9 PM (21) -> last slot 20:30
+      const startHour = dayOfWeek === 0 ? 10 : 9;
+      const endHour = dayOfWeek === 0 ? 18 : 21;
+
+      const slots = [];
+      const now = new Date();
+      const isToday = dateStr === getLocalDateStr(0);
+
+      for (let h = startHour; h < endHour; h++) {
+        for (let min of [0, 30]) {
+          const hh = String(h).padStart(2, '0');
+          const mm = String(min).padStart(2, '0');
+          const time24 = `${hh}:${mm}`;
+
+          // Format 12h display
+          const suffix = h >= 12 ? 'PM' : 'AM';
+          const h12 = h % 12 === 0 ? 12 : h % 12;
+          const label = `${h12}:${mm} ${suffix}`;
+
+          // Check if slot is already in the past today
+          let isPast = false;
+          if (isToday) {
+            const slotDate = new Date(y, m - 1, d, h, min);
+            if (slotDate <= now) isPast = true;
+          }
+
+          slots.push({ time24, label, isPast });
+        }
+      }
+      return slots;
+    }
+
+    function isSlotBooked(barberId, dateStr, time24) {
+      if (barberId === 'any') {
+        // 'Any' is booked only if ALL 4 barbers are booked at that exact date & time
+        return BARBERS.every(b =>
+          bookingsData.some(bk => bk.barberId === b.id && bk.date === dateStr && bk.time === time24)
+        );
+      }
+      return bookingsData.some(bk => bk.barberId === barberId && bk.date === dateStr && bk.time === time24);
+    }
+
+    function resolveAvailableBarber(barberId, dateStr, time24) {
+      if (barberId !== 'any') return barberId;
+      const freeBarber = BARBERS.find(b =>
+        !bookingsData.some(bk => bk.barberId === b.id && bk.date === dateStr && bk.time === time24)
+      );
+      return freeBarber ? freeBarber.id : BARBERS[0].id;
+    }
+
+    // =========================================================================
+    // 7. VIEW RENDERERS (HOME, ABOUT, SERVICES, BARBERS, BOOKING, GALLERY, CONTACT)
+    // =========================================================================
+    function renderView(view) {
+      const main = document.getElementById('appMain');
+      switch (view) {
+        case 'home': main.innerHTML = getHomeHTML(); break;
+        case 'about': main.innerHTML = getAboutHTML(); break;
+        case 'services': main.innerHTML = getServicesHTML(); break;
+        case 'barbers': main.innerHTML = getBarbersHTML(); break;
+        case 'booking': main.innerHTML = getBookingHTML(); break;
+        case 'gallery': main.innerHTML = getGalleryHTML(); break;
+        case 'contact': main.innerHTML = getContactHTML(); break;
+        default: main.innerHTML = getHomeHTML();
+      }
+      setTimeout(initRevealObserver, 30);
+    }
+
+    // -------------------- HOME VIEW --------------------
+    function getHomeHTML() {
+      const popularServices = servicesData.filter(s => s.popular).slice(0, 4);
+
+      return `
+        <div class="view-panel">
+          <!-- HERO SECTION -->
+          <section class="relative min-h-[88vh] flex items-center overflow-hidden border-b border-white/10">
+            <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1920&q=85"
+                 onerror="this.src='https://placehold.co/1920x1080/141414/D4AF37?text=The+Marlowe+Club+Beirut'"
+                 alt="The Marlowe Club Luxury Barbershop Beirut"
+                 class="absolute inset-0 w-full h-full object-cover object-center scale-105 brightness-[0.38]" />
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/65 to-black/40"></div>
+
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
+              <div class="max-w-3xl space-y-6">
+                <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-gold/15 border border-gold/40 backdrop-blur-sm">
+                  <span class="w-2 h-2 rounded-full bg-gold"></span>
+                  <span class="text-xs font-bold tracking-[0.2em] text-gold uppercase">${t('hero_badge')}</span>
+                </div>
+
+                <h1 class="font-display text-4xl sm:text-6xl lg:text-7xl font-bold text-white leading-[1.12]">
+                  ${t('brand_name')}
+                  <span class="block gold-gradient-text text-2xl sm:text-4xl lg:text-5xl mt-3 font-normal italic">${t('hero_tagline')}</span>
+                </h1>
+
+                <p class="text-base sm:text-lg text-stone-300 max-w-2xl leading-relaxed">
+                  ${t('hero_desc')}
+                </p>
+
+                <div class="flex flex-wrap items-center gap-4 pt-2">
+                  <button onclick="navigateTo('booking')" class="gold-btn px-7 py-4 rounded-xl text-sm sm:text-base font-bold shadow-xl inline-flex items-center gap-2.5">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                    <span>${t('cta_book')}</span>
+                  </button>
+                  <button onclick="navigateTo('services')" class="px-7 py-4 rounded-xl text-sm sm:text-base font-semibold text-white bg-white/10 hover:bg-white/15 border border-white/20 hover:border-gold/50 backdrop-blur-sm transition-all">
+                    ${t('cta_services')}
+                  </button>
+                </div>
+
+                <!-- Trust Highlights Bar -->
+                <div class="pt-8 grid grid-cols-1 sm:grid-cols-3 gap-4 border-t border-white/15 max-w-2xl text-xs sm:text-sm text-stone-300">
+                  <div class="flex items-center gap-2">
+                    <span class="text-gold text-base">★</span>
+                    <span>${t('trust_rating')}</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <span class="text-gold text-base">⚡</span>
+                    <span>${t('trust_speed')}</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <span class="text-gold text-base">✦</span>
+                    <span>${t('trust_hygiene')}</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- SHORT INTRODUCTION -->
+          <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal-item">
+              <div class="lg:col-span-6 relative">
+                <div class="rounded-2xl overflow-hidden border border-white/10 shadow-2xl">
+                  <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1000&q=80"
+                       alt="Precision Barbering in Beirut"
+                       class="w-full h-[420px] object-cover hover:scale-105 transition-transform duration-700" />
+                </div>
+                <div class="absolute -bottom-5 end-5 bg-charcoal border border-gold/40 rounded-2xl px-6 py-4 shadow-xl">
+                  <p class="font-display text-2xl font-bold text-gold">Hamra, Beirut</p>
+                  <p class="text-xs text-stone-400 mt-0.5">${t('top_hours')}</p>
+                </div>
+              </div>
+              <div class="lg:col-span-6 space-y-5">
+                <span class="text-xs uppercase tracking-[0.25em] text-gold font-bold">${t('intro_eyebrow')}</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-white leading-tight">${t('intro_title')}</h2>
+                <p class="text-stone-300 leading-relaxed text-base">${t('intro_body')}</p>
+                <div class="grid grid-cols-3 gap-4 pt-3">
+                  <div class="bg-charcoal border border-white/10 rounded-2xl p-4">
+                    <p class="font-display text-2xl font-bold text-gold">16–45</p>
+                    <p class="text-xs text-stone-400 mt-1">${currentLang === 'en' ? 'Tailored Men’s Style' : 'إطلالات عصرية للرجال'}</p>
+                  </div>
+                  <div class="bg-charcoal border border-white/10 rounded-2xl p-4">
+                    <p class="font-display text-2xl font-bold text-gold">4</p>
+                    <p class="text-xs text-stone-400 mt-1">${currentLang === 'en' ? 'Master Barbers' : 'خبراء حلاقة'}</p>
+                  </div>
+                  <div class="bg-charcoal border border-white/10 rounded-2xl p-4">
+                    <p class="font-display text-2xl font-bold text-gold">0%</p>
+                    <p class="text-xs text-stone-400 mt-1">${currentLang === 'en' ? 'Double Bookings' : 'تضارب في المواعيد'}</p>
+                  </div>
+                </div>
+                <div class="pt-2">
+                  <button onclick="navigateTo('about')" class="text-gold hover:text-gold-light text-sm font-semibold inline-flex items-center gap-2 transition-colors">
+                    <span>${currentLang === 'en' ? 'Discover Our Story & Philosophy →' : 'اكتشف قصتنا وفلسفتنا ←'}</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- POPULAR SERVICES PREVIEW -->
+          <section class="bg-charcoal/70 border-y border-white/10 py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12 reveal-item">
+                <div>
+                  <span class="text-xs uppercase tracking-[0.25em] text-gold font-bold">${t('popular_eyebrow')}</span>
+                  <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mt-2">${t('popular_title')}</h2>
+                  <p class="text-stone-400 text-sm mt-2 max-w-xl">${t('popular_sub')}</p>
+                </div>
+                <button onclick="navigateTo('services')" class="text-gold hover:underline text-sm font-semibold self-start md:self-auto">
+                  ${t('view_all_services')}
+                </button>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                ${popularServices.map(srv => `
+                  <div class="reveal-item bg-obsidian border border-white/10 hover:border-gold/50 rounded-2xl overflow-hidden flex flex-col justify-between group transition-all duration-300">
+                    <div>
+                      <div class="relative h-48 overflow-hidden">
+                        <img src="${srv.image}" alt="${currentLang === 'en' ? srv.nameEn : srv.nameAr}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                        <div class="absolute top-3 end-3 bg-obsidian/90 backdrop-blur-md border border-gold/40 px-3 py-1 rounded-full text-gold font-bold text-sm">
+                          $${srv.price}
+                        </div>
+                      </div>
+                      <div class="p-5">
+                        <div class="flex items-center justify-between text-xs text-stone-400 mb-1.5">
+                          <span>⏱ ${srv.duration} ${t('mins')}</span>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-white">${currentLang === 'en' ? srv.nameEn : srv.nameAr}</h3>
+                        <p class="text-xs text-stone-400 mt-2 leading-relaxed line-clamp-2">${currentLang === 'en' ? srv.descEn : srv.descAr}</p>
+                      </div>
+                    </div>
+                    <div class="px-5 pb-5">
+                      <button onclick="navigateTo('booking', { serviceId: '${srv.id}' })" class="w-full py-2.5 rounded-xl bg-white/5 hover:bg-gold text-white hover:text-obsidian border border-white/10 hover:border-gold text-xs font-bold transition-all">
+                        ${t('book_this')}
+                      </button>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </section>
+
+          <!-- BARBERS INTRODUCTION PREVIEW -->
+          <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12 reveal-item">
+              <div>
+                <span class="text-xs uppercase tracking-[0.25em] text-gold font-bold">${t('barbers_eyebrow')}</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mt-2">${t('barbers_title')}</h2>
+                <p class="text-stone-400 text-sm mt-2 max-w-xl">${t('barbers_sub')}</p>
+              </div>
+              <button onclick="navigateTo('barbers')" class="text-gold hover:underline text-sm font-semibold self-start md:self-auto">
+                ${t('meet_all_barbers')}
+              </button>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              ${BARBERS.map(b => `
+                <div class="reveal-item bg-charcoal border border-white/10 hover:border-gold/40 rounded-2xl overflow-hidden group transition-all">
+                  <div class="relative h-64 overflow-hidden">
+                    <img src="${b.image}" alt="${currentLang === 'en' ? b.nameEn : b.nameAr}" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal via-transparent to-transparent"></div>
+                    <span class="absolute bottom-3 start-3 bg-gold/90 text-obsidian text-[11px] font-bold px-2.5 py-1 rounded-lg">
+                      ${b.exp} ${t('years_exp')}
+                    </span>
+                  </div>
+                  <div class="p-5">
+                    <h3 class="font-display text-lg font-bold text-white">${currentLang === 'en' ? b.nameEn : b.nameAr}</h3>
+                    <p class="text-xs text-gold mt-0.5">${currentLang === 'en' ? b.roleEn : b.roleAr}</p>
+                    <p class="text-xs text-stone-400 mt-2.5 line-clamp-2">${currentLang === 'en' ? b.bioEn : b.bioAr}</p>
+                    <button onclick="navigateTo('booking', { barberId: '${b.id}' })" class="mt-4 w-full py-2.5 rounded-xl bg-white/5 hover:bg-gold text-stone-200 hover:text-obsidian border border-white/10 text-xs font-bold transition-all">
+                      ${t('book_with')} ${(currentLang === 'en' ? b.nameEn : b.nameAr).split(' ')[0]}
+                    </button>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+
+          <!-- TESTIMONIALS + LOCATION & OPENING HOURS -->
+          <section class="bg-charcoal/70 border-t border-white/10 py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
+              <!-- Customer Testimonials -->
+              <div class="reveal-item">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+                  <div>
+                    <span class="text-xs uppercase tracking-[0.25em] text-gold font-bold">${t('reviews_eyebrow')}</span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mt-2">${t('reviews_title')}</h2>
+                  </div>
+                  <button onclick="toggleReviewForm()" class="px-4 py-2.5 rounded-xl bg-white/5 hover:bg-gold/20 border border-gold/40 text-gold text-xs font-bold transition-all self-start">
+                    ${t('leave_review_btn')}
+                  </button>
+                </div>
+
+                <!-- Interactive Add Review Form (Hidden by default) -->
+                <div id="addReviewBox" class="hidden mb-8 bg-obsidian border border-gold/30 rounded-2xl p-6 max-w-2xl">
+                  <h4 class="font-display text-lg font-bold text-white mb-4">${currentLang === 'en' ? 'Share Your Experience' : 'شاركنا تجربتك'}</h4>
+                  <form onsubmit="submitNewReview(event)" class="space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      <input type="text" id="revName" required placeholder="${currentLang === 'en' ? 'Your Name' : 'اسمك'}" class="w-full px-4 py-2.5 rounded-xl bg-charcoal border border-white/15 text-sm text-white focus:border-gold focus:outline-none" />
+                      <select id="revService" class="w-full px-4 py-2.5 rounded-xl bg-charcoal border border-white/15 text-sm text-white focus:border-gold focus:outline-none">
+                        ${servicesData.map(s => `<option value="${s.nameEn}">${currentLang === 'en' ? s.nameEn : s.nameAr}</option>`).join('')}
+                      </select>
+                    </div>
+                    <textarea id="revText" rows="2" required placeholder="${currentLang === 'en' ? 'Tell others about your haircut or shave...' : 'اكتب رأيك حول الخدمة...'}" class="w-full px-4 py-2.5 rounded-xl bg-charcoal border border-white/15 text-sm text-white focus:border-gold focus:outline-none"></textarea>
+                    <button type="submit" class="gold-btn px-5 py-2.5 rounded-xl text-xs font-bold">${currentLang === 'en' ? 'Publish Review' : 'نشر التقييم'}</button>
+                  </form>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                  ${reviewsData.slice(0, 3).map(r => `
+                    <div class="bg-obsidian border border-white/10 rounded-2xl p-6 flex flex-col justify-between">
+                      <div>
+                        <div class="flex items-center justify-between mb-3">
+                          <div class="text-gold text-sm tracking-widest">★★★★★</div>
+                          <span class="text-[11px] text-stone-500">${r.date}</span>
+                        </div>
+                        <p class="text-sm text-stone-300 leading-relaxed italic">"${currentLang === 'en' ? r.textEn : (r.textAr || r.textEn)}"</p>
+                      </div>
+                      <div class="mt-5 pt-4 border-t border-white/10 flex items-center justify-between">
+                        <span class="font-bold text-white text-sm">${r.name}</span>
+                        <span class="text-xs text-gold bg-gold/10 px-2.5 py-1 rounded-full">${r.service}</span>
+                      </div>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+
+              <!-- Location & Opening Hours Card -->
+              <div class="reveal-item bg-obsidian border border-gold/30 rounded-3xl p-8 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-6 space-y-4">
+                  <span class="text-xs uppercase tracking-[0.25em] text-gold font-bold">HAMRA • BEIRUT</span>
+                  <h3 class="font-display text-3xl font-bold text-white">${t('footer_contact_title')}</h3>
+                  <p class="text-sm text-stone-400 leading-relaxed">${t('walkins_note')}</p>
+                  <div class="space-y-2.5 pt-2 text-sm">
+                    <div class="flex justify-between py-2 border-b border-white/10">
+                      <span class="text-stone-400">${t('mon_sat')}</span>
+                      <span class="text-white font-semibold">9:00 AM – 9:00 PM</span>
+                    </div>
+                    <div class="flex justify-between py-2 border-b border-white/10">
+                      <span class="text-stone-400">${t('sunday')}</span>
+                      <span class="text-gold font-semibold">10:00 AM – 6:00 PM</span>
+                    </div>
+                    <div class="flex justify-between py-2">
+                      <span class="text-stone-400">${currentLang === 'en' ? 'Address' : 'العنوان'}</span>
+                      <span class="text-white font-semibold">${t('address_val')}</span>
+                    </div>
+                  </div>
+                  <div class="flex flex-wrap gap-3 pt-3">
+                    <button onclick="navigateTo('booking')" class="gold-btn px-6 py-3 rounded-xl text-xs font-bold">${t('cta_book')}</button>
+                    <a href="https://wa.me/96170456789" target="_blank" rel="noopener" class="px-5 py-3 rounded-xl bg-emerald-600/20 hover:bg-emerald-600/30 border border-emerald-500/40 text-emerald-300 text-xs font-bold transition-colors">
+                      WhatsApp: +961 70 456 789
+                    </a>
+                  </div>
+                </div>
+                <div class="lg:col-span-6 h-72 rounded-2xl overflow-hidden border border-white/15">
+                  <iframe
+                    title="The Marlowe Club Hamra Beirut Map"
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=35.4740%2C33.8920%2C35.4900%2C33.9005&layer=mapnik&marker=33.8963%2C35.4823"
+                    class="w-full h-full grayscale contrast-125 invert-[0.88]"
+                    loading="lazy">
+                  </iframe>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    // -------------------- ABOUT US VIEW --------------------
+    function getAboutHTML() {
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-20">
+          <!-- Header -->
+          <div class="max-w-3xl space-y-4">
+            <span class="text-xs uppercase tracking-[0.25em] text-gold font-bold">${t('about_eyebrow')}</span>
+            <h1 class="font-display text-4xl sm:text-5xl font-bold text-white leading-tight">${t('about_title')}</h1>
+            <p class="text-stone-300 text-base sm:text-lg leading-relaxed">${t('intro_body')}</p>
+          </div>
+
+          <!-- Our Story + Barbershop Interior Photos -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center reveal-item">
+            <div class="lg:col-span-6 space-y-5">
+              <h2 class="font-display text-3xl font-bold text-white">${t('story_title')}</h2>
+              <p class="text-stone-300 leading-relaxed">${t('story_p1')}</p>
+              <p class="text-stone-300 leading-relaxed">${t('story_p2')}</p>
+              <div class="grid grid-cols-3 gap-4 pt-4">
+                <div class="bg-charcoal border border-gold/30 rounded-2xl p-4 text-center">
+                  <p class="font-display text-2xl font-bold text-gold">${t('exp_badge_1')}</p>
+                  <p class="text-xs text-stone-400 mt-1">${t('exp_badge_1_s')}</p>
+                </div>
+                <div class="bg-charcoal border border-gold/30 rounded-2xl p-4 text-center">
+                  <p class="font-display text-2xl font-bold text-gold">${t('exp_badge_2')}</p>
+                  <p class="text-xs text-stone-400 mt-1">${t('exp_badge_2_s')}</p>
+                </div>
+                <div class="bg-charcoal border border-gold/30 rounded-2xl p-4 text-center">
+                  <p class="font-display text-2xl font-bold text-gold">${t('exp_badge_3')}</p>
+                  <p class="text-xs text-stone-400 mt-1">${t('exp_badge_3_s')}</p>
+                </div>
+              </div>
+            </div>
+            <div class="lg:col-span-6 grid grid-cols-2 gap-4">
+              <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=800&q=80" alt="Hamra Barbershop Chairs" class="rounded-2xl h-64 w-full object-cover border border-white/10" />
+              <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=800&q=80" alt="Barbershop Interior Lighting" class="rounded-2xl h-64 w-full object-cover border border-white/10 mt-6" />
+            </div>
+          </div>
+
+          <!-- Our Philosophy -->
+          <div class="reveal-item bg-charcoal border border-white/10 rounded-3xl p-8 sm:p-12">
+            <h2 class="font-display text-3xl font-bold text-white mb-8">${t('phil_title')}</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+              <div class="space-y-3">
+                <div class="w-12 h-12 rounded-2xl bg-gold/15 border border-gold/40 text-gold flex items-center justify-center font-display text-xl font-bold">01</div>
+                <h3 class="font-display text-xl font-bold text-white">${t('phil_1_t')}</h3>
+                <p class="text-sm text-stone-400 leading-relaxed">${t('phil_1_d')}</p>
+              </div>
+              <div class="space-y-3">
+                <div class="w-12 h-12 rounded-2xl bg-gold/15 border border-gold/40 text-gold flex items-center justify-center font-display text-xl font-bold">02</div>
+                <h3 class="font-display text-xl font-bold text-white">${t('phil_2_t')}</h3>
+                <p class="text-sm text-stone-400 leading-relaxed">${t('phil_2_d')}</p>
+              </div>
+              <div class="space-y-3">
+                <div class="w-12 h-12 rounded-2xl bg-gold/15 border border-gold/40 text-gold flex items-center justify-center font-display text-xl font-bold">03</div>
+                <h3 class="font-display text-xl font-bold text-white">${t('phil_3_t')}</h3>
+                <p class="text-sm text-stone-400 leading-relaxed">${t('phil_3_d')}</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Team Introduction -->
+          <div class="reveal-item space-y-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+              <div>
+                <span class="text-xs uppercase tracking-[0.25em] text-gold font-bold">${t('barbers_eyebrow')}</span>
+                <h2 class="font-display text-3xl font-bold text-white mt-1">${t('barbers_title')}</h2>
+              </div>
+              <button onclick="navigateTo('booking')" class="gold-btn px-6 py-3 rounded-xl text-xs font-bold self-start">${t('cta_book')}</button>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              ${BARBERS.map(b => `
+                <div class="bg-charcoal border border-white/10 rounded-2xl p-5 text-center space-y-3">
+                  <img src="${b.image}" alt="${currentLang === 'en' ? b.nameEn : b.nameAr}" class="w-24 h-24 rounded-full object-cover object-top mx-auto border-2 border-gold" />
+                  <div>
+                    <h3 class="font-display text-lg font-bold text-white">${currentLang === 'en' ? b.nameEn : b.nameAr}</h3>
+                    <p class="text-xs text-gold">${currentLang === 'en' ? b.roleEn : b.roleAr}</p>
+                  </div>
+                  <p class="text-xs text-stone-400">${currentLang === 'en' ? b.bioEn : b.bioAr}</p>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // -------------------- SERVICES & PRICING VIEW --------------------
+    function getServicesHTML() {
+      const filtered = servicesFilter === 'all'
+        ? servicesData
+        : servicesData.filter(s => s.category === servicesFilter);
+
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+            <div>
+              <span class="text-xs uppercase tracking-[0.25em] text-gold font-bold">${t('services_eyebrow')}</span>
+              <h1 class="font-display text-4xl sm:text-5xl font-bold text-white mt-2">${t('services_title')}</h1>
+              <p class="text-stone-400 text-sm sm:text-base mt-2 max-w-2xl">${t('services_sub')}</p>
+            </div>
+
+            <!-- Category Filter Pills -->
+            <div class="flex flex-wrap gap-2">
+              ${[
+                { id: 'all', label: t('filter_all') },
+                { id: 'hair', label: t('filter_hair') },
+                { id: 'beard', label: t('filter_beard') },
+                { id: 'packages', label: t('filter_packages') }
+              ].map(tab => `
+                <button onclick="servicesFilter='${tab.id}'; renderView('services');"
+                        class="px-4 py-2.5 rounded-xl text-xs font-bold transition-all ${servicesFilter === tab.id ? 'gold-btn' : 'bg-charcoal text-stone-300 border border-white/10 hover:border-gold/40'}">
+                  ${tab.label}
+                </button>
+              `).join('')}
+            </div>
+          </div>
+
+          <!-- Complete Service Menu Grid (All 8 Required Services) -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            ${filtered.map(srv => `
+              <div class="reveal-item bg-charcoal border border-white/10 hover:border-gold/50 rounded-2xl overflow-hidden flex flex-col sm:flex-row group transition-all">
+                <div class="sm:w-48 h-52 sm:h-auto shrink-0 overflow-hidden relative">
+                  <img src="${srv.image}" alt="${currentLang === 'en' ? srv.nameEn : srv.nameAr}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                </div>
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                  <div>
+                    <div class="flex items-start justify-between gap-3">
+                      <h3 class="font-display text-xl font-bold text-white">${currentLang === 'en' ? srv.nameEn : srv.nameAr}</h3>
+                      <span class="font-display text-2xl font-bold text-gold shrink-0">$${srv.price}</span>
+                    </div>
+                    <div class="inline-flex items-center gap-1.5 text-xs text-stone-400 mt-1 bg-white/5 px-2.5 py-1 rounded-lg">
+                      <span>⏱ ${srv.duration} ${t('mins')}</span>
+                    </div>
+                    <p class="text-sm text-stone-300 mt-3 leading-relaxed">${currentLang === 'en' ? srv.descEn : srv.descAr}</p>
+                  </div>
+                  <div class="pt-5 flex items-center justify-between gap-3">
+                    <button onclick="navigateTo('booking', { serviceId: '${srv.id}' })" class="gold-btn px-5 py-2.5 rounded-xl text-xs font-bold w-full sm:w-auto">
+                      ${t('book_this')} →
+                    </button>
+                  </div>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // -------------------- OUR BARBERS VIEW --------------------
+    function getBarbersHTML() {
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+          <div class="max-w-3xl mb-12">
+            <span class="text-xs uppercase tracking-[0.25em] text-gold font-bold">${t('barbers_eyebrow')}</span>
+            <h1 class="font-display text-4xl sm:text-5xl font-bold text-white mt-2">${t('barbers_title')}</h1>
+            <p class="text-stone-400 text-base mt-3">${t('barbers_sub')}</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            ${BARBERS.map(b => {
+              const specs = currentLang === 'en' ? b.specialtiesEn : b.specialtiesAr;
+              return `
+                <div class="reveal-item bg-charcoal border border-white/10 hover:border-gold/40 rounded-3xl overflow-hidden flex flex-col sm:flex-row group transition-all">
+                  <div class="sm:w-56 h-72 sm:h-auto shrink-0 relative overflow-hidden">
+                    <img src="${b.image}" alt="${currentLang === 'en' ? b.nameEn : b.nameAr}" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+                    <div class="absolute top-3 start-3 bg-obsidian/90 border border-gold/40 text-gold text-xs font-bold px-3 py-1 rounded-full">
+                      ${b.exp} ${t('years_exp')}
+                    </div>
+                  </div>
+                  <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between">
+                    <div>
+                      <h2 class="font-display text-2xl font-bold text-white">${currentLang === 'en' ? b.nameEn : b.nameAr}</h2>
+                      <p class="text-xs text-gold font-semibold uppercase tracking-wider mt-1">${currentLang === 'en' ? b.roleEn : b.roleAr}</p>
+                      
+                      <div class="flex flex-wrap gap-1.5 mt-4">
+                        ${specs.map(sp => `<span class="text-[11px] bg-white/5 border border-white/10 text-stone-200 px-2.5 py-1 rounded-lg">${sp}</span>`).join('')}
+                      </div>
+
+                      <p class="text-sm text-stone-300 mt-4 leading-relaxed">${currentLang === 'en' ? b.bioEn : b.bioAr}</p>
+                    </div>
+
+                    <div class="pt-6">
+                      <button onclick="navigateTo('booking', { barberId: '${b.id}' })" class="gold-btn w-full py-3 rounded-xl text-xs font-bold">
+                        ${t('book_with')} ${currentLang === 'en' ? b.nameEn : b.nameAr}
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // -------------------- UNDER-60-SECOND APPOINTMENT BOOKING VIEW --------------------
+    function getBookingHTML() {
+      // If booking was just confirmed, show the Instant Automatic Confirmation Screen
+      if (bookingState.lastConfirmedBooking) {
+        const bk = bookingState.lastConfirmedBooking;
+        const srv = servicesData.find(s => s.id === bk.serviceId) || servicesData[0];
+        const brb = BARBERS.find(b => b.id === bk.barberId) || BARBERS[0];
+        const srvName = currentLang === 'en' ? srv.nameEn : srv.nameAr;
+        const brbName = currentLang === 'en' ? brb.nameEn : brb.nameAr;
+
+        const emailSubject = encodeURIComponent(`New Appointment [${bk.id}] - ${bk.customerName} (${bk.date} at ${bk.time})`);
+        const emailBody = encodeURIComponent(
+          `The Marlowe Club - New Booking Confirmation\n` +
+          `Reference: ${bk.id}\n` +
+          `Client: ${bk.customerName}\n` +
+          `Phone: ${bk.customerPhone}\n` +
+          `Service: ${srv.nameEn} ($${srv.price} / ${srv.duration} mins)\n` +
+          `Barber: ${brb.nameEn}\n` +
+          `Date & Time: ${bk.date} at ${bk.time}\n` +
+          `Special Requests: ${bk.notes || 'None'}`
+        );
+
+        const waMsg = encodeURIComponent(
+          `Hello The Marlowe Club Beirut! 👋\n` +
+          `I just booked an appointment online:\n` +
+          `• Ref: *${bk.id}*\n` +
+          `• Name: *${bk.customerName}*\n` +
+          `• Service: *${srv.nameEn}* ($${srv.price})\n` +
+          `• Barber: *${brb.nameEn}*\n` +
+          `• Date & Time: *${bk.date} at ${bk.time}*`
+        );
+
+        return `
+          <div class="view-panel max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="bg-charcoal border border-gold/50 rounded-3xl p-8 sm:p-10 shadow-2xl space-y-6">
+              <div class="flex items-center gap-4">
+                <div class="w-14 h-14 rounded-2xl bg-emerald-500/20 border border-emerald-500/40 text-emerald-400 flex items-center justify-center shrink-0">
+                  <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                </div>
+                <div>
+                  <span class="text-xs uppercase tracking-[0.22em] text-gold font-bold">${t('confirmed_badge')} • #${bk.id}</span>
+                  <h1 class="font-display text-3xl font-bold text-white mt-1">${t('confirmed_title')}</h1>
+                </div>
+              </div>
+
+              <p class="text-sm text-stone-300 leading-relaxed">${t('confirmed_sub')}</p>
+
+              <!-- Receipt Summary Card -->
+              <div class="bg-obsidian border border-white/10 rounded-2xl p-6 space-y-3 text-sm">
+                <div class="flex justify-between py-1.5 border-b border-white/10">
+                  <span class="text-stone-400">${currentLang === 'en' ? 'Booking Reference' : 'رقم الحجز'}</span>
+                  <span class="font-mono font-bold text-gold">${bk.id}</span>
+                </div>
+                <div class="flex justify-between py-1.5 border-b border-white/10">
+                  <span class="text-stone-400">${currentLang === 'en' ? 'Client' : 'العميل'}</span>
+                  <span class="text-white font-semibold">${bk.customerName} (${bk.customerPhone})</span>
+                </div>
+                <div class="flex justify-between py-1.5 border-b border-white/10">
+                  <span class="text-stone-400">${currentLang === 'en' ? 'Service' : 'الخدمة'}</span>
+                  <span class="text-white font-semibold">${srvName} ($${srv.price} • ${srv.duration} ${t('mins')})</span>
+                </div>
+                <div class="flex justify-between py-1.5 border-b border-white/10">
+                  <span class="text-stone-400">${currentLang === 'en' ? 'Master Barber' : 'الحلاق'}</span>
+                  <span class="text-white font-semibold">${brbName}</span>
+                </div>
+                <div class="flex justify-between py-1.5">
+                  <span class="text-stone-400">${currentLang === 'en' ? 'Date & Time' : 'التاريخ والوقت'}</span>
+                  <span class="text-gold font-bold">${bk.date} • ${bk.time}</span>
+                </div>
+              </div>
+
+              <!-- Email Dispatch & WhatsApp Integration Buttons -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                <a href="https://wa.me/96170456789?text=${waMsg}" target="_blank" rel="noopener"
+                   class="flex items-center justify-center gap-2.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm py-4 px-5 rounded-xl shadow-lg transition-all">
+                  <span>${t('send_wa_btn')}</span>
+                </a>
+                <a href="mailto:bookings@marloweclub.example?subject=${emailSubject}&body=${emailBody}"
+                   onclick="showToast('Email Prepared', 'Dispatching booking details to bookings@marloweclub.example')"
+                   class="flex items-center justify-center gap-2.5 gold-btn font-bold text-xs sm:text-sm py-4 px-5 rounded-xl shadow-lg">
+                  <span>${t('send_email_btn')}</span>
+                </a>
+              </div>
+
+              <div class="pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
+                <button onclick="bookingState.lastConfirmedBooking = null; bookingState.time = ''; renderView('booking');" class="text-xs text-gold hover:underline font-semibold">
+                  ${t('book_another_btn')}
+                </button>
+                <button onclick="openMyBookingsModal()" class="text-xs text-stone-400 hover:text-white">
+                  ${t('my_bookings_btn')} →
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      // Build next 14 days strip for fast 1-tap date selection
+      const dateStrip = [];
+      for (let i = 0; i < 14; i++) {
+        const dStr = getLocalDateStr(i);
+        const [y, m, d] = dStr.split('-').map(Number);
+        const dt = new Date(y, m - 1, d);
+        const dayName = dt.toLocaleDateString(currentLang === 'en' ? 'en-US' : 'ar-LB', { weekday: 'short' });
+        const monthDay = dt.toLocaleDateString(currentLang === 'en' ? 'en-US' : 'ar-LB', { month: 'short', day: 'numeric' });
+        dateStrip.push({ dStr, dayName, monthDay });
+      }
+
+      const slots = generateTimeSlotsForDate(bookingState.date);
+      const selectedService = servicesData.find(s => s.id === bookingState.serviceId) || servicesData[0];
+      const selectedBarberObj = bookingState.barberId === 'any'
+        ? { nameEn: t('any_barber'), nameAr: t('any_barber') }
+        : (BARBERS.find(b => b.id === bookingState.barberId) || BARBERS[0]);
+
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <div class="max-w-3xl mb-10">
+            <span class="text-xs uppercase tracking-[0.25em] text-gold font-bold">${t('booking_eyebrow')}</span>
+            <h1 class="font-display text-3xl sm:text-5xl font-bold text-white mt-2">${t('booking_title')}</h1>
+            <p class="text-stone-400 text-sm sm:text-base mt-2">${t('booking_sub')}</p>
+          </div>
+
+          <form onsubmit="handleBookingSubmit(event)" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <!-- LEFT 8 COLS: FAST 4-STEP SELECTION -->
+            <div class="lg:col-span-8 space-y-8">
+              
+              <!-- STEP 1: SERVICE -->
+              <div class="bg-charcoal border border-white/10 rounded-2xl p-6 space-y-4">
+                <h2 class="font-display text-xl font-bold text-white">${t('step_1')}</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  ${servicesData.map(srv => {
+                    const active = bookingState.serviceId === srv.id;
+                    return `
+                      <button type="button" onclick="bookingState.serviceId='${srv.id}'; renderView('booking');"
+                              class="text-start p-4 rounded-xl border transition-all flex items-center justify-between gap-3 ${active ? 'bg-gold/15 border-gold shadow-md' : 'bg-obsidian border-white/10 hover:border-white/25'}">
+                        <div>
+                          <p class="font-bold text-sm text-white">${currentLang === 'en' ? srv.nameEn : srv.nameAr}</p>
+                          <p class="text-xs text-stone-400 mt-0.5">⏱ ${srv.duration} ${t('mins')}</p>
+                        </div>
+                        <span class="font-display text-lg font-bold ${active ? 'text-gold' : 'text-stone-300'}">$${srv.price}</span>
+                      </button>
+                    `;
+                  }).join('')}
+                </div>
+              </div>
+
+              <!-- STEP 2: BARBER -->
+              <div class="bg-charcoal border border-white/10 rounded-2xl p-6 space-y-4">
+                <h2 class="font-display text-xl font-bold text-white">${t('step_2')}</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                  <!-- First Available Option -->
+                  <button type="button" onclick="bookingState.barberId='any'; bookingState.time=''; renderView('booking');"
+                          class="text-start p-3.5 rounded-xl border transition-all flex items-center gap-3 ${bookingState.barberId === 'any' ? 'bg-gold/15 border-gold' : 'bg-obsidian border-white/10 hover:border-white/25'}">
+                    <div class="w-11 h-11 rounded-full bg-gold/20 text-gold flex items-center justify-center font-bold shrink-0">⚡</div>
+                    <div>
+                      <p class="font-bold text-xs text-white">${t('any_barber')}</p>
+                      <p class="text-[11px] text-stone-400 line-clamp-1">${t('any_barber_sub')}</p>
+                    </div>
+                  </button>
+
+                  ${BARBERS.map(b => {
+                    const active = bookingState.barberId === b.id;
+                    return `
+                      <button type="button" onclick="bookingState.barberId='${b.id}'; bookingState.time=''; renderView('booking');"
+                              class="text-start p-3.5 rounded-xl border transition-all flex items-center gap-3 ${active ? 'bg-gold/15 border-gold' : 'bg-obsidian border-white/10 hover:border-white/25'}">
+                        <img src="${b.image}" alt="${b.nameEn}" class="w-11 h-11 rounded-full object-cover object-top shrink-0 border border-gold/40" />
+                        <div>
+                          <p class="font-bold text-xs text-white">${currentLang === 'en' ? b.nameEn : b.nameAr}</p>
+                          <p class="text-[11px] text-gold">${b.exp} ${t('years_exp')}</p>
+                        </div>
+                      </button>
+                    `;
+                  }).join('')}
+                </div>
+              </div>
+
+              <!-- STEP 3: DATE & ANTI-DOUBLE-BOOKING TIME SLOTS -->
+              <div class="bg-charcoal border border-white/10 rounded-2xl p-6 space-y-5">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <h2 class="font-display text-xl font-bold text-white">${t('step_3')}</h2>
+                  <input type="date" value="${bookingState.date}" min="${getLocalDateStr(0)}"
+                         onchange="bookingState.date=this.value; bookingState.time=''; renderView('booking');"
+                         class="px-3 py-1.5 rounded-xl bg-obsidian border border-white/15 text-xs text-white focus:border-gold focus:outline-none" />
+                </div>
+
+                <!-- Horizontal 14-day Quick Date Strip -->
+                <div class="flex gap-2.5 overflow-x-auto no-scrollbar pb-1">
+                  ${dateStrip.map(d => {
+                    const active = bookingState.date === d.dStr;
+                    return `
+                      <button type="button" onclick="bookingState.date='${d.dStr}'; bookingState.time=''; renderView('booking');"
+                              class="shrink-0 px-4 py-3 rounded-xl border text-center transition-all min-w-[84px] ${active ? 'gold-btn font-bold border-gold' : 'bg-obsidian border-white/10 text-stone-300 hover:border-gold/40'}">
+                        <span class="block text-[11px] uppercase opacity-80">${d.dayName}</span>
+                        <span class="block text-xs font-bold mt-0.5">${d.monthDay}</span>
+                      </button>
+                    `;
+                  }).join('')}
+                </div>
+
+                <!-- Time Slots Grid -->
+                <div>
+                  <div class="flex items-center justify-between text-xs text-stone-400 mb-3">
+                    <span>${t('select_time_lbl')}</span>
+                    <div class="flex items-center gap-3">
+                      <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-gold"></span> ${t('slot_available')}</span>
+                      <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-stone-600"></span> ${t('slot_booked')}</span>
+                    </div>
+                  </div>
+                  <div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-2.5">
+                    ${slots.map(s => {
+                      const booked = isSlotBooked(bookingState.barberId, bookingState.date, s.time24);
+                      const disabled = booked || s.isPast;
+                      const selected = bookingState.time === s.time24 && !disabled;
+
+                      if (disabled) {
+                        return `
+                          <button type="button" disabled class="py-2.5 px-2 rounded-xl bg-white/[0.03] border border-white/5 text-stone-600 text-xs line-through cursor-not-allowed">
+                            ${s.label}
+                          </button>
+                        `;
+                      }
+                      return `
+                        <button type="button" onclick="bookingState.time='${s.time24}'; renderView('booking');"
+                                class="py-2.5 px-2 rounded-xl border text-xs font-semibold transition-all ${selected ? 'gold-btn font-bold border-gold shadow-md' : 'bg-obsidian border-white/15 text-stone-200 hover:border-gold'}">
+                          ${s.label}
+                        </button>
+                      `;
+                    }).join('')}
+                  </div>
+                </div>
+              </div>
+
+              <!-- STEP 4: CUSTOMER DETAILS -->
+              <div class="bg-charcoal border border-white/10 rounded-2xl p-6 space-y-4">
+                <h2 class="font-display text-xl font-bold text-white">${t('step_4')}</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs text-stone-300 font-semibold mb-1.5">${t('full_name_lbl')}</label>
+                    <input type="text" required value="${bookingState.customerName}" oninput="bookingState.customerName=this.value"
+                           placeholder="${t('full_name_ph')}"
+                           class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm text-white focus:border-gold focus:outline-none" />
+                  </div>
+                  <div>
+                    <label class="block text-xs text-stone-300 font-semibold mb-1.5">${t('phone_lbl')}</label>
+                    <input type="tel" required dir="ltr" value="${bookingState.customerPhone}" oninput="bookingState.customerPhone=this.value"
+                           placeholder="${t('phone_ph')}"
+                           class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm text-white focus:border-gold focus:outline-none" />
+                  </div>
+                </div>
+                <div>
+                  <label class="block text-xs text-stone-300 font-semibold mb-1.5">${t('notes_lbl')}</label>
+                  <input type="text" value="${bookingState.notes}" oninput="bookingState.notes=this.value"
+                         placeholder="${t('notes_ph')}"
+                         class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm text-white focus:border-gold focus:outline-none" />
+                </div>
+              </div>
+            </div>
+
+            <!-- RIGHT 4 COLS: STICKY LIVE SUMMARY & SUBMIT -->
+            <div class="lg:col-span-4 lg:sticky lg:top-24 bg-charcoal border border-gold/40 rounded-3xl p-6 shadow-2xl space-y-5">
+              <h3 class="font-display text-xl font-bold text-white border-b border-white/10 pb-3">${t('summary_title')}</h3>
+              
+              <div class="space-y-3 text-sm">
+                <div class="flex justify-between">
+                  <span class="text-stone-400">${currentLang === 'en' ? 'Service' : 'الخدمة'}</span>
+                  <span class="text-white font-semibold">${currentLang === 'en' ? selectedService.nameEn : selectedService.nameAr}</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-stone-400">${currentLang === 'en' ? 'Duration' : 'المدة'}</span>
+                  <span class="text-stone-200">${selectedService.duration} ${t('mins')}</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-stone-400">${currentLang === 'en' ? 'Barber' : 'الحلاق'}</span>
+                  <span class="text-white font-semibold">${currentLang === 'en' ? selectedBarberObj.nameEn : selectedBarberObj.nameAr}</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-stone-400">${currentLang === 'en' ? 'Date' : 'التاريخ'}</span>
+                  <span class="text-white font-semibold">${bookingState.date}</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-stone-400">${currentLang === 'en' ? 'Time' : 'الوقت'}</span>
+                  <span class="${bookingState.time ? 'text-gold font-bold' : 'text-amber-400 text-xs'}">
+                    ${bookingState.time || (currentLang === 'en' ? 'Select a time slot' : 'اختر الوقت')}
+                  </span>
+                </div>
+              </div>
+
+              <div class="border-t border-white/10 pt-4 flex items-center justify-between">
+                <span class="text-sm text-stone-300 font-semibold">${t('total_lbl')}</span>
+                <span class="font-display text-3xl font-bold text-gold">$${selectedService.price}</span>
+              </div>
+
+              <button type="submit" class="gold-btn w-full py-4 rounded-xl text-sm font-bold shadow-xl">
+                ${t('confirm_booking_btn')}
+              </button>
+
+              <p class="text-[11px] text-stone-400 text-center leading-relaxed">
+                ${currentLang === 'en'
+                  ? 'Instant slot lock • Automatic Email & WhatsApp confirmation available immediately.'
+                  : 'تثبيت فوري للموعد • تأكيد مباشر عبر البريد الإلكتروني وواتساب.'}
+              </p>
+            </div>
+          </form>
+        </div>
+      `;
+    }
+
+    function handleBookingSubmit(e) {
+      e.preventDefault();
+      if (!bookingState.time) {
+        showToast(
+          currentLang === 'en' ? 'Select a Time Slot' : 'اختر الوقت المناسب',
+          currentLang === 'en' ? 'Please tap an available time slot before confirming.' : 'يرجى اختيار وقت متاح من الجدول قبل تأكيد الحجز.'
+        );
+        return;
+      }
+
+      // Final real-time race-condition check against double bookings
+      if (isSlotBooked(bookingState.barberId, bookingState.date, bookingState.time)) {
+        showToast(
+          currentLang === 'en' ? 'Slot Just Taken' : 'الموعد محجوز للتو',
+          currentLang === 'en' ? 'That slot was just reserved. Please pick another available time.' : 'تم حجز هذا الوقت للتو، يرجى اختيار موعد آخر.'
+        );
+        bookingState.time = '';
+        renderView('booking');
+        return;
+      }
+
+      const assignedBarberId = resolveAvailableBarber(bookingState.barberId, bookingState.date, bookingState.time);
+      const newBooking = {
+        id: 'GC-' + Math.floor(1000 + Math.random() * 9000),
+        serviceId: bookingState.serviceId,
+        barberId: assignedBarberId,
+        date: bookingState.date,
+        time: bookingState.time,
+        customerName: bookingState.customerName.trim(),
+        customerPhone: bookingState.customerPhone.trim(),
+        notes: bookingState.notes.trim(),
+        seeded: false
+      };
+
+      bookingsData.unshift(newBooking);
+      localStorage.setItem('gc_bookings', JSON.stringify(bookingsData));
+      updateBookingBadge();
+
+      bookingState.lastConfirmedBooking = newBooking;
+      showToast(
+        currentLang === 'en' ? 'Booking Confirmed!' : 'تم تأكيد حجزك!',
+        `${newBooking.date} at ${newBooking.time} (#${newBooking.id})`
+      );
+      renderView('booking');
+    }
+
+    // -------------------- GALLERY VIEW --------------------
+    function getGalleryHTML() {
+      const items = galleryFilter === 'all'
+        ? GALLERY_ITEMS
+        : GALLERY_ITEMS.filter(g => g.cat === galleryFilter);
+
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+            <div>
+              <span class="text-xs uppercase tracking-[0.25em] text-gold font-bold">${t('gallery_eyebrow')}</span>
+              <h1 class="font-display text-4xl sm:text-5xl font-bold text-white mt-2">${t('gallery_title')}</h1>
+              <p class="text-stone-400 text-sm sm:text-base mt-2 max-w-2xl">${t('gallery_sub')}</p>
+            </div>
+
+            <div class="flex flex-wrap gap-2">
+              ${[
+                { id: 'all', label: t('gal_all') },
+                { id: 'fades', label: t('gal_fades') },
+                { id: 'transforms', label: t('gal_transforms') },
+                { id: 'beards', label: t('gal_beards') },
+                { id: 'interior', label: t('gal_interior') },
+                { id: 'team', label: t('gal_team') }
+              ].map(f => `
+                <button onclick="galleryFilter='${f.id}'; renderView('gallery');"
+                        class="px-4 py-2 rounded-xl text-xs font-bold transition-all ${galleryFilter === f.id ? 'gold-btn' : 'bg-charcoal text-stone-300 border border-white/10 hover:border-gold/40'}">
+                  ${f.label}
+                </button>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            ${items.map(item => `
+              <div onclick="openLightbox(${item.id})"
+                   class="reveal-item relative h-80 rounded-2xl overflow-hidden border border-white/10 hover:border-gold/50 cursor-pointer group">
+                <img src="${item.img}" alt="${currentLang === 'en' ? item.titleEn : item.titleAr}"
+                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent opacity-90 group-hover:opacity-100 transition-opacity"></div>
+                <div class="absolute bottom-4 start-4 end-4">
+                  <span class="text-[10px] uppercase tracking-widest text-gold font-bold">${item.cat}</span>
+                  <h3 class="font-display text-lg font-bold text-white mt-0.5">${currentLang === 'en' ? item.titleEn : item.titleAr}</h3>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // -------------------- CONTACT US VIEW --------------------
+    function getContactHTML() {
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+          <div class="max-w-3xl mb-12">
+            <span class="text-xs uppercase tracking-[0.25em] text-gold font-bold">${t('contact_eyebrow')}</span>
+            <h1 class="font-display text-4xl sm:text-5xl font-bold text-white mt-2">${t('contact_title')}</h1>
+            <p class="text-stone-400 text-base mt-2">${t('contact_sub')}</p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <!-- Direct Channels & Hours -->
+            <div class="lg:col-span-5 space-y-6">
+              <div class="bg-charcoal border border-white/10 rounded-2xl p-6 space-y-5">
+                <div>
+                  <span class="text-xs text-gold uppercase tracking-widest font-bold">${currentLang === 'en' ? 'Phone & WhatsApp' : 'الهاتف وواتساب'}</span>
+                  <div class="mt-2 flex flex-col gap-2.5">
+                    <a href="tel:+96170456789" dir="ltr" class="text-xl font-bold text-white hover:text-gold transition-colors">+961 70 456 789</a>
+                    <a href="https://wa.me/96170456789" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs py-3 px-4 rounded-xl transition-all">
+                      <span>${currentLang === 'en' ? 'Chat Instantly on WhatsApp' : 'تواصل معنا فوراً عبر واتساب'}</span>
+                    </a>
+                  </div>
+                </div>
+
+                <div class="border-t border-white/10 pt-4">
+                  <span class="text-xs text-gold uppercase tracking-widest font-bold">Instagram</span>
+                  <a href="https://instagram.com/marloweclub" target="_blank" rel="noopener" class="block text-base font-semibold text-white hover:text-gold mt-1">@marloweclub</a>
+                </div>
+
+                <div class="border-t border-white/10 pt-4">
+                  <span class="text-xs text-gold uppercase tracking-widest font-bold">${currentLang === 'en' ? 'Address' : 'العنوان'}</span>
+                  <p class="text-base font-semibold text-white mt-1">${t('address_val')}</p>
+                </div>
+
+                <div class="border-t border-white/10 pt-4 space-y-2 text-sm">
+                  <span class="text-xs text-gold uppercase tracking-widest font-bold block">${t('hours_title')}</span>
+                  <div class="flex justify-between text-stone-300">
+                    <span>${t('mon_sat')}</span>
+                    <span class="text-white font-semibold">9 AM – 9 PM</span>
+                  </div>
+                  <div class="flex justify-between text-stone-300">
+                    <span>${t('sunday')}</span>
+                    <span class="text-gold font-semibold">10 AM – 6 PM</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Embedded Google/OSM Map -->
+              <div class="h-64 rounded-2xl overflow-hidden border border-white/15">
+                <iframe
+                  title="Hamra Beirut Map"
+                  src="https://www.openstreetmap.org/export/embed.html?bbox=35.4740%2C33.8920%2C35.4900%2C33.9005&layer=mapnik&marker=33.8963%2C35.4823"
+                  class="w-full h-full grayscale contrast-125 invert-[0.88]"
+                  loading="lazy">
+                </iframe>
+              </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="lg:col-span-7 bg-charcoal border border-white/10 rounded-3xl p-8">
+              <h2 class="font-display text-2xl font-bold text-white mb-6">${t('contact_form_title')}</h2>
+              <form onsubmit="handleContactSubmit(event)" class="space-y-5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs text-stone-300 font-semibold mb-1.5">${t('full_name_lbl')}</label>
+                    <input type="text" required placeholder="${t('full_name_ph')}" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm text-white focus:border-gold focus:outline-none" />
+                  </div>
+                  <div>
+                    <label class="block text-xs text-stone-300 font-semibold mb-1.5">${t('phone_lbl')}</label>
+                    <input type="tel" required dir="ltr" placeholder="${t('phone_ph')}" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm text-white focus:border-gold focus:outline-none" />
+                  </div>
+                </div>
+                <div>
+                  <label class="block text-xs text-stone-300 font-semibold mb-1.5">Email</label>
+                  <input type="email" required placeholder="you@example.com" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm text-white focus:border-gold focus:outline-none" />
+                </div>
+                <div>
+                  <label class="block text-xs text-stone-300 font-semibold mb-1.5">${t('contact_msg_lbl')}</label>
+                  <textarea rows="5" required placeholder="${t('contact_msg_ph')}" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm text-white focus:border-gold focus:outline-none"></textarea>
+                </div>
+                <button type="submit" class="gold-btn px-8 py-4 rounded-xl text-sm font-bold shadow-lg">
+                  ${t('contact_send_btn')}
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 8. MODALS, REVIEWS, LIGHTBOX & LIVE PRICE MANAGER
+    // =========================================================================
+    function showToast(title, msg) {
+      const banner = document.getElementById('toastBanner');
+      document.getElementById('toastTitle').textContent = title;
+      document.getElementById('toastMsg').textContent = msg;
+      banner.classList.remove('opacity-0', 'translate-y-[-12px]', 'pointer-events-none');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        banner.classList.add('opacity-0', 'translate-y-[-12px]', 'pointer-events-none');
+      }, 4000);
+    }
+
+    function openLightbox(id) {
+      const item = GALLERY_ITEMS.find(g => g.id === id);
+      if (!item) return;
+      document.getElementById('lightboxImg').src = item.img;
+      document.getElementById('lightboxCat').textContent = item.cat;
+      document.getElementById('lightboxTitle').textContent = currentLang === 'en' ? item.titleEn : item.titleAr;
+      document.getElementById('lightboxModal').classList.remove('hidden');
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightboxModal').classList.add('hidden');
+    }
+
+    function openMyBookingsModal() {
+      const list = document.getElementById('myBookingsList');
+      if (bookingsData.length === 0) {
+        list.innerHTML = `<p class="text-sm text-stone-400 py-4 text-center">No bookings yet.</p>`;
+      } else {
+        list.innerHTML = bookingsData.map(bk => {
+          const srv = servicesData.find(s => s.id === bk.serviceId) || servicesData[0];
+          const brb = BARBERS.find(b => b.id === bk.barberId) || BARBERS[0];
+          return `
+            <div class="bg-obsidian border border-white/10 rounded-xl p-4 flex items-center justify-between gap-3">
+              <div>
+                <div class="flex items-center gap-2">
+                  <span class="text-xs font-mono font-bold text-gold">${bk.id}</span>
+                  <span class="text-xs text-stone-400">• ${bk.date} @ ${bk.time}</span>
+                </div>
+                <p class="text-sm font-bold text-white mt-0.5">${currentLang === 'en' ? srv.nameEn : srv.nameAr} — ${bk.customerName}</p>
+                <p class="text-xs text-stone-400">${currentLang === 'en' ? brb.nameEn : brb.nameAr}</p>
+              </div>
+              ${!bk.seeded ? `
+                <button onclick="cancelBooking('${bk.id}')" class="text-xs text-rose-400 hover:text-rose-300 px-2.5 py-1.5 rounded-lg bg-rose-500/10">
+                  ${currentLang === 'en' ? 'Cancel' : 'إلغاء'}
+                </button>
+              ` : `<span class="text-[10px] text-stone-500 uppercase">Locked</span>`}
+            </div>
+          `;
+        }).join('');
+      }
+      document.getElementById('myBookingsModal').classList.remove('hidden');
+    }
+
+    function closeMyBookingsModal() {
+      document.getElementById('myBookingsModal').classList.add('hidden');
+    }
+
+    function cancelBooking(id) {
+      bookingsData = bookingsData.filter(b => b.id !== id);
+      localStorage.setItem('gc_bookings', JSON.stringify(bookingsData));
+      updateBookingBadge();
+      openMyBookingsModal();
+      if (currentView === 'booking') renderView('booking');
+      showToast('Cancelled', `Appointment ${id} removed and time slot reopened.`);
+    }
+
+    function openPriceManagerModal() {
+      const container = document.getElementById('priceManagerList');
+      container.innerHTML = servicesData.map((srv, idx) => `
+        <div class="bg-obsidian border border-white/10 rounded-xl p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <p class="text-sm font-bold text-white">${currentLang === 'en' ? srv.nameEn : srv.nameAr}</p>
+            <p class="text-[11px] text-stone-400">${srv.nameEn} / ${srv.nameAr}</p>
+          </div>
+          <div class="flex items-center gap-3">
+            <label class="text-xs text-stone-400 flex items-center gap-1.5">
+              <span>$</span>
+              <input type="number" min="1" max="500" value="${srv.price}"
+                     onchange="updateServiceField(${idx}, 'price', Number(this.value))"
+                     class="w-20 px-2.5 py-1.5 rounded-lg bg-charcoal border border-white/15 text-white text-xs font-bold focus:border-gold focus:outline-none" />
+            </label>
+            <label class="text-xs text-stone-400 flex items-center gap-1.5">
+              <input type="number" min="5" max="240" step="5" value="${srv.duration}"
+                     onchange="updateServiceField(${idx}, 'duration', Number(this.value))"
+                     class="w-20 px-2.5 py-1.5 rounded-lg bg-charcoal border border-white/15 text-white text-xs font-bold focus:border-gold focus:outline-none" />
+              <span>${t('mins')}</span>
+            </label>
+          </div>
+        </div>
+      `).join('');
+      document.getElementById('priceManagerModal').classList.remove('hidden');
+    }
+
+    function closePriceManagerModal() {
+      document.getElementById('priceManagerModal').classList.add('hidden');
+    }
+
+    function updateServiceField(index, field, value) {
+      if (value > 0) {
+        servicesData[index][field] = value;
+        localStorage.setItem('gc_services', JSON.stringify(servicesData));
+        renderView(currentView);
+      }
+    }
+
+    function resetDefaultServices() {
+      servicesData = JSON.parse(JSON.stringify(DEFAULT_SERVICES));
+      localStorage.setItem('gc_services', JSON.stringify(servicesData));
+      openPriceManagerModal();
+      renderView(currentView);
+      showToast('Reset Complete', 'All service prices restored to default.');
+    }
+
+    function toggleReviewForm() {
+      document.getElementById('addReviewBox').classList.toggle('hidden');
+    }
+
+    function submitNewReview(e) {
+      e.preventDefault();
+      const name = document.getElementById('revName').value.trim();
+      const service = document.getElementById('revService').value;
+      const text = document.getElementById('revText').value.trim();
+      if (!name || !text) return;
+
+      reviewsData.unshift({
+        name,
+        service,
+        rating: 5,
+        date: currentLang === 'en' ? 'Just now' : 'الآن',
+        textEn: text,
+        textAr: text
+      });
+      localStorage.setItem('gc_reviews', JSON.stringify(reviewsData));
+      showToast('Thank You!', 'Your 5-star review is now live.');
+      renderView('home');
+    }
+
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      e.target.reset();
+      showToast(
+        currentLang === 'en' ? 'Message Sent' : 'تم إرسال الرسالة',
+        currentLang === 'en' ? 'Our Hamra reception team will respond shortly.' : 'سيتواصل معك فريق الاستقبال في الحمرا قريباً.'
+      );
+    }
+
+    // =========================================================================
+    // 9. INITIALIZE APPLICATION ON LOAD
+    // =========================================================================
+    window.addEventListener('DOMContentLoaded', () => {
+      applyStaticTranslations();
+      renderView('home');
+    });
+  </script>
+
+<!-- SiteUp Digital watermark -->
+<div aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2147483646;background-image:url(&quot;data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='360' height='240'><text x='50%' y='50%' text-anchor='middle' dominant-baseline='middle' transform='rotate(-24 180 120)' font-family='Arial,Helvetica,sans-serif' font-size='22' font-weight='700' letter-spacing='3' fill='%23808080' fill-opacity='0.16'>SiteUp Digital</text></svg>&quot;);background-repeat:repeat;"></div>
+<div aria-hidden="true" style="position:fixed;left:12px;bottom:12px;pointer-events:none;z-index:2147483647;padding:6px 12px;border-radius:999px;background:rgba(17,17,17,.72);color:#fff;font:600 11px/1 Arial,Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase;">Template by SiteUp Digital</div>
+</body>
+</html>

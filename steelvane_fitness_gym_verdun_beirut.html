@@ -1,0 +1,1982 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary SEO Meta Tags -->
+  <title>Steelvane | Build Strength. Become Better. — Gym & Fitness in Verdun, Beirut</title>
+  <meta name="title" content="Steelvane | Build Strength. Become Better. — Gym & Fitness in Verdun, Beirut" />
+  <meta name="description" content="Steelvane in Verdun, Beirut: Build Strength. Become Better. High-energy weight training, cardio, functional fitness, group classes, personal training, and flexible memberships in Lebanon." />
+  <meta name="keywords" content="Steelvane Beirut, Gym Verdun Beirut, Fitness Club Lebanon, Personal Training Beirut, CrossFit Functional Training Beirut, نادي رياضي فردان بيروت, جيم بيروت" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#F97316" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Steelvane | Build Strength. Become Better. — Verdun, Beirut" />
+  <meta property="og:description" content="Modern strength, conditioning, group classes, and personal coaching in Verdun, Beirut, Lebanon." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1400&q=85" />
+
+  <!-- Structured Data (JSON-LD HealthAndBeautyBusiness / Gym) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HealthAndBeautyBusiness",
+    "name": "Steelvane",
+    "alternateName": "ستيلفين",
+    "description": "Build Strength. Become Better. High-energy fitness club, strength & conditioning facility, group studio, and personal training center in Verdun, Beirut.",
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1400&q=85",
+    "telephone": "+961-70-888-456",
+    "email": "info@steelvane.example",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Verdun Street",
+      "addressLocality": "Beirut",
+      "addressCountry": "LB"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 33.8880,
+      "longitude": 35.4840
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "06:00",
+        "closes": "23:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "07:00",
+        "closes": "22:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "08:00",
+        "closes": "18:00"
+      }
+    ],
+    "sameAs": [
+      "https://instagram.com/steelvane"
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts: Barlow Condensed & Plus Jakarta Sans (EN) + Cairo & Tajawal (AR) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700&family=Cairo:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#09090B',
+            charcoal: {
+              DEFAULT: '#141417',
+              elevated: '#1C1C21',
+              border: '#2A2A32'
+            },
+            volt: {
+              DEFAULT: '#F97316',
+              hover: '#EA580C',
+              glow: 'rgba(249, 115, 22, 0.28)'
+            },
+            bone: '#F4F4F5',
+            ash: '#A1A1AA'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #09090B;
+      color: #F4F4F5;
+      overflow-x: hidden;
+    }
+
+    html[lang="en"] body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+    html[lang="en"] .font-display {
+      font-family: 'Barlow Condensed', system-ui, sans-serif;
+      letter-spacing: 0.02em;
+    }
+
+    html[lang="ar"] body {
+      font-family: 'Cairo', 'Tajawal', system-ui, sans-serif;
+    }
+    html[lang="ar"] .font-display {
+      font-family: 'Tajawal', 'Cairo', sans-serif;
+      letter-spacing: 0;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #141417;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #3F3F46;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #F97316;
+    }
+
+    /* Athletic Orange Primary Button */
+    .btn-orange {
+      background: linear-gradient(135deg, #F97316 0%, #EA580C 100%);
+      color: #FFFFFF;
+      transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-orange:hover {
+      filter: brightness(1.08);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px -6px rgba(249, 115, 22, 0.45);
+    }
+    .btn-orange:active {
+      transform: translateY(0);
+    }
+
+    /* Smooth View Entrance */
+    .view-panel {
+      animation: athleticFade 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes athleticFade {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Scroll Reveal */
+    .reveal-card {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-card.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-obsidian text-bone antialiased selection:bg-volt selection:text-white">
+
+  <!-- TOP UTILITY BAR -->
+  <div class="bg-charcoal border-b border-charcoal-border text-xs text-ash">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-3">
+        <span class="inline-block w-2 h-2 rounded-full bg-volt animate-pulse"></span>
+        <span class="text-bone font-medium" data-i18n="top_loc">Verdun, Beirut • Lebanon</span>
+        <span class="hidden md:inline text-white/15">|</span>
+        <span class="hidden md:inline" id="topHoursText">Mon–Fri: 6 AM – 11 PM • Sat: 7 AM – 10 PM • Sun: 8 AM – 6 PM</span>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="tel:+96170888456" dir="ltr" class="hidden sm:inline hover:text-volt transition-colors font-semibold text-bone">+961 70 888 456</a>
+        <span class="hidden sm:inline text-white/15">|</span>
+
+        <!-- Admin Dashboard Button -->
+        <button onclick="navigateTo('admin')" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-charcoal-elevated hover:bg-volt text-bone hover:text-white border border-charcoal-border font-bold transition-all">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>
+          <span data-i18n="nav_admin">Admin Dashboard</span>
+        </button>
+
+        <!-- EN / AR Switcher -->
+        <button onclick="toggleLanguage()" id="langToggleBtn" class="px-3 py-1 rounded-full bg-volt hover:bg-volt-hover text-white font-bold transition-colors">
+          العربية
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY NAVIGATION HEADER -->
+  <header class="sticky top-0 z-40 bg-obsidian/95 backdrop-blur-md border-b border-charcoal-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo -->
+        <a href="#home" onclick="navigateTo('home'); return false;" class="flex items-center gap-3 group">
+          <div class="w-11 h-11 rounded-xl bg-volt text-white flex items-center justify-center shadow-lg shadow-volt/20 group-hover:scale-105 transition-transform">
+            <!-- Barbell / Iron Emblem SVG -->
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6.5 6.5v11M17.5 6.5v11M3 9.5v5M21 9.5v5M6.5 12h11" />
+            </svg>
+          </div>
+          <div>
+            <span class="font-display text-2xl sm:text-3xl font-extrabold uppercase tracking-wider text-white block leading-none" data-i18n="gym_name">Steelvane</span>
+            <span class="text-[10px] uppercase tracking-[0.24em] text-volt font-bold mt-1 block" data-i18n="gym_sub">Verdun • Beirut</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden xl:flex items-center gap-5 text-sm font-semibold">
+          <button onclick="navigateTo('home')" data-nav="home" class="nav-link text-volt transition-colors py-2" data-i18n="nav_home">Home</button>
+          <button onclick="navigateTo('about')" data-nav="about" class="nav-link text-ash hover:text-white transition-colors py-2" data-i18n="nav_about">About Us</button>
+          <button onclick="navigateTo('facilities')" data-nav="facilities" class="nav-link text-ash hover:text-white transition-colors py-2" data-i18n="nav_facilities">Facilities</button>
+          <button onclick="navigateTo('memberships')" data-nav="memberships" class="nav-link text-ash hover:text-white transition-colors py-2" data-i18n="nav_memberships">Memberships</button>
+          <button onclick="navigateTo('trainers')" data-nav="trainers" class="nav-link text-ash hover:text-white transition-colors py-2" data-i18n="nav_trainers">Trainers</button>
+          <button onclick="navigateTo('classes')" data-nav="classes" class="nav-link text-ash hover:text-white transition-colors py-2" data-i18n="nav_classes">Classes</button>
+          <button onclick="navigateTo('gallery')" data-nav="gallery" class="nav-link text-ash hover:text-white transition-colors py-2" data-i18n="nav_gallery">Gallery</button>
+          <button onclick="navigateTo('contact')" data-nav="contact" class="nav-link text-ash hover:text-white transition-colors py-2" data-i18n="nav_contact">Contact</button>
+        </nav>
+
+        <!-- Join Now CTA & Mobile Drawer Trigger -->
+        <div class="flex items-center gap-3">
+          <button onclick="navigateTo('register')" class="btn-orange px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold uppercase tracking-wider">
+            <span data-i18n="join_now">Join Now</span>
+          </button>
+
+          <button onclick="toggleMobileDrawer()" aria-label="Toggle Menu" class="xl:hidden p-2.5 rounded-xl bg-charcoal border border-charcoal-border text-bone hover:border-volt">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileDrawer" class="hidden xl:hidden bg-charcoal border-t border-charcoal-border px-4 pt-3 pb-6 space-y-1.5">
+      <button onclick="navigateTo('home'); toggleMobileDrawer();" class="block w-full text-start px-4 py-3 rounded-xl bg-charcoal-elevated text-volt font-bold" data-i18n="nav_home">Home</button>
+      <button onclick="navigateTo('about'); toggleMobileDrawer();" class="block w-full text-start px-4 py-3 rounded-xl text-bone hover:bg-charcoal-elevated" data-i18n="nav_about">About Us</button>
+      <button onclick="navigateTo('facilities'); toggleMobileDrawer();" class="block w-full text-start px-4 py-3 rounded-xl text-bone hover:bg-charcoal-elevated" data-i18n="nav_facilities">Facilities</button>
+      <button onclick="navigateTo('memberships'); toggleMobileDrawer();" class="block w-full text-start px-4 py-3 rounded-xl text-bone hover:bg-charcoal-elevated" data-i18n="nav_memberships">Memberships</button>
+      <button onclick="navigateTo('trainers'); toggleMobileDrawer();" class="block w-full text-start px-4 py-3 rounded-xl text-bone hover:bg-charcoal-elevated" data-i18n="nav_trainers">Trainers</button>
+      <button onclick="navigateTo('classes'); toggleMobileDrawer();" class="block w-full text-start px-4 py-3 rounded-xl text-bone hover:bg-charcoal-elevated" data-i18n="nav_classes">Classes</button>
+      <button onclick="navigateTo('gallery'); toggleMobileDrawer();" class="block w-full text-start px-4 py-3 rounded-xl text-bone hover:bg-charcoal-elevated" data-i18n="nav_gallery">Gallery</button>
+      <button onclick="navigateTo('contact'); toggleMobileDrawer();" class="block w-full text-start px-4 py-3 rounded-xl text-bone hover:bg-charcoal-elevated" data-i18n="nav_contact">Contact</button>
+      <button onclick="navigateTo('register'); toggleMobileDrawer();" class="block w-full text-start px-4 py-3 rounded-xl bg-volt text-white font-bold" data-i18n="join_now">Join Now</button>
+      <button onclick="navigateTo('admin'); toggleMobileDrawer();" class="block w-full text-start px-4 py-3 rounded-xl bg-charcoal-elevated border border-charcoal-border text-volt font-bold" data-i18n="nav_admin">Admin Dashboard</button>
+    </div>
+  </header>
+
+  <!-- MAIN DYNAMIC VIEW CONTAINER -->
+  <main id="appRoot" class="min-h-[75vh]"></main>
+
+  <!-- FOOTER -->
+  <footer class="bg-charcoal border-t border-charcoal-border mt-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <!-- Brand Column -->
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-volt text-white flex items-center justify-center">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M6.5 6.5v11M17.5 6.5v11M3 9.5v5M21 9.5v5M6.5 12h11" />
+              </svg>
+            </div>
+            <span class="font-display text-2xl font-extrabold uppercase text-white" data-i18n="gym_name">Steelvane</span>
+          </div>
+          <p class="text-sm text-ash leading-relaxed" data-i18n="footer_about">
+            Build Strength. Become Better. Verdun, Beirut’s high-energy strength, conditioning, studio, and personal training hub for every fitness level.
+          </p>
+          <div class="flex items-center gap-3 pt-1">
+            <a href="https://instagram.com/steelvane" target="_blank" rel="noopener" aria-label="Instagram" class="w-10 h-10 rounded-xl bg-charcoal-elevated hover:bg-volt text-bone hover:text-white border border-charcoal-border flex items-center justify-center transition-colors">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="https://wa.me/96170888456" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-10 h-10 rounded-xl bg-charcoal-elevated hover:bg-emerald-600 text-bone hover:text-white border border-charcoal-border flex items-center justify-center transition-colors">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Navigation -->
+        <div>
+          <h4 class="font-display text-xl font-bold uppercase text-white mb-4" data-i18n="footer_links">Quick Links</h4>
+          <ul class="space-y-2 text-sm text-ash">
+            <li><button onclick="navigateTo('memberships')" class="hover:text-volt transition-colors" data-i18n="nav_memberships">Memberships</button></li>
+            <li><button onclick="navigateTo('facilities')" class="hover:text-volt transition-colors" data-i18n="nav_facilities">Facilities</button></li>
+            <li><button onclick="navigateTo('trainers')" class="hover:text-volt transition-colors" data-i18n="nav_trainers">Trainers</button></li>
+            <li><button onclick="navigateTo('classes')" class="hover:text-volt transition-colors" data-i18n="nav_classes">Classes</button></li>
+            <li><button onclick="navigateTo('gallery')" class="hover:text-volt transition-colors" data-i18n="nav_gallery">Gallery</button></li>
+            <li><button onclick="navigateTo('admin')" class="text-volt font-semibold hover:underline" data-i18n="nav_admin">Admin Dashboard</button></li>
+          </ul>
+        </div>
+
+        <!-- Opening Hours -->
+        <div>
+          <h4 class="font-display text-xl font-bold uppercase text-white mb-4" data-i18n="hours_title">Opening Hours</h4>
+          <ul class="space-y-2.5 text-sm text-ash" id="footerHoursList">
+            <!-- Populated dynamically from gymHours state -->
+          </ul>
+        </div>
+
+        <!-- Verdun Beirut Contact -->
+        <div>
+          <h4 class="font-display text-xl font-bold uppercase text-white mb-4" data-i18n="footer_contact">Verdun, Beirut</h4>
+          <ul class="space-y-2.5 text-sm text-ash">
+            <li>📍 <span data-i18n="top_loc">Verdun, Beirut • Lebanon</span></li>
+            <li>📞 <a href="tel:+96170888456" dir="ltr" class="hover:text-volt text-bone font-medium">+961 70 888 456</a></li>
+            <li>✉️ <a href="mailto:info@steelvane.example" class="hover:text-volt text-bone">info@steelvane.example</a></li>
+            <li>📸 <a href="https://instagram.com/steelvane" target="_blank" rel="noopener" class="hover:text-volt text-volt font-semibold">@steelvane</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-charcoal-border mt-12 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ash">
+        <p>© 2026 <span data-i18n="gym_name">Steelvane</span> — Verdun, Beirut. <span data-i18n="rights">All rights reserved.</span></p>
+        <p data-i18n="tagline_short">Build Strength. Become Better.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <div class="fixed bottom-5 end-5 z-40">
+    <a href="https://wa.me/96170888456?text=Hello%20Iron%20District%20Verdun!%20I%20want%20to%20join%20or%20ask%20about%20memberships." target="_blank" rel="noopener" aria-label="WhatsApp Steelvane"
+       class="btn-orange flex items-center gap-2 px-4 py-3.5 rounded-full shadow-2xl">
+      <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+      <span class="text-xs font-extrabold uppercase tracking-wider hidden sm:inline" data-i18n="wa_btn">WhatsApp</span>
+    </a>
+  </div>
+
+  <!-- TOAST NOTIFICATION (Zero alert() usage) -->
+  <div id="toastBox" class="fixed top-24 end-5 z-50 max-w-sm w-full pointer-events-none opacity-0 translate-y-[-12px] transition-all duration-300">
+    <div class="bg-charcoal border border-volt/50 rounded-2xl p-4 shadow-2xl flex items-start gap-3">
+      <div class="w-8 h-8 rounded-full bg-volt text-white flex items-center justify-center font-bold shrink-0">✓</div>
+      <div>
+        <p id="toastTitle" class="text-sm font-bold text-white"></p>
+        <p id="toastMsg" class="text-xs text-ash mt-0.5"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX MODAL -->
+  <div id="lightboxModal" class="fixed inset-0 z-50 hidden bg-black/95 backdrop-blur-md flex items-center justify-center p-4" onclick="closeLightbox()">
+    <div class="relative max-w-5xl w-full" onclick="event.stopPropagation()">
+      <button onclick="closeLightbox()" class="absolute -top-12 end-0 w-10 h-10 rounded-full bg-charcoal-elevated hover:bg-volt text-white flex items-center justify-center font-bold">✕</button>
+      <img id="lightboxImg" src="" alt="Gallery Preview" class="w-full max-h-[80vh] object-contain rounded-2xl border border-charcoal-border" />
+      <p id="lightboxCaption" class="text-center text-sm text-bone mt-3 font-medium"></p>
+    </div>
+  </div>
+
+  <!-- COMPLETE APPLICATION SCRIPT -->
+  <script>
+    // =========================================================================
+    // 1. BILINGUAL DICTIONARY (ENGLISH LTR & ARABIC RTL)
+    // =========================================================================
+    const I18N = {
+      en: {
+        gym_name: "Steelvane",
+        gym_sub: "Verdun • Beirut",
+        top_loc: "Verdun, Beirut • Lebanon",
+        nav_admin: "Admin Dashboard",
+        nav_home: "Home",
+        nav_about: "About Us",
+        nav_facilities: "Facilities",
+        nav_memberships: "Memberships",
+        nav_trainers: "Trainers",
+        nav_classes: "Classes",
+        nav_gallery: "Gallery",
+        nav_contact: "Contact",
+        join_now: "Join Now",
+        explore_plans: "Explore Memberships",
+        hero_tagline: "Build Strength. Become Better.",
+        hero_desc: "Beirut’s high-energy strength, conditioning, functional turf, studio, and personal coaching club in Verdun. Engineered for teenagers, adults, first-timers, and dedicated athletes.",
+        intro_eyebrow: "THE STEELVANE STANDARD",
+        intro_title: "Serious Training. Welcoming Energy.",
+        intro_body: "Located in the heart of Verdun, Beirut, Steelvane eliminates intimidation and delivers pro-grade lifting platforms, smart cardio, dynamic group studios, and supportive coaches under one roof.",
+        feat_fac_eyebrow: "TRAIN LIKE AN ATHLETE",
+        feat_fac_title: "Featured Training Zones",
+        view_all_fac: "All 7 Facilities →",
+        prog_eyebrow: "STRUCTURED TRAINING",
+        prog_title: "Popular Programs & Classes",
+        view_timetable: "Full Class Timetable →",
+        trainers_eyebrow: "CERTIFIED COACHES",
+        trainers_title: "Meet Your Trainers",
+        view_all_trainers: "All Trainers →",
+        reviews_eyebrow: "MEMBER RESULTS",
+        reviews_title: "Real Stories from Verdun",
+        hours_title: "Opening Hours",
+        mon_fri: "Monday – Friday",
+        saturday: "Saturday",
+        sunday: "Sunday",
+        loc_title: "Verdun, Beirut Location & Direct Line",
+        about_title: "Built in Verdun for Everyday Progression",
+        about_history_t: "Our History & Philosophy",
+        about_history_b: "Steelvane was founded in Verdun, Beirut with one clear conviction: real strength comes from consistency, proper coaching, and environment—not ego. Whether stepping onto a barbell platform for the first time or chasing a new personal record, every member belongs here.",
+        about_mission_t: "Our Mission",
+        about_mission_b: "To deliver an energetic, hygienic, and results-driven fitness experience in Lebanon at fair, transparent mid-range pricing.",
+        why_title: "Why Choose Steelvane",
+        team_title: "Leadership & Coaching Team",
+        fac_page_title: "Purpose-Built Training & Recovery Spaces",
+        fac_page_sub: "Seven dedicated zones across our Verdun facility designed for performance, flow, and comfort.",
+        mem_page_title: "Transparent Memberships. Zero Hidden Fees.",
+        mem_page_sub: "Choose the plan that fits your routine—from flexible monthly passes to high-value 3, 6, and 12-month commitments.",
+        duration_lbl: "Duration",
+        included_fac_lbl: "Included Facilities",
+        benefits_lbl: "Key Benefits",
+        trainers_page_title: "Personal Trainers & Specialists",
+        trainers_page_sub: "Certified coaches guiding strength, hypertrophy, fat loss, mobility, boxing, and athletic conditioning.",
+        exp_lbl: "Experience",
+        years_word: "Years",
+        qual_lbl: "Qualifications",
+        spec_lbl: "Specialties",
+        classes_page_title: "Classes & Weekly Timetable",
+        classes_page_sub: "Filter by discipline to plan your week across Group Fitness, Yoga, Pilates, Spinning, Functional Training, and Boxing Fitness.",
+        reg_page_title: "Join Steelvane in Under a Minute",
+        reg_page_sub: "Select your membership, enter your details, and get instant confirmation plus a direct WhatsApp pass.",
+        select_plan_lbl: "Select Membership Plan *",
+        full_name_lbl: "Full Name *",
+        phone_lbl: "Phone / WhatsApp Number *",
+        email_lbl: "Email Address *",
+        start_date_lbl: "Preferred Starting Date *",
+        extra_info_lbl: "Additional Information (Goals, experience level, questions)",
+        submit_reg_btn: "Complete Registration",
+        gal_page_title: "Steelvane Visual Gallery",
+        gal_page_sub: "Explore our equipment, gym interior, training areas, group classes, trainers, and community events.",
+        contact_page_title: "Contact Steelvane Verdun",
+        contact_page_sub: "Call, WhatsApp, email, or visit our Verdun, Beirut gym.",
+        send_msg_btn: "Send Message",
+        footer_about: "Build Strength. Become Better. Verdun, Beirut’s high-energy strength, conditioning, studio, and personal training hub for every fitness level.",
+        footer_links: "Quick Links",
+        footer_contact: "Verdun, Beirut",
+        rights: "All rights reserved.",
+        tagline_short: "Build Strength. Become Better.",
+        wa_btn: "WhatsApp"
+      },
+      ar: {
+        gym_name: "ستيلفين",
+        gym_sub: "فردان • بيروت",
+        top_loc: "فردان، بيروت • لبنان",
+        nav_admin: "لوحة الإدارة",
+        nav_home: "الرئيسية",
+        nav_about: "من نحن",
+        nav_facilities: "المرافق",
+        nav_memberships: "الاشتراكات",
+        nav_trainers: "المدربون",
+        nav_classes: "الحصص",
+        nav_gallery: "المعرض",
+        nav_contact: "تواصل معنا",
+        join_now: "اشترك الآن",
+        explore_plans: "استكشف الاشتراكات",
+        hero_tagline: "ابنِ قوتك. كن أفضل.",
+        hero_desc: "نادي القوة واللياقة البدنية والتمارين الوظيفية والحصص الجماعية والتدريب الشخصي في فردان، بيروت. مصمم للمبتدئين والمحترفين والشباب والكبار.",
+        intro_eyebrow: "معيار ستيلفين",
+        intro_title: "تدريب جاد. طاقة إيجابية مرحّبة.",
+        intro_body: "في قلب فردان ببيروت، يجمع ستيلفين بين منصات رفع الأثقال الاحترافية، الكارديو الذكي، استوديوهات الحصص الجماعية، ومدربين داعمين في مكان واحد.",
+        feat_fac_eyebrow: "تدرّب كرياضي",
+        feat_fac_title: "أبرز مناطق التدريب",
+        view_all_fac: "جميع المرافق (7) ←",
+        prog_eyebrow: "برامج منظمة",
+        prog_title: "البرامج والحصص الأكثر طلباً",
+        view_timetable: "جدول الحصص الكامل ←",
+        trainers_eyebrow: "مدربون معتمدون",
+        trainers_title: "تعرّف على مدربينا",
+        view_all_trainers: "جميع المدربين ←",
+        reviews_eyebrow: "نتائج الأعضاء",
+        reviews_title: "تجارب حقيقية من فردان",
+        hours_title: "ساعات العمل",
+        mon_fri: "الإثنين – الجمعة",
+        saturday: "السبت",
+        sunday: "الأحد",
+        loc_title: "موقعنا في فردان، بيروت والتواصل المباشر",
+        about_title: "تأسس في فردان للتطور المستمر",
+        about_history_t: "تاريخنا وفلسفتنا",
+        about_history_b: "انطلق ستيلفين في فردان ببيروت بإيمان راسخ بأن القوة الحقيقية تأتي من الاستمرارية والتدريب الصحيح والبيئة المحفزة. سواء كنت تبدأ لأول مرة أو تسعى لتحطيم رقمك القياسي، مكانك هنا.",
+        about_mission_t: "رسالتنا",
+        about_mission_b: "تقديم تجربة لياقة بدنية عالية الطاقة ونظيفة ونتائجية في لبنان بأسعار متوسطة واضحة وعادلة.",
+        why_title: "لماذا تختار ستيلفين؟",
+        team_title: "فريق الإدارة والتدريب",
+        fac_page_title: "مساحات تدريب واستشفاء متكاملة",
+        fac_page_sub: "سبعة أقسام متخصصة في فرعنا بفردان لتلبية كافة أهداف اللياقة والراحة.",
+        mem_page_title: "باقات اشتراك واضحة بدون رسوم خفية",
+        mem_page_sub: "اختر الباقة المناسبة لجدولك — من الاشتراكات الشهرية المرنة إلى باقات 3 و6 و12 شهراً.",
+        duration_lbl: "المدة",
+        included_fac_lbl: "المرافق المشمولة",
+        benefits_lbl: "مميزات الاشتراك",
+        trainers_page_title: "المدربون الشخصيون والأخصائيون",
+        trainers_page_sub: "مدربون معتمدون في القوة العضلية، تضخيم العضلات، حرق الدهون، المرونة، الملاكمة، واللياقة الوظيفية.",
+        exp_lbl: "الخبرة",
+        years_word: "سنوات",
+        qual_lbl: "المؤهلات",
+        spec_lbl: "التخصصات",
+        classes_page_title: "الحصص والجدول الأسبوعي",
+        classes_page_sub: "صفّ الجدول حسب نوع الحصة: اللياقة الجماعية، اليوغا، البيلاتس، الدراجات، التمارين الوظيفية، أو الملاكمة.",
+        reg_page_title: "سجّل في ستيلفين في أقل من دقيقة",
+        reg_page_sub: "اختر باقتك، أدخل بياناتك، واحصل على تأكيد فوري مع رابط واتساب مباشر.",
+        select_plan_lbl: "اختر باقة الاشتراك *",
+        full_name_lbl: "الاسم الكامل *",
+        phone_lbl: "رقم الهاتف / واتساب *",
+        email_lbl: "البريد الإلكتروني *",
+        start_date_lbl: "تاريخ البدء المفضل *",
+        extra_info_lbl: "معلومات إضافية (أهدافك، مستواك، أو استفساراتك)",
+        submit_reg_btn: "إتمام التسجيل",
+        gal_page_title: "معرض صور ستيلفين",
+        gal_page_sub: "شاهد المعدات، داخل النادي، مناطق التدريب، الحصص الجماعية، المدربين، وفعاليات النادي.",
+        contact_page_title: "تواصل مع ستيلفين فردان",
+        contact_page_sub: "اتصل بنا، راسلنا عبر واتساب أو البريد الإلكتروني، أو تفضل بزيارتنا في فردان، بيروت.",
+        send_msg_btn: "إرسال الرسالة",
+        footer_about: "ابنِ قوتك. كن أفضل. مركز القوة واللياقة والحصص الجماعية والتدريب الشخصي في فردان، بيروت لجميع المستويات.",
+        footer_links: "روابط سريعة",
+        footer_contact: "فردان، بيروت",
+        rights: "جميع الحقوق محفوظة.",
+        tagline_short: "ابنِ قوتك. كن أفضل.",
+        wa_btn: "واتساب"
+      }
+    };
+
+    // =========================================================================
+    // 2. FACILITIES DATA (ALL 7 REQUIRED AREAS)
+    // =========================================================================
+    const FACILITIES = [
+      {
+        id: 'weight',
+        titleEn: 'Weight Training Area',
+        titleAr: 'منطقة رفع الأثقال والأوزان الحرة',
+        descEn: 'Calibrated Olympic barbells, competition squat racks, dumbbells up to 60 kg, cable crossovers, and plate-loaded strength machines engineered for progressive overload.',
+        descAr: 'بارات أولمبية ومنصات سكوات ودمبلز حتى 60 كجم وأجهزة كوابل وأوزان حرة مصممة لبناء القوة والكتلة العضلية بأعلى أمان.',
+        img: 'https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=1000&q=80'
+      },
+      {
+        id: 'cardio',
+        titleEn: 'Cardio Area',
+        titleAr: 'منطقة الكارديو واللياقة القلبية',
+        descEn: 'Commercial treadmills, stair climbers, rowers, air bikes, and ellipticals with performance telemetry to build endurance and stamina.',
+        descAr: 'أجهزة جري احترافية، صعود الدرج، مجاذيف، ودراجات هوائية لتعزيز التحمل القلبي وحرق السعرات بكفاءة.',
+        img: 'https://images.unsplash.com/photo-1576678927484-cc907957088c?auto=format&fit=crop&w=1000&q=80'
+      },
+      {
+        id: 'functional',
+        titleEn: 'Functional Training Area',
+        titleAr: 'منطقة التمارين الوظيفية',
+        descEn: 'Shock-absorbing sprint turf, sleds, kettlebells, battle ropes, gymnastics rings, and plyometric boxes for explosive athleticism.',
+        descAr: 'مضمار عشبي للركض والزلاجات الحديدية، كيتلبل، حبال القوة، وحلقات الجمباز لتطوير السرعة والرشاقة والانفجار العضلي.',
+        img: 'https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1000&q=80'
+      },
+      {
+        id: 'studio',
+        titleEn: 'Group Exercise Studio',
+        titleAr: 'استوديو الحصص الجماعية',
+        descEn: 'Acoustic-treated studio with energetic sound & lighting for high-intensity group workouts, yoga flow, Pilates core control, boxing fitness, and rhythm cycling.',
+        descAr: 'استوديو مجهز بإضاءة وصوت احترافي لحصص اللياقة الجماعية، اليوغا، البيلاتس، الملاكمة، والدراجات الثابتة.',
+        img: 'https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1000&q=80'
+      },
+      {
+        id: 'changing',
+        titleEn: 'Changing Rooms',
+        titleAr: 'غرف تبديل الملابس',
+        descEn: 'Spacious, well-ventilated men’s and women’s changing rooms equipped with secure lockers, grooming stations, and full-length mirrors.',
+        descAr: 'غرف تبديل واسعة وجيدة التهوية للرجال والسيدات مزودة بخزائن آمنة ومرايا ومناطق تجهيز مريحة.',
+        img: 'https://images.unsplash.com/photo-1571902943202-507ec263e3a8?auto=format&fit=crop&w=1000&q=80'
+      },
+      {
+        id: 'showers',
+        titleEn: 'Shower Facilities',
+        titleAr: 'مرافق الاستحمام',
+        descEn: 'Private hot-water shower stalls maintained on strict hygiene schedules with consistent water pressure and 24/7 power & water reliability.',
+        descAr: 'حجرات استحمام خاصة بمياه ساخنة وضغط ممتاز ونظافة مستمرة مع توفر الكهرباء والمياه على مدار الساعة.',
+        img: 'https://images.unsplash.com/photo-1600611895252-415d4e21a2d2?auto=format&fit=crop&w=1000&q=80'
+      },
+      {
+        id: 'pt',
+        titleEn: 'Personal Training Area',
+        titleAr: 'منطقة التدريب الشخصي',
+        descEn: 'Dedicated coaching zone for 1-on-1 personal training, movement assessments, strength programming, and guided rehabilitation.',
+        descAr: 'منطقة مخصصة للتدريب الفردي (1-on-1)، تقييم الحركة، وضع برامج القوة، والمتابعة المباشرة مع مدربك.',
+        img: 'https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=1000&q=80'
+      }
+    ];
+
+    // =========================================================================
+    // 3. DEFAULT MEMBERSHIPS, TRAINERS, CLASSES & GALLERY DATA
+    // =========================================================================
+    const DEFAULT_PLANS = [
+      {
+        id: 'basic-monthly',
+        nameEn: 'Basic Monthly',
+        nameAr: 'الباقة الشهرية الأساسية',
+        price: 30,
+        durationEn: '1 Month',
+        durationAr: 'شهر واحد',
+        popular: false,
+        facilitiesEn: ['Weight Training Area', 'Cardio Area', 'Changing Rooms & Showers'],
+        facilitiesAr: ['منطقة الأوزان الحرة', 'منطقة الكارديو', 'غرف التبديل والاستحمام'],
+        benefitsEn: ['Full access during operating hours', 'Complimentary fitness assessment', 'Cancel or pause anytime'],
+        benefitsAr: ['دخول كامل خلال ساعات العمل', 'تقييم لياقة مجاني عند البدء', 'مرونة في التجديد']
+      },
+      {
+        id: 'standard-monthly',
+        nameEn: 'Standard Monthly',
+        nameAr: 'الباقة الشهرية القياسية',
+        price: 45,
+        durationEn: '1 Month',
+        durationAr: 'شهر واحد',
+        popular: true,
+        facilitiesEn: ['Weight & Cardio Areas', 'Functional Training Area', 'Group Exercise Studio', 'Changing Rooms & Showers'],
+        facilitiesAr: ['الأوزان والكارديو', 'منطقة التمارين الوظيفية', 'استوديو الحصص الجماعية', 'غرف التبديل والاستحمام'],
+        benefitsEn: ['Unlimited group classes & turf access', 'Monthly body composition check-in', '1 guest pass per month'],
+        benefitsAr: ['حصص جماعية غير محدودة والتمارين الوظيفية', 'متابعة شهرية للقياس واللياقة', 'دعوة ضيف واحدة شهرياً']
+      },
+      {
+        id: 'premium-monthly',
+        nameEn: 'Premium Monthly',
+        nameAr: 'الباقة الشهرية المميزة',
+        price: 60,
+        durationEn: '1 Month',
+        durationAr: 'شهر واحد',
+        popular: false,
+        facilitiesEn: ['All 7 Gym & Recovery Zones', 'Group Exercise Studio', 'Personal Training Area Access'],
+        facilitiesAr: ['جميع أقسام النادي السبعة', 'استوديو الحصص الجماعية', 'منطقة التدريب الشخصي'],
+        benefitsEn: ['2x Personal Training strategy sessions', 'Custom training & nutrition roadmap', '2 guest passes + priority class booking'],
+        benefitsAr: ['جلستان إرشاد تدريب شخصي', 'خطة تدريب وتغذية مخصصة', 'دعوتان للضيوف وأولوية حجز الحصص']
+      },
+      {
+        id: '3-months',
+        nameEn: '3 Months',
+        nameAr: 'باقة 3 أشهر',
+        price: 120,
+        durationEn: '3 Months ($40/mo)',
+        durationAr: '3 أشهر ($40/شهر)',
+        popular: false,
+        facilitiesEn: ['Weight & Cardio Areas', 'Functional Training Area', 'Group Exercise Studio', 'Changing Rooms & Showers'],
+        facilitiesAr: ['الأوزان والكارديو', 'منطقة التمارين الوظيفية', 'استوديو الحصص الجماعية', 'غرف التبديل والاستحمام'],
+        benefitsEn: ['Save $15 vs Standard Monthly', 'All group classes & functional turf', '1x Personal Trainer check-in session'],
+        benefitsAr: ['توفير $15 مقارنة بالشهري القياسي', 'جميع الحصص الجماعية والتمارين الوظيفية', 'جلسة تقييم ومتابعة مع مدرب شخصي']
+      },
+      {
+        id: '6-months',
+        nameEn: '6 Months',
+        nameAr: 'باقة 6 أشهر',
+        price: 210,
+        durationEn: '6 Months ($35/mo)',
+        durationAr: '6 أشهر ($35/شهر)',
+        popular: false,
+        facilitiesEn: ['Weight & Cardio Areas', 'Functional Training Area', 'Group Exercise Studio', 'Changing Rooms & Showers'],
+        facilitiesAr: ['الأوزان والكارديو', 'منطقة التمارين الوظيفية', 'استوديو الحصص الجماعية', 'غرف التبديل والاستحمام'],
+        benefitsEn: ['Save $60 vs Standard Monthly', '14-day freeze option for travel', '2x Personal Trainer sessions'],
+        benefitsAr: ['توفير $60 مقارنة بالشهري القياسي', 'إمكانية تجميد الاشتراك 14 يوماً للسفر', 'جلستا تدريب شخصي']
+      },
+      {
+        id: 'annual',
+        nameEn: 'Annual Membership',
+        nameAr: 'الاشتراك السنوي',
+        price: 360,
+        durationEn: '12 Months ($30/mo)',
+        durationAr: '12 شهراً ($30/شهر)',
+        popular: false,
+        facilitiesEn: ['All 7 Gym & Recovery Zones', 'Unlimited Group Classes', 'Personal Training Area'],
+        facilitiesAr: ['جميع أقسام النادي السبعة', 'حصص جماعية غير محدودة', 'منطقة التدريب الشخصي'],
+        benefitsEn: ['Best value — 2 months effectively free', '30-day freeze allowance', '3x Personal Trainer sessions + Steelvane tee'],
+        benefitsAr: ['أفضل قيمة — وفر حتى شهرين', 'إمكانية تجميد حتى 30 يوماً', '3 جلسات تدريب شخصي + تي شيرت النادي']
+      }
+    ];
+
+    const DEFAULT_TRAINERS = [
+      {
+        id: 't-omar',
+        nameEn: 'Omar Mansour',
+        nameAr: 'عمر منصور',
+        exp: 9,
+        qualEn: 'CSCS Certified Strength Coach, Sports Nutrition Specialist',
+        qualAr: 'مدرب قوة معتمد CSCS، أخصائي تغذية رياضية',
+        specEn: ['Strength & Hypertrophy', 'Olympic Lifting', 'Athletic Conditioning'],
+        specAr: ['القوة وبناء العضلات', 'رفع الأثقال الأولمبي', 'اللياقة الرياضية'],
+        bioEn: 'Former collegiate sprinter and strength coach in Beirut helping beginners and lifters build raw strength safely with structured progression.',
+        bioAr: 'مدرب قوة ولياقة في بيروت يساعد المبتدئين والرياضيين على بناء القوة والعضلات بأسلوب علمي وآمن.',
+        img: 'https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=700&q=80'
+      },
+      {
+        id: 't-layla',
+        nameEn: 'Layla Saab',
+        nameAr: 'ليلى صعب',
+        exp: 7,
+        qualEn: 'RYT-500 Yoga Alliance, Stott Pilates Mat & Reformer',
+        qualAr: 'مدربة يوغا معتمدة RYT-500، بيلاتس ومرونة',
+        specEn: ['Vinyasa & Power Yoga', 'Core Pilates', 'Mobility & Posture'],
+        specAr: ['يوغا القوة والانسيابية', 'بيلاتس وتقوية الجذع', 'المرونة وتعديل القوام'],
+        bioEn: 'Blends mindful breathwork, mobility flow, and core stability to balance heavy lifting days and relieve stress.',
+        bioAr: 'تجمع بين تمارين التنفس والمرونة وتقوية عضلات الجذع لتعزيز التوازن والمرونة والاستشفاء.',
+        img: 'https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=700&q=80'
+      },
+      {
+        id: 't-jad',
+        nameEn: 'Jad Khoury',
+        nameAr: 'جاد خوري',
+        exp: 8,
+        qualEn: 'NASM-CPT, Certified Boxing & Conditioning Coach',
+        qualAr: 'مدرب معتمد NASM، ملاكمة ولياقة بدنية',
+        specEn: ['Boxing Fitness', 'HIIT & Functional Turf', 'Fat Loss Transformation'],
+        specAr: ['لياقة الملاكمة', 'التمارين الوظيفية HIIT', 'خسارة الوزن والرشاقة'],
+        bioEn: 'High-energy coach specializing in heavy-bag boxing combinations, metabolic conditioning, and sustainable body recomposition.',
+        bioAr: 'مدرب يعتمد على الحماس العالي في حصص الملاكمة واللياقة الوظيفية وحرق الدهون.',
+        img: 'https://images.unsplash.com/photo-1534367507825-697dd4437558?auto=format&fit=crop&w=700&q=80'
+      },
+      {
+        id: 't-nour',
+        nameEn: 'Nour Haddad',
+        nameAr: 'نور حداد',
+        exp: 6,
+        qualEn: 'ACE Certified Personal Trainer, Indoor Cycling Instructor',
+        qualAr: 'مدربة شخصية معتمدة ACE، مدربة دراجات',
+        specEn: ['Spinning & Endurance', 'Women’s Strength Training', 'Beginner Onboarding'],
+        specAr: ['الدراجات والتحمل', 'تدريب القوة للسيدات', 'تأسيس المبتدئين'],
+        bioEn: 'Dedicated to empowering first-time gym-goers and endurance athletes with upbeat spinning sessions and tailored strength plans.',
+        bioAr: 'متخصصة في مرافقة المبتدئين ورياضيي التحمل عبر حصص الدراجات الحماسية وبرامج القوة.',
+        img: 'https://images.unsplash.com/photo-1548690312-e3b507d8c110?auto=format&fit=crop&w=700&q=80'
+      }
+    ];
+
+    const DEFAULT_CLASSES = [
+      { id: 'c-1', category: 'Functional Training', classEn: 'Iron Turf Conditioning', classAr: 'لياقة التمارين الوظيفية', instructor: 'Omar Mansour', dayEn: 'Monday', dayAr: 'الإثنين', time: '07:30 AM – 08:30 AM' },
+      { id: 'c-2', category: 'Boxing Fitness', classEn: 'Heavy Bag & Footwork', classAr: 'ملاكمة وحركة الأقدام', instructor: 'Jad Khoury', dayEn: 'Monday', dayAr: 'الإثنين', time: '06:00 PM – 07:00 PM' },
+      { id: 'c-3', category: 'Yoga', classEn: 'Morning Mobility & Flow', classAr: 'يوغا المرونة والانسيابية', instructor: 'Layla Saab', dayEn: 'Tuesday', dayAr: 'الثلاثاء', time: '08:30 AM – 09:30 AM' },
+      { id: 'c-4', category: 'Spinning', classEn: 'Verdun Rhythm Ride', classAr: 'حصص الدراجات الحماسية', instructor: 'Nour Haddad', dayEn: 'Tuesday', dayAr: 'الثلاثاء', time: '06:30 PM – 07:20 PM' },
+      { id: 'c-5', category: 'Pilates', classEn: 'Sculpt & Core Pilates', classAr: 'بيلاتس نحت الجسم والجذع', instructor: 'Layla Saab', dayEn: 'Wednesday', dayAr: 'الأربعاء', time: '05:30 PM – 06:30 PM' },
+      { id: 'c-6', category: 'Group Fitness', classEn: 'Total Body Burn Circuit', classAr: 'دائرة اللياقة الجماعية الشاملة', instructor: 'Nour Haddad', dayEn: 'Thursday', dayAr: 'الخميس', time: '06:00 PM – 07:00 PM' },
+      { id: 'c-7', category: 'Functional Training', classEn: 'Saturday Power & Sled Lab', classAr: 'تمارين القوة والزلاجات', instructor: 'Omar Mansour', dayEn: 'Saturday', dayAr: 'السبت', time: '10:00 AM – 11:00 AM' },
+      { id: 'c-8', category: 'Boxing Fitness', classEn: 'Saturday Boxing Conditioning', classAr: 'لياقة الملاكمة الأسبوعية', instructor: 'Jad Khoury', dayEn: 'Saturday', dayAr: 'السبت', time: '11:30 AM – 12:30 PM' }
+    ];
+
+    const DEFAULT_GALLERY = [
+      { id: 'g-1', category: 'Equipment', captionEn: 'Olympic Barbells & Calibrated Plates', captionAr: 'بارات أولمبية وأوزان معايرة', img: 'https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=1000&q=80' },
+      { id: 'g-2', category: 'Gym Interior', captionEn: 'Steelvane Main Floor in Verdun, Beirut', captionAr: 'الصالة الرئيسية في ستيلفين فردان', img: 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1000&q=80' },
+      { id: 'g-3', category: 'Training Areas', captionEn: 'Functional Turf & Conditioning Zone', captionAr: 'منطقة التمارين الوظيفية واللياقة', img: 'https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1000&q=80' },
+      { id: 'g-4', category: 'Group Classes', captionEn: 'High-Energy Group Studio Session', captionAr: 'حصة تدريبية جماعية عالية الحماس', img: 'https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1000&q=80' },
+      { id: 'g-5', category: 'Trainers', captionEn: '1-on-1 Personal Coaching & Form Guidance', captionAr: 'تدريب شخصي ومتابعة الأداء', img: 'https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=1000&q=80' },
+      { id: 'g-6', category: 'Gym Events', captionEn: 'Beirut Strength & Conditioning Challenge', captionAr: 'تحدي القوة واللياقة في بيروت', img: 'https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&fit=crop&w=1000&q=80' }
+    ];
+
+    const DEFAULT_HOURS = {
+      monFri: '6 AM – 11 PM',
+      sat: '7 AM – 10 PM',
+      sun: '8 AM – 6 PM'
+    };
+
+    // =========================================================================
+    // 4. STATE & PERSISTENCE
+    // =========================================================================
+    let currentLang = localStorage.getItem('id_lang') || 'en';
+    let currentView = 'home';
+    let selectedPlanId = 'standard-monthly';
+    let activeClassCategory = 'All';
+    let activeGalleryCategory = 'All';
+
+    let plansData = JSON.parse(localStorage.getItem('id_plans')) || JSON.parse(JSON.stringify(DEFAULT_PLANS));
+    let trainersData = JSON.parse(localStorage.getItem('id_trainers')) || JSON.parse(JSON.stringify(DEFAULT_TRAINERS));
+    let classesData = JSON.parse(localStorage.getItem('id_classes')) || JSON.parse(JSON.stringify(DEFAULT_CLASSES));
+    let galleryData = JSON.parse(localStorage.getItem('id_gallery')) || JSON.parse(JSON.stringify(DEFAULT_GALLERY));
+    let hoursData = JSON.parse(localStorage.getItem('id_hours')) || { ...DEFAULT_HOURS };
+    let registrationsList = JSON.parse(localStorage.getItem('id_registrations')) || [
+      {
+        ref: 'ID-8041',
+        planName: 'Standard Monthly ($45)',
+        name: 'Karim Harb',
+        phone: '+961 70 412 889',
+        email: 'karim.harb@example.com',
+        startDate: '2026-12-01',
+        notes: 'Interested in evening functional & boxing classes.',
+        submittedAt: 'Today'
+      }
+    ];
+
+    function persistAll() {
+      localStorage.setItem('id_plans', JSON.stringify(plansData));
+      localStorage.setItem('id_trainers', JSON.stringify(trainersData));
+      localStorage.setItem('id_classes', JSON.stringify(classesData));
+      localStorage.setItem('id_gallery', JSON.stringify(galleryData));
+      localStorage.setItem('id_hours', JSON.stringify(hoursData));
+      localStorage.setItem('id_registrations', JSON.stringify(registrationsList));
+    }
+
+    // =========================================================================
+    // 5. LANGUAGE, HOURS SYNC & NAVIGATION
+    // =========================================================================
+    function t(key) {
+      return (I18N[currentLang] && I18N[currentLang][key]) || I18N.en[key] || key;
+    }
+
+    function syncHoursUI() {
+      const topH = document.getElementById('topHoursText');
+      if (topH) {
+        topH.textContent = `${t('mon_fri')}: ${hoursData.monFri} • ${t('saturday')}: ${hoursData.sat} • ${t('sunday')}: ${hoursData.sun}`;
+      }
+      const footH = document.getElementById('footerHoursList');
+      if (footH) {
+        footH.innerHTML = `
+          <li class="flex justify-between border-b border-charcoal-border pb-2"><span>${t('mon_fri')}</span><span class="font-semibold text-white">${hoursData.monFri}</span></li>
+          <li class="flex justify-between border-b border-charcoal-border pb-2"><span>${t('saturday')}</span><span class="font-semibold text-white">${hoursData.sat}</span></li>
+          <li class="flex justify-between pb-2"><span>${t('sunday')}</span><span class="font-semibold text-volt">${hoursData.sun}</span></li>
+        `;
+      }
+    }
+
+    function applyLanguage() {
+      const html = document.documentElement;
+      html.setAttribute('lang', currentLang);
+      html.setAttribute('dir', currentLang === 'ar' ? 'rtl' : 'ltr');
+
+      const btn = document.getElementById('langToggleBtn');
+      if (btn) btn.textContent = currentLang === 'en' ? 'العربية' : 'English';
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (I18N[currentLang][key]) el.textContent = I18N[currentLang][key];
+      });
+      syncHoursUI();
+    }
+
+    function toggleLanguage() {
+      currentLang = currentLang === 'en' ? 'ar' : 'en';
+      localStorage.setItem('id_lang', currentLang);
+      applyLanguage();
+      renderView(currentView);
+    }
+
+    function navigateTo(view, opts = {}) {
+      currentView = view;
+      if (opts.planId) selectedPlanId = opts.planId;
+
+      document.querySelectorAll('.nav-link').forEach(el => {
+        const active = el.getAttribute('data-nav') === view;
+        el.classList.toggle('text-volt', active);
+        el.classList.toggle('text-ash', !active);
+      });
+
+      renderView(view);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleMobileDrawer() {
+      document.getElementById('mobileDrawer').classList.toggle('hidden');
+    }
+
+    function initRevealCards() {
+      const obs = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            e.target.classList.add('is-visible');
+            obs.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      document.querySelectorAll('.reveal-card').forEach(el => obs.observe(el));
+    }
+
+    // =========================================================================
+    // 6. VIEW RENDERERS
+    // =========================================================================
+    function renderView(view) {
+      const root = document.getElementById('appRoot');
+      switch (view) {
+        case 'home': root.innerHTML = getHomeHTML(); break;
+        case 'about': root.innerHTML = getAboutHTML(); break;
+        case 'facilities': root.innerHTML = getFacilitiesHTML(); break;
+        case 'memberships': root.innerHTML = getMembershipsHTML(); break;
+        case 'trainers': root.innerHTML = getTrainersHTML(); break;
+        case 'classes': root.innerHTML = getClassesHTML(); break;
+        case 'register': root.innerHTML = getRegistrationHTML(); break;
+        case 'gallery': root.innerHTML = getGalleryHTML(); break;
+        case 'contact': root.innerHTML = getContactHTML(); break;
+        case 'admin': root.innerHTML = getAdminHTML(); break;
+        default: root.innerHTML = getHomeHTML();
+      }
+      setTimeout(initRevealCards, 30);
+    }
+
+    // -------------------- HOMEPAGE --------------------
+    function getHomeHTML() {
+      const topFacilities = FACILITIES.slice(0, 4);
+      const popularClasses = classesData.slice(0, 4);
+      const topTrainers = trainersData.slice(0, 4);
+
+      return `
+        <div class="view-panel">
+          <!-- FULL-BLEED HERO -->
+          <section class="relative min-h-[86vh] flex items-center overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1920&q=85"
+                 alt="Steelvane Gym Verdun Beirut"
+                 class="absolute inset-0 w-full h-full object-cover brightness-[0.42] scale-105" />
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/55 to-black/40"></div>
+
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
+              <div class="max-w-3xl space-y-5">
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-volt/15 border border-volt/40 text-volt text-xs font-extrabold uppercase tracking-[0.22em]">
+                  ${t('top_loc')}
+                </span>
+                <h1 class="font-display text-6xl sm:text-7xl lg:text-8xl font-extrabold uppercase text-white leading-[0.98]">
+                  ${t('gym_name')}
+                  <span class="block text-volt text-3xl sm:text-5xl mt-2 italic">${t('hero_tagline')}</span>
+                </h1>
+                <p class="text-base sm:text-lg text-bone/90 max-w-2xl leading-relaxed">
+                  ${t('hero_desc')}
+                </p>
+
+                <div class="flex flex-wrap gap-4 pt-3">
+                  <button onclick="navigateTo('register')" class="btn-orange px-8 py-4 rounded-xl text-sm font-extrabold uppercase tracking-wider">
+                    ${t('join_now')}
+                  </button>
+                  <button onclick="navigateTo('memberships')" class="px-8 py-4 rounded-xl bg-charcoal/90 hover:bg-charcoal-elevated border border-charcoal-border text-white text-sm font-bold uppercase tracking-wider transition-colors">
+                    ${t('explore_plans')}
+                  </button>
+                </div>
+
+                <!-- Quick Stats Bar -->
+                <div class="grid grid-cols-3 gap-4 pt-6 max-w-xl border-t border-white/15">
+                  <div>
+                    <p class="font-display text-3xl sm:text-4xl font-extrabold text-volt">7</p>
+                    <p class="text-xs text-ash">${currentLang === 'en' ? 'Training & Recovery Zones' : 'مناطق تدريب واستشفاء'}</p>
+                  </div>
+                  <div>
+                    <p class="font-display text-3xl sm:text-4xl font-extrabold text-white">from $30</p>
+                    <p class="text-xs text-ash">${currentLang === 'en' ? 'Monthly Memberships' : 'باقات شهرية مرنة'}</p>
+                  </div>
+                  <div>
+                    <p class="font-display text-3xl sm:text-4xl font-extrabold text-white">6 AM–11 PM</p>
+                    <p class="text-xs text-ash">${currentLang === 'en' ? 'Weekday Hours' : 'أيام الأسبوع'}</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- SHORT GYM INTRODUCTION -->
+          <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center reveal-card">
+              <div class="lg:col-span-6 space-y-4">
+                <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-volt">${t('intro_eyebrow')}</span>
+                <h2 class="font-display text-4xl sm:text-5xl font-extrabold uppercase text-white leading-tight">${t('intro_title')}</h2>
+                <p class="text-ash text-base leading-relaxed">${t('intro_body')}</p>
+                <div class="flex flex-wrap gap-3 pt-2">
+                  <button onclick="navigateTo('about')" class="btn-orange px-6 py-3 rounded-xl text-xs font-extrabold uppercase tracking-wider">
+                    ${currentLang === 'en' ? 'About Steelvane' : 'عن ستيلفين'}
+                  </button>
+                  <button onclick="navigateTo('register')" class="px-6 py-3 rounded-xl bg-charcoal border border-charcoal-border hover:border-volt text-xs font-bold text-white">
+                    ${currentLang === 'en' ? 'Start Today (Under 60s)' : 'ابدأ اليوم بأقل من دقيقة'}
+                  </button>
+                </div>
+              </div>
+              <div class="lg:col-span-6">
+                <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=1000&q=80"
+                     alt="Strength Training at Steelvane"
+                     class="rounded-3xl h-96 w-full object-cover border border-charcoal-border shadow-2xl" />
+              </div>
+            </div>
+          </section>
+
+          <!-- FEATURED FACILITIES -->
+          <section class="bg-charcoal border-y border-charcoal-border py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 reveal-card">
+                <div>
+                  <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-volt">${t('feat_fac_eyebrow')}</span>
+                  <h2 class="font-display text-4xl sm:text-5xl font-extrabold uppercase text-white mt-1">${t('feat_fac_title')}</h2>
+                </div>
+                <button onclick="navigateTo('facilities')" class="text-sm font-bold text-volt hover:underline self-start sm:self-auto">
+                  ${t('view_all_fac')}
+                </button>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                ${topFacilities.map(f => `
+                  <div onclick="navigateTo('facilities')" class="reveal-card bg-charcoal-elevated border border-charcoal-border hover:border-volt rounded-2xl overflow-hidden cursor-pointer group transition-all">
+                    <div class="h-48 overflow-hidden">
+                      <img src="${f.img}" alt="${currentLang === 'en' ? f.titleEn : f.titleAr}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                    </div>
+                    <div class="p-5">
+                      <h3 class="font-display text-2xl font-bold uppercase text-white group-hover:text-volt transition-colors">${currentLang === 'en' ? f.titleEn : f.titleAr}</h3>
+                      <p class="text-xs text-ash mt-2 line-clamp-2 leading-relaxed">${currentLang === 'en' ? f.descEn : f.descAr}</p>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </section>
+
+          <!-- POPULAR TRAINING PROGRAMS / CLASSES -->
+          <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 reveal-card">
+              <div>
+                <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-volt">${t('prog_eyebrow')}</span>
+                <h2 class="font-display text-4xl sm:text-5xl font-extrabold uppercase text-white mt-1">${t('prog_title')}</h2>
+              </div>
+              <button onclick="navigateTo('classes')" class="text-sm font-bold text-volt hover:underline self-start sm:self-auto">
+                ${t('view_timetable')}
+              </button>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+              ${popularClasses.map(c => `
+                <div class="reveal-card bg-charcoal border border-charcoal-border rounded-2xl p-5 flex flex-col justify-between space-y-4">
+                  <div>
+                    <span class="inline-block px-2.5 py-1 rounded-lg bg-volt/15 text-volt text-[11px] font-bold uppercase">${c.category}</span>
+                    <h3 class="font-display text-2xl font-bold text-white mt-2">${currentLang === 'en' ? c.classEn : c.classAr}</h3>
+                    <p class="text-xs text-ash mt-1">Coach: <strong class="text-bone">${c.instructor}</strong></p>
+                  </div>
+                  <div class="pt-3 border-t border-charcoal-border flex items-center justify-between text-xs font-semibold text-volt">
+                    <span>${currentLang === 'en' ? c.dayEn : c.dayAr}</span>
+                    <span dir="ltr">${c.time}</span>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+
+          <!-- TRAINER INTRODUCTIONS -->
+          <section class="bg-charcoal border-y border-charcoal-border py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 reveal-card">
+                <div>
+                  <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-volt">${t('trainers_eyebrow')}</span>
+                  <h2 class="font-display text-4xl sm:text-5xl font-extrabold uppercase text-white mt-1">${t('trainers_title')}</h2>
+                </div>
+                <button onclick="navigateTo('trainers')" class="text-sm font-bold text-volt hover:underline self-start sm:self-auto">
+                  ${t('view_all_trainers')}
+                </button>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                ${topTrainers.map(tr => `
+                  <div onclick="navigateTo('trainers')" class="reveal-card bg-charcoal-elevated border border-charcoal-border hover:border-volt rounded-2xl overflow-hidden cursor-pointer group">
+                    <div class="h-64 overflow-hidden">
+                      <img src="${tr.img}" alt="${tr.nameEn}" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+                    </div>
+                    <div class="p-5">
+                      <span class="text-[11px] font-bold uppercase text-volt">${tr.exp} ${t('years_word')} ${t('exp_lbl')}</span>
+                      <h3 class="font-display text-2xl font-bold text-white mt-0.5">${currentLang === 'en' ? tr.nameEn : tr.nameAr}</h3>
+                      <p class="text-xs text-ash mt-1 line-clamp-2">${(currentLang === 'en' ? tr.specEn : tr.specAr).join(' • ')}</p>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </section>
+
+          <!-- TESTIMONIALS + HOURS & VERDUN LOCATION -->
+          <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 space-y-16">
+            <div class="reveal-card">
+              <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-volt">${t('reviews_eyebrow')}</span>
+              <h2 class="font-display text-4xl sm:text-5xl font-extrabold uppercase text-white mt-1 mb-8">${t('reviews_title')}</h2>
+
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                ${[
+                  {
+                    name: 'Nabil Choucair',
+                    roleEn: 'Standard Member • Verdun',
+                    roleAr: 'مشترك • فردان',
+                    textEn: 'Best lifting racks and atmosphere in Beirut. Everyone respects the equipment and the coaches actually help you fix your form.',
+                    textAr: 'أفضل منصات رفع وأجواء رياضية في بيروت. الكل يحترم المعدات والمدربون يصححون حركتك باستمرار.'
+                  },
+                  {
+                    name: 'Rima Abi-Nader',
+                    roleEn: 'Group & Pilates Member',
+                    roleAr: 'مشتركة حصص جماعية وبيلاتس',
+                    textEn: 'As a beginner, I felt welcomed from day one. The studio classes and clean showers make working out after work effortless.',
+                    textAr: 'كمبتدئة شعرت بالترحيب منذ اليوم الأول. الحصص الجماعية ونظافة المرافق تشجعني على الاستمرار.'
+                  },
+                  {
+                    name: 'Sami Darwish',
+                    roleEn: '6-Month Member',
+                    roleAr: 'اشتراك 6 أشهر',
+                    textEn: 'Fair pricing, zero gimmicks, and open late until 11 PM on weekdays. Steelvane keeps me consistent.',
+                    textAr: 'أسعار واضحة ومناسبة وفتح حتى 11 مساءً في أيام الأسبوع. ستيلفين ساعدني على الالتزام.'
+                  }
+                ].map(item => `
+                  <div class="bg-charcoal border border-charcoal-border rounded-2xl p-6 space-y-4">
+                    <div class="text-volt text-sm tracking-wider">★★★★★</div>
+                    <p class="text-sm text-bone/90 leading-relaxed italic">"${currentLang === 'en' ? item.textEn : item.textAr}"</p>
+                    <div class="pt-3 border-t border-charcoal-border">
+                      <p class="font-bold text-white text-sm">${item.name}</p>
+                      <p class="text-xs text-volt">${currentLang === 'en' ? item.roleEn : item.roleAr}</p>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+
+            <!-- Opening Hours & Verdun Beirut Location Block -->
+            <div class="reveal-card bg-charcoal border border-charcoal-border rounded-3xl p-8 grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+              <div class="space-y-4">
+                <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-volt">${t('loc_title')}</span>
+                <h3 class="font-display text-3xl sm:text-4xl font-extrabold uppercase text-white">${t('gym_name')} — ${t('top_loc')}</h3>
+                <p class="text-sm text-ash">📞 <a href="tel:+96170888456" dir="ltr" class="text-white font-bold hover:text-volt">+961 70 888 456</a> • ✉️ <span class="text-white">info@steelvane.example</span> • 📸 <span class="text-volt font-bold">@steelvane</span></p>
+                <div class="space-y-2 text-sm pt-2">
+                  <p class="flex justify-between border-b border-charcoal-border pb-2"><span class="text-ash">${t('mon_fri')}</span><span class="font-bold text-white">${hoursData.monFri}</span></p>
+                  <p class="flex justify-between border-b border-charcoal-border pb-2"><span class="text-ash">${t('saturday')}</span><span class="font-bold text-white">${hoursData.sat}</span></p>
+                  <p class="flex justify-between"><span class="text-ash">${t('sunday')}</span><span class="font-bold text-volt">${hoursData.sun}</span></p>
+                </div>
+              </div>
+              <div class="h-64 rounded-2xl overflow-hidden border border-charcoal-border">
+                <iframe title="Steelvane Verdun Beirut Map"
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=35.4780%2C33.8840%2C35.4900%2C33.8920&layer=mapnik&marker=33.8880%2C35.4840"
+                        class="w-full h-full" loading="lazy"></iframe>
+              </div>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    // -------------------- ABOUT US --------------------
+    function getAboutHTML() {
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-16">
+          <div class="max-w-3xl space-y-4">
+            <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-volt">${t('nav_about')}</span>
+            <h1 class="font-display text-5xl sm:text-6xl font-extrabold uppercase text-white leading-none">${t('about_title')}</h1>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <div class="bg-charcoal border border-charcoal-border rounded-3xl p-8 space-y-3">
+              <h2 class="font-display text-3xl font-bold uppercase text-volt">${t('about_history_t')}</h2>
+              <p class="text-ash leading-relaxed">${t('about_history_b')}</p>
+            </div>
+            <div class="bg-charcoal border border-charcoal-border rounded-3xl p-8 space-y-3">
+              <h2 class="font-display text-3xl font-bold uppercase text-volt">${t('about_mission_t')}</h2>
+              <p class="text-ash leading-relaxed">${t('about_mission_b')}</p>
+            </div>
+          </div>
+
+          <!-- Why Choose Steelvane -->
+          <div class="space-y-6">
+            <h2 class="font-display text-4xl font-extrabold uppercase text-white">${t('why_title')}</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              ${[
+                { k: '01', tEn: 'Pro-Grade Equipment', tAr: 'معدات احترافية', dEn: 'Competition racks, calibrated plates, and modern cardio maintained daily.', dAr: 'منصات وأوزان وكارديو حديثة بصيانة يومية مستمرة.' },
+                { k: '02', tEn: 'Mid-Range Value', tAr: 'أسعار مناسبة وشفافة', dEn: 'Memberships starting at $30/mo with zero hidden initiation traps.', dAr: 'اشتراكات تبدأ من $30 شهرياً بدون رسوم مخفية.' },
+                { k: '03', tEn: 'All Levels Welcome', tAr: 'مناسب لجميع المستويات', dEn: 'From teens and beginners to experienced lifters—zero ego.', dAr: 'من المبتدئين والشباب إلى الرياضيين بأجواء داعمة.' },
+                { k: '04', tEn: 'Prime Verdun Access', tAr: 'موقع مميز في فردان', dEn: 'Conveniently located in Verdun, Beirut with extended hours.', dAr: 'موقع حيوي في فردان، بيروت مع ساعات عمل واسعة.' }
+              ].map(w => `
+                <div class="bg-charcoal border border-charcoal-border rounded-2xl p-6 space-y-2">
+                  <span class="font-display text-3xl font-extrabold text-volt">${w.k}</span>
+                  <h3 class="font-display text-2xl font-bold text-white">${currentLang === 'en' ? w.tEn : w.tAr}</h3>
+                  <p class="text-xs text-ash leading-relaxed">${currentLang === 'en' ? w.dEn : w.dAr}</p>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <!-- Facility Showcase Photos -->
+          <div class="space-y-6">
+            <h2 class="font-display text-4xl font-extrabold uppercase text-white">${t('nav_facilities')}</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+              ${FACILITIES.slice(0, 3).map(f => `
+                <div class="rounded-2xl overflow-hidden border border-charcoal-border h-64">
+                  <img src="${f.img}" alt="${f.titleEn}" class="w-full h-full object-cover" />
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <!-- Team Introduction -->
+          <div class="space-y-6">
+            <h2 class="font-display text-4xl font-extrabold uppercase text-white">${t('team_title')}</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              ${trainersData.map(tr => `
+                <div class="bg-charcoal border border-charcoal-border rounded-2xl p-5 text-center space-y-2">
+                  <img src="${tr.img}" alt="${tr.nameEn}" class="w-24 h-24 rounded-full object-cover object-top mx-auto border-2 border-volt" />
+                  <h3 class="font-display text-2xl font-bold text-white">${currentLang === 'en' ? tr.nameEn : tr.nameAr}</h3>
+                  <p class="text-xs text-volt">${tr.exp} ${t('years_word')} ${t('exp_lbl')}</p>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // -------------------- FACILITIES (ALL 7 DEDICATED ZONES) --------------------
+    function getFacilitiesHTML() {
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-12">
+          <div class="max-w-3xl space-y-3">
+            <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-volt">${t('nav_facilities')}</span>
+            <h1 class="font-display text-5xl sm:text-6xl font-extrabold uppercase text-white leading-none">${t('fac_page_title')}</h1>
+            <p class="text-ash text-base">${t('fac_page_sub')}</p>
+          </div>
+
+          <div class="space-y-8">
+            ${FACILITIES.map((f, idx) => `
+              <div class="reveal-card bg-charcoal border border-charcoal-border rounded-3xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-center">
+                <div class="lg:col-span-6 h-72 sm:h-80 ${idx % 2 === 1 ? 'lg:order-2' : ''}">
+                  <img src="${f.img}" alt="${currentLang === 'en' ? f.titleEn : f.titleAr}" class="w-full h-full object-cover" />
+                </div>
+                <div class="lg:col-span-6 p-7 sm:p-10 space-y-4">
+                  <span class="inline-block px-3 py-1 rounded-full bg-volt/15 text-volt text-xs font-extrabold uppercase">0${idx + 1} • Verdun Club</span>
+                  <h2 class="font-display text-3xl sm:text-4xl font-extrabold uppercase text-white">${currentLang === 'en' ? f.titleEn : f.titleAr}</h2>
+                  <p class="text-ash leading-relaxed">${currentLang === 'en' ? f.descEn : f.descAr}</p>
+                  <div class="pt-2">
+                    <button onclick="navigateTo('register')" class="btn-orange px-6 py-3 rounded-xl text-xs font-extrabold uppercase tracking-wider">
+                      ${t('join_now')}
+                    </button>
+                  </div>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // -------------------- MEMBERSHIP PLANS --------------------
+    function getMembershipsHTML() {
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-12">
+          <div class="max-w-3xl space-y-3">
+            <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-volt">${t('nav_memberships')}</span>
+            <h1 class="font-display text-5xl sm:text-6xl font-extrabold uppercase text-white leading-none">${t('mem_page_title')}</h1>
+            <p class="text-ash text-base">${t('mem_page_sub')}</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+            ${plansData.map(plan => {
+              const facList = currentLang === 'en' ? plan.facilitiesEn : (plan.facilitiesAr || plan.facilitiesEn);
+              const benList = currentLang === 'en' ? plan.benefitsEn : (plan.benefitsAr || plan.benefitsEn);
+              return `
+                <div class="reveal-card bg-charcoal border ${plan.popular ? 'border-volt ring-2 ring-volt/30' : 'border-charcoal-border'} rounded-3xl p-7 flex flex-col justify-between space-y-6">
+                  <div class="space-y-4">
+                    <div class="flex items-center justify-between">
+                      <h2 class="font-display text-3xl font-extrabold uppercase text-white">${currentLang === 'en' ? plan.nameEn : plan.nameAr}</h2>
+                      ${plan.popular ? `<span class="bg-volt text-white text-[11px] font-extrabold uppercase px-3 py-1 rounded-full">${currentLang === 'en' ? 'Popular' : 'الأكثر طلباً'}</span>` : ''}
+                    </div>
+
+                    <div class="flex items-baseline gap-2 border-b border-charcoal-border pb-4">
+                      <span class="font-display text-5xl font-extrabold text-volt">$${plan.price}</span>
+                      <span class="text-xs text-ash font-semibold">• ${currentLang === 'en' ? plan.durationEn : plan.durationAr}</span>
+                    </div>
+
+                    <div class="space-y-2">
+                      <p class="text-xs font-extrabold uppercase tracking-wider text-bone">${t('included_fac_lbl')}</p>
+                      <ul class="space-y-1.5 text-xs text-ash">
+                        ${facList.map(x => `<li class="flex items-center gap-2"><span class="text-volt font-bold">✓</span><span>${x}</span></li>`).join('')}
+                      </ul>
+                    </div>
+
+                    <div class="space-y-2 pt-2">
+                      <p class="text-xs font-extrabold uppercase tracking-wider text-bone">${t('benefits_lbl')}</p>
+                      <ul class="space-y-1.5 text-xs text-bone/85">
+                        ${benList.map(b => `<li class="flex items-center gap-2"><span class="text-volt">▸</span><span>${b}</span></li>`).join('')}
+                      </ul>
+                    </div>
+                  </div>
+
+                  <button onclick="navigateTo('register', { planId: '${plan.id}' })" class="btn-orange w-full py-3.5 rounded-xl text-xs font-extrabold uppercase tracking-wider">
+                    ${t('join_now')} — $${plan.price}
+                  </button>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // -------------------- PERSONAL TRAINERS --------------------
+    function getTrainersHTML() {
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-12">
+          <div class="max-w-3xl space-y-3">
+            <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-volt">${t('nav_trainers')}</span>
+            <h1 class="font-display text-5xl sm:text-6xl font-extrabold uppercase text-white leading-none">${t('trainers_page_title')}</h1>
+            <p class="text-ash text-base">${t('trainers_page_sub')}</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            ${trainersData.map(tr => {
+              const specs = currentLang === 'en' ? tr.specEn : tr.specAr;
+              return `
+                <div class="reveal-card bg-charcoal border border-charcoal-border rounded-3xl overflow-hidden flex flex-col sm:flex-row">
+                  <div class="sm:w-56 h-72 sm:h-auto shrink-0">
+                    <img src="${tr.img}" alt="${tr.nameEn}" class="w-full h-full object-cover object-top" />
+                  </div>
+                  <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                    <div class="space-y-2.5">
+                      <span class="inline-block px-3 py-1 rounded-full bg-volt/15 text-volt text-xs font-bold">
+                        ${tr.exp} ${t('years_word')} ${t('exp_lbl')}
+                      </span>
+                      <h2 class="font-display text-3xl font-extrabold uppercase text-white">${currentLang === 'en' ? tr.nameEn : tr.nameAr}</h2>
+                      <p class="text-xs text-bone/90"><strong class="text-volt">${t('qual_lbl')}:</strong> ${currentLang === 'en' ? tr.qualEn : tr.qualAr}</p>
+                      <div class="flex flex-wrap gap-1.5 pt-1">
+                        ${specs.map(s => `<span class="bg-charcoal-elevated border border-charcoal-border text-xs text-bone px-2.5 py-1 rounded-lg">${s}</span>`).join('')}
+                      </div>
+                      <p class="text-xs text-ash leading-relaxed pt-1">${currentLang === 'en' ? tr.bioEn : tr.bioAr}</p>
+                    </div>
+
+                    <a href="https://wa.me/96170888456?text=${encodeURIComponent('Hello Steelvane! I would like to train with ' + tr.nameEn + ' in Verdun.')}" target="_blank" rel="noopener"
+                       class="btn-orange text-center py-2.5 px-4 rounded-xl text-xs font-extrabold uppercase tracking-wider">
+                      ${currentLang === 'en' ? 'Book Session via WhatsApp' : 'احجز مع المدرب عبر واتساب'}
+                    </a>
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // -------------------- CLASSES & TIMETABLE --------------------
+    function getClassesHTML() {
+      const cats = ['All', 'Group Fitness', 'Yoga', 'Pilates', 'Spinning', 'Functional Training', 'Boxing Fitness'];
+      const filtered = activeClassCategory === 'All'
+        ? classesData
+        : classesData.filter(c => c.category === activeClassCategory);
+
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-10">
+          <div class="max-w-3xl space-y-3">
+            <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-volt">${t('nav_classes')}</span>
+            <h1 class="font-display text-5xl sm:text-6xl font-extrabold uppercase text-white leading-none">${t('classes_page_title')}</h1>
+            <p class="text-ash text-base">${t('classes_page_sub')}</p>
+          </div>
+
+          <!-- Filter Pills -->
+          <div class="flex flex-wrap gap-2">
+            ${cats.map(cat => `
+              <button onclick="activeClassCategory='${cat}'; renderView('classes');"
+                      class="px-4 py-2 rounded-xl text-xs font-extrabold uppercase tracking-wider transition-all ${activeClassCategory === cat ? 'btn-orange' : 'bg-charcoal border border-charcoal-border text-ash hover:text-white'}">
+                ${cat}
+              </button>
+            `).join('')}
+          </div>
+
+          <!-- Timetable Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+            ${filtered.map(c => `
+              <div class="bg-charcoal border border-charcoal-border hover:border-volt rounded-2xl p-6 flex flex-col justify-between space-y-4 transition-colors">
+                <div>
+                  <span class="inline-block px-2.5 py-1 rounded-lg bg-volt/15 text-volt text-[11px] font-bold uppercase">${c.category}</span>
+                  <h2 class="font-display text-2xl font-bold text-white mt-2.5">${currentLang === 'en' ? c.classEn : c.classAr}</h2>
+                  <p class="text-xs text-ash mt-1">${currentLang === 'en' ? 'Instructor' : 'المدرب'}: <strong class="text-bone">${c.instructor}</strong></p>
+                </div>
+                <div class="pt-4 border-t border-charcoal-border flex items-center justify-between text-xs font-bold">
+                  <span class="text-volt">${currentLang === 'en' ? c.dayEn : c.dayAr}</span>
+                  <span class="text-bone" dir="ltr">${c.time}</span>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // -------------------- MEMBERSHIP REGISTRATION (UNDER 60 SECONDS) --------------------
+    let lastRegistrationReceipt = null;
+
+    function getRegistrationHTML() {
+      const todayISO = new Date().toISOString().split('T')[0];
+
+      return `
+        <div class="view-panel max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-8">
+          <div class="space-y-3">
+            <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-volt">${t('join_now')}</span>
+            <h1 class="font-display text-5xl sm:text-6xl font-extrabold uppercase text-white leading-none">${t('reg_page_title')}</h1>
+            <p class="text-ash text-base">${t('reg_page_sub')}</p>
+          </div>
+
+          ${lastRegistrationReceipt ? `
+            <div class="bg-charcoal border-2 border-volt rounded-3xl p-6 sm:p-8 space-y-4 shadow-2xl">
+              <div class="flex flex-wrap items-center justify-between gap-2 border-b border-charcoal-border pb-4">
+                <div>
+                  <span class="text-xs font-extrabold uppercase text-volt">${currentLang === 'en' ? 'Registration Confirmed' : 'تم تأكيد التسجيل'}</span>
+                  <h2 class="font-display text-3xl font-bold text-white">${lastRegistrationReceipt.name} — ${lastRegistrationReceipt.ref}</h2>
+                </div>
+                <span class="bg-emerald-600/20 text-emerald-400 border border-emerald-500/40 px-3 py-1 rounded-full text-xs font-bold">
+                  ${currentLang === 'en' ? 'Sent to info@steelvane.example' : 'تم الإرسال إلى info@steelvane.example'}
+                </span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
+                <div><span class="text-ash block">${currentLang === 'en' ? 'Selected Plan' : 'الباقة المختارة'}</span><strong class="text-white text-sm">${lastRegistrationReceipt.planName}</strong></div>
+                <div><span class="text-ash block">${currentLang === 'en' ? 'Phone' : 'الهاتف'}</span><strong class="text-white text-sm" dir="ltr">${lastRegistrationReceipt.phone}</strong></div>
+                <div><span class="text-ash block">${currentLang === 'en' ? 'Start Date' : 'تاريخ البدء'}</span><strong class="text-white text-sm">${lastRegistrationReceipt.startDate}</strong></div>
+              </div>
+              <div class="flex flex-wrap gap-3 pt-2">
+                <a href="https://wa.me/96170888456?text=${encodeURIComponent(`Hello Steelvane! My registration ref is ${lastRegistrationReceipt.ref}. Name: ${lastRegistrationReceipt.name}, Plan: ${lastRegistrationReceipt.planName}, Start Date: ${lastRegistrationReceipt.startDate}.`)}" target="_blank" rel="noopener"
+                   class="btn-orange px-6 py-3 rounded-xl text-xs font-extrabold uppercase tracking-wider">
+                  ${currentLang === 'en' ? 'Confirm via WhatsApp (+961 70 888 456)' : 'تأكيد عبر واتساب'}
+                </a>
+                <button onclick="lastRegistrationReceipt=null; renderView('register');" class="px-5 py-3 rounded-xl bg-charcoal-elevated text-xs font-bold text-ash hover:text-white">
+                  ${currentLang === 'en' ? 'Register Another Member' : 'تسجيل عضو آخر'}
+                </button>
+              </div>
+            </div>
+          ` : ''}
+
+          <form onsubmit="handleMemberRegistration(event)" class="bg-charcoal border border-charcoal-border rounded-3xl p-6 sm:p-10 space-y-6 shadow-xl">
+            <!-- 1. Select Membership -->
+            <div>
+              <label class="block text-xs font-extrabold uppercase tracking-wider text-volt mb-2">${t('select_plan_lbl')}</label>
+              <select id="regPlanSelect" class="w-full px-4 py-3.5 rounded-xl bg-obsidian border border-charcoal-border text-white text-sm font-semibold focus:border-volt focus:outline-none">
+                ${plansData.map(p => `
+                  <option value="${p.id}" ${p.id === selectedPlanId ? 'selected' : ''}>
+                    ${currentLang === 'en' ? p.nameEn : p.nameAr} — $${p.price} (${currentLang === 'en' ? p.durationEn : p.durationAr})
+                  </option>
+                `).join('')}
+              </select>
+            </div>
+
+            <!-- 2, 3, 4: Name, Phone, Email -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-bone mb-1.5">${t('full_name_lbl')}</label>
+                <input type="text" id="regName" required placeholder="e.g. Rami Sleiman" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-charcoal-border text-white text-sm focus:border-volt focus:outline-none" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-bone mb-1.5">${t('phone_lbl')}</label>
+                <input type="tel" id="regPhone" required dir="ltr" placeholder="+961 70 888 456" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-charcoal-border text-white text-sm focus:border-volt focus:outline-none" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-bone mb-1.5">${t('email_lbl')}</label>
+                <input type="email" id="regEmail" required placeholder="member@example.com" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-charcoal-border text-white text-sm focus:border-volt focus:outline-none" />
+              </div>
+            </div>
+
+            <!-- 5: Preferred Starting Date -->
+            <div>
+              <label class="block text-xs font-bold text-bone mb-1.5">${t('start_date_lbl')}</label>
+              <input type="date" id="regStartDate" required value="${todayISO}" class="w-full sm:w-64 px-4 py-3 rounded-xl bg-obsidian border border-charcoal-border text-white text-sm focus:border-volt focus:outline-none" />
+            </div>
+
+            <!-- 6: Additional Information -->
+            <div>
+              <label class="block text-xs font-bold text-bone mb-1.5">${t('extra_info_lbl')}</label>
+              <textarea id="regNotes" rows="3" placeholder="e.g. Strength training, fat loss, boxing classes..." class="w-full px-4 py-3 rounded-xl bg-obsidian border border-charcoal-border text-white text-sm focus:border-volt focus:outline-none"></textarea>
+            </div>
+
+            <!-- 7: Submit -->
+            <button type="submit" class="btn-orange w-full py-4 rounded-xl text-sm font-extrabold uppercase tracking-wider">
+              ${t('submit_reg_btn')}
+            </button>
+          </form>
+        </div>
+      `;
+    }
+
+    function handleMemberRegistration(e) {
+      e.preventDefault();
+      const planId = document.getElementById('regPlanSelect').value;
+      const plan = plansData.find(p => p.id === planId) || plansData[0];
+      const name = document.getElementById('regName').value.trim();
+      const phone = document.getElementById('regPhone').value.trim();
+      const email = document.getElementById('regEmail').value.trim();
+      const startDate = document.getElementById('regStartDate').value;
+      const notes = document.getElementById('regNotes').value.trim();
+
+      const receipt = {
+        ref: 'ID-' + Math.floor(1000 + Math.random() * 9000),
+        planName: `${plan.nameEn} ($${plan.price})`,
+        name,
+        phone,
+        email,
+        startDate,
+        notes,
+        submittedAt: 'Just now'
+      };
+
+      registrationsList.unshift(receipt);
+      persistAll();
+      lastRegistrationReceipt = receipt;
+      renderView('register');
+      showToast('Membership Registered!', `Ref ${receipt.ref} saved & prepared for info@steelvane.example`);
+    }
+
+    // -------------------- GALLERY VIEW --------------------
+    function getGalleryHTML() {
+      const cats = ['All', 'Equipment', 'Gym Interior', 'Training Areas', 'Group Classes', 'Trainers', 'Gym Events'];
+      const items = activeGalleryCategory === 'All'
+        ? galleryData
+        : galleryData.filter(g => g.category === activeGalleryCategory);
+
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-10">
+          <div class="max-w-3xl space-y-3">
+            <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-volt">${t('nav_gallery')}</span>
+            <h1 class="font-display text-5xl sm:text-6xl font-extrabold uppercase text-white leading-none">${t('gal_page_title')}</h1>
+            <p class="text-ash text-base">${t('gal_page_sub')}</p>
+          </div>
+
+          <div class="flex flex-wrap gap-2">
+            ${cats.map(cat => `
+              <button onclick="activeGalleryCategory='${cat}'; renderView('gallery');"
+                      class="px-4 py-2 rounded-xl text-xs font-extrabold uppercase tracking-wider transition-all ${activeGalleryCategory === cat ? 'btn-orange' : 'bg-charcoal border border-charcoal-border text-ash hover:text-white'}">
+                ${cat}
+              </button>
+            `).join('')}
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            ${items.map(g => {
+              const cap = currentLang === 'en' ? g.captionEn : g.captionAr;
+              return `
+                <div onclick="openLightbox('${g.img}', '${cap.replace(/'/g, "\\'")}')"
+                     class="reveal-card bg-charcoal border border-charcoal-border hover:border-volt rounded-2xl overflow-hidden cursor-pointer group">
+                  <div class="h-64 overflow-hidden">
+                    <img src="${g.img}" alt="${cap}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                  </div>
+                  <div class="p-4 flex items-center justify-between gap-2">
+                    <p class="text-sm font-bold text-white">${cap}</p>
+                    <span class="text-[11px] font-bold uppercase text-volt shrink-0">${g.category}</span>
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // -------------------- CONTACT US VIEW --------------------
+    function getContactHTML() {
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-10">
+          <div class="max-w-3xl space-y-3">
+            <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-volt">${t('nav_contact')}</span>
+            <h1 class="font-display text-5xl sm:text-6xl font-extrabold uppercase text-white leading-none">${t('contact_page_title')}</h1>
+            <p class="text-ash text-base">${t('contact_page_sub')}</p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-5 space-y-6">
+              <div class="bg-charcoal border border-charcoal-border rounded-3xl p-6 space-y-4">
+                <div>
+                  <span class="text-xs font-extrabold uppercase text-volt">Phone & WhatsApp</span>
+                  <a href="tel:+96170888456" dir="ltr" class="block text-2xl font-extrabold text-white mt-1 hover:text-volt">+961 70 888 456</a>
+                  <a href="https://wa.me/96170888456" target="_blank" rel="noopener" class="btn-orange mt-3 block text-center py-3 rounded-xl text-xs font-extrabold uppercase tracking-wider">
+                    Chat on WhatsApp
+                  </a>
+                </div>
+                <div class="border-t border-charcoal-border pt-4 text-sm text-ash space-y-1.5">
+                  <p><strong class="text-white">Email:</strong> info@steelvane.example</p>
+                  <p><strong class="text-white">Address:</strong> Verdun, Beirut</p>
+                  <p><strong class="text-white">Instagram:</strong> <a href="https://instagram.com/steelvane" target="_blank" rel="noopener" class="text-volt font-bold">@steelvane</a></p>
+                </div>
+                <div class="border-t border-charcoal-border pt-4 text-xs space-y-1.5">
+                  <p class="font-extrabold uppercase text-white">${t('hours_title')}</p>
+                  <p class="flex justify-between"><span class="text-ash">${t('mon_fri')}</span><span class="font-bold text-white">${hoursData.monFri}</span></p>
+                  <p class="flex justify-between"><span class="text-ash">${t('saturday')}</span><span class="font-bold text-white">${hoursData.sat}</span></p>
+                  <p class="flex justify-between"><span class="text-ash">${t('sunday')}</span><span class="font-bold text-volt">${hoursData.sun}</span></p>
+                </div>
+              </div>
+
+              <div class="h-60 rounded-3xl overflow-hidden border border-charcoal-border">
+                <iframe title="Verdun Beirut Map"
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=35.4780%2C33.8840%2C35.4900%2C33.8920&layer=mapnik&marker=33.8880%2C35.4840"
+                        class="w-full h-full" loading="lazy"></iframe>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 bg-charcoal border border-charcoal-border rounded-3xl p-8">
+              <h2 class="font-display text-3xl font-bold uppercase text-white mb-6">${t('send_msg_btn')}</h2>
+              <form onsubmit="handleContactForm(event)" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-bold text-bone mb-1">${t('full_name_lbl')}</label>
+                    <input type="text" required class="w-full px-4 py-3 rounded-xl bg-obsidian border border-charcoal-border text-white text-sm" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold text-bone mb-1">${t('phone_lbl')}</label>
+                    <input type="tel" required dir="ltr" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-charcoal-border text-white text-sm" />
+                  </div>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-bone mb-1">${t('email_lbl')}</label>
+                  <input type="email" required class="w-full px-4 py-3 rounded-xl bg-obsidian border border-charcoal-border text-white text-sm" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-bone mb-1">${currentLang === 'en' ? 'Message *' : 'الرسالة *'}</label>
+                  <textarea rows="5" required class="w-full px-4 py-3 rounded-xl bg-obsidian border border-charcoal-border text-white text-sm"></textarea>
+                </div>
+                <button type="submit" class="btn-orange px-8 py-4 rounded-xl text-sm font-extrabold uppercase tracking-wider">${t('send_msg_btn')}</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function handleContactForm(e) {
+      e.preventDefault();
+      e.target.reset();
+      showToast('Message Sent', 'Steelvane Verdun will reply shortly.');
+    }
+
+    // =========================================================================
+    // 7. ADMIN DASHBOARD (PLANS, PRICES, TRAINERS, CLASSES, REGISTRATIONS, GALLERY, HOURS)
+    // =========================================================================
+    let adminSection = 'plans'; // 'plans' | 'trainers' | 'classes' | 'registrations' | 'gallery' | 'hours'
+
+    function getAdminHTML() {
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-8">
+          <div class="bg-charcoal border border-volt/40 rounded-3xl p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-[0.22em] text-volt">Steelvane Control Center</span>
+              <h1 class="font-display text-4xl sm:text-5xl font-extrabold uppercase text-white mt-1">Admin Dashboard</h1>
+              <p class="text-xs sm:text-sm text-ash mt-1">Manage memberships & prices, trainers, class schedules, registrations, gallery photos, and opening hours.</p>
+            </div>
+            <button onclick="resetGymDemo()" class="px-4 py-2.5 rounded-xl bg-charcoal-elevated hover:bg-volt text-xs font-bold text-white border border-charcoal-border">
+              Reset Defaults
+            </button>
+          </div>
+
+          <!-- Admin Tabs -->
+          <div class="flex flex-wrap gap-2">
+            ${[
+              { id: 'plans', label: `Plans & Prices (${plansData.length})` },
+              { id: 'trainers', label: `Trainers (${trainersData.length})` },
+              { id: 'classes', label: `Class Schedule (${classesData.length})` },
+              { id: 'registrations', label: `Registrations (${registrationsList.length})` },
+              { id: 'gallery', label: `Gallery (${galleryData.length})` },
+              { id: 'hours', label: 'Opening Hours' }
+            ].map(tab => `
+              <button onclick="adminSection='${tab.id}'; renderView('admin');"
+                      class="px-4 py-2.5 rounded-xl text-xs font-extrabold uppercase tracking-wider ${adminSection === tab.id ? 'btn-orange' : 'bg-charcoal border border-charcoal-border text-ash hover:text-white'}">
+                ${tab.label}
+              </button>
+            `).join('')}
+          </div>
+
+          <!-- PLANS & PRICES -->
+          ${adminSection === 'plans' ? `
+            <div class="space-y-6">
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                ${plansData.map((p, i) => `
+                  <div class="bg-charcoal border border-charcoal-border rounded-2xl p-5 space-y-3">
+                    <div class="flex items-center justify-between">
+                      <span class="font-display text-2xl font-bold text-white">${p.nameEn}</span>
+                      <button onclick="plansData.splice(${i},1); persistAll(); renderView('admin');" class="text-xs text-rose-400 font-bold">Remove</button>
+                    </div>
+                    <div class="grid grid-cols-2 gap-2">
+                      <div>
+                        <label class="text-[11px] text-ash block">Price ($)</label>
+                        <input type="number" value="${p.price}" onchange="plansData[${i}].price=Number(this.value); persistAll(); showToast('Price Updated', '${p.nameEn}: $' + this.value);"
+                               class="w-full px-3 py-2 rounded-lg bg-obsidian border border-charcoal-border text-volt font-bold text-sm" />
+                      </div>
+                      <div>
+                        <label class="text-[11px] text-ash block">Duration (EN)</label>
+                        <input type="text" value="${p.durationEn}" onchange="plansData[${i}].durationEn=this.value; persistAll();"
+                               class="w-full px-3 py-2 rounded-lg bg-obsidian border border-charcoal-border text-white text-xs" />
+                      </div>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+
+              <form onsubmit="addAdminPlan(event)" class="bg-charcoal border border-charcoal-border rounded-2xl p-6 grid grid-cols-1 sm:grid-cols-4 gap-3 items-end">
+                <div>
+                  <label class="text-xs font-bold text-bone block mb-1">New Plan Name (EN)</label>
+                  <input type="text" id="newPlanEn" required placeholder="Student Monthly" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-charcoal-border text-white text-sm" />
+                </div>
+                <div>
+                  <label class="text-xs font-bold text-bone block mb-1">New Plan Name (AR)</label>
+                  <input type="text" id="newPlanAr" required dir="rtl" placeholder="اشتراك الطلاب الشهري" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-charcoal-border text-white text-sm" />
+                </div>
+                <div>
+                  <label class="text-xs font-bold text-bone block mb-1">Price ($)</label>
+                  <input type="number" id="newPlanPrice" required min="1" placeholder="25" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-charcoal-border text-white text-sm" />
+                </div>
+                <button type="submit" class="btn-orange py-2.5 px-4 rounded-xl text-xs font-extrabold uppercase">+ Add Plan</button>
+              </form>
+            </div>
+          ` : ''}
+
+          <!-- TRAINERS -->
+          ${adminSection === 'trainers' ? `
+            <div class="space-y-6">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                ${trainersData.map((tr, i) => `
+                  <div class="bg-charcoal border border-charcoal-border rounded-2xl p-4 flex items-center justify-between gap-4">
+                    <div class="flex items-center gap-3">
+                      <img src="${tr.img}" class="w-14 h-14 rounded-full object-cover object-top" />
+                      <div>
+                        <p class="font-bold text-white">${tr.nameEn} • ${tr.nameAr}</p>
+                        <p class="text-xs text-volt">${tr.exp} Years • ${tr.specEn.join(', ')}</p>
+                      </div>
+                    </div>
+                    <button onclick="trainersData.splice(${i},1); persistAll(); renderView('admin'); showToast('Trainer Removed', '${tr.nameEn}');"
+                            class="px-3 py-1.5 rounded-lg bg-rose-950 text-rose-300 text-xs font-bold">Delete</button>
+                  </div>
+                `).join('')}
+              </div>
+
+              <form onsubmit="addAdminTrainer(event)" class="bg-charcoal border border-charcoal-border rounded-2xl p-6 grid grid-cols-1 sm:grid-cols-4 gap-3 items-end">
+                <div>
+                  <label class="text-xs font-bold text-bone block mb-1">Trainer Name (EN)</label>
+                  <input type="text" id="trNameEn" required placeholder="Ziad Nassar" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-charcoal-border text-white text-sm" />
+                </div>
+                <div>
+                  <label class="text-xs font-bold text-bone block mb-1">Experience (Years)</label>
+                  <input type="number" id="trExp" required min="1" value="5" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-charcoal-border text-white text-sm" />
+                </div>
+                <div>
+                  <label class="text-xs font-bold text-bone block mb-1">Specialty</label>
+                  <input type="text" id="trSpec" required placeholder="Strength & Conditioning" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-charcoal-border text-white text-sm" />
+                </div>
+                <button type="submit" class="btn-orange py-2.5 px-4 rounded-xl text-xs font-extrabold uppercase">+ Add Trainer</button>
+              </form>
+            </div>
+          ` : ''}
+
+          <!-- CLASSES SCHEDULE -->
+          ${adminSection === 'classes' ? `
+            <div class="space-y-6">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                ${classesData.map((c, i) => `
+                  <div class="bg-charcoal border border-charcoal-border rounded-2xl p-4 flex items-center justify-between gap-3">
+                    <div>
+                      <span class="text-[11px] font-bold text-volt uppercase">${c.category}</span>
+                      <p class="font-bold text-white">${c.classEn} — ${c.instructor}</p>
+                      <p class="text-xs text-ash">${c.dayEn} • ${c.time}</p>
+                    </div>
+                    <button onclick="classesData.splice(${i},1); persistAll(); renderView('admin');" class="px-3 py-1.5 rounded-lg bg-rose-950 text-rose-300 text-xs font-bold">Delete</button>
+                  </div>
+                `).join('')}
+              </div>
+
+              <form onsubmit="addAdminClass(event)" class="bg-charcoal border border-charcoal-border rounded-2xl p-6 grid grid-cols-1 sm:grid-cols-5 gap-3 items-end">
+                <div>
+                  <label class="text-xs font-bold text-bone block mb-1">Category</label>
+                  <select id="clsCat" class="w-full px-3 py-2.5 rounded-xl bg-obsidian border border-charcoal-border text-white text-xs">
+                    <option>Group Fitness</option><option>Yoga</option><option>Pilates</option><option>Spinning</option><option>Functional Training</option><option>Boxing Fitness</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="text-xs font-bold text-bone block mb-1">Class Name</label>
+                  <input type="text" id="clsName" required placeholder="Evening HIIT" class="w-full px-3 py-2.5 rounded-xl bg-obsidian border border-charcoal-border text-white text-sm" />
+                </div>
+                <div>
+                  <label class="text-xs font-bold text-bone block mb-1">Day</label>
+                  <input type="text" id="clsDay" required value="Wednesday" class="w-full px-3 py-2.5 rounded-xl bg-obsidian border border-charcoal-border text-white text-sm" />
+                </div>
+                <div>
+                  <label class="text-xs font-bold text-bone block mb-1">Time</label>
+                  <input type="text" id="clsTime" required value="07:00 PM – 08:00 PM" class="w-full px-3 py-2.5 rounded-xl bg-obsidian border border-charcoal-border text-white text-sm" />
+                </div>
+                <button type="submit" class="btn-orange py-2.5 px-4 rounded-xl text-xs font-extrabold uppercase">+ Add Class</button>
+              </form>
+            </div>
+          ` : ''}
+
+          <!-- REGISTRATIONS -->
+          ${adminSection === 'registrations' ? `
+            <div class="space-y-4">
+              ${registrationsList.map(r => `
+                <div class="bg-charcoal border border-charcoal-border rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                  <div>
+                    <span class="text-xs font-extrabold text-volt">${r.ref} • ${r.planName}</span>
+                    <h3 class="font-display text-2xl font-bold text-white">${r.name}</h3>
+                    <p class="text-xs text-ash">${r.phone} • ${r.email} • Start: <strong class="text-bone">${r.startDate}</strong></p>
+                    ${r.notes ? `<p class="text-xs text-bone/80 mt-1">${r.notes}</p>` : ''}
+                  </div>
+                  <a href="https://wa.me/${r.phone.replace(/[^0-9]/g, '')}" target="_blank" rel="noopener" class="btn-orange px-4 py-2.5 rounded-xl text-xs font-extrabold uppercase text-center">
+                    WhatsApp Member
+                  </a>
+                </div>
+              `).join('')}
+            </div>
+          ` : ''}
+
+          <!-- GALLERY -->
+          ${adminSection === 'gallery' ? `
+            <div class="space-y-6">
+              <form onsubmit="addAdminGallery(event)" class="bg-charcoal border border-charcoal-border rounded-2xl p-6 grid grid-cols-1 sm:grid-cols-4 gap-3 items-end">
+                <div>
+                  <label class="text-xs font-bold text-bone block mb-1">Category</label>
+                  <select id="galCat" class="w-full px-3 py-2.5 rounded-xl bg-obsidian border border-charcoal-border text-white text-xs">
+                    <option>Equipment</option><option>Gym Interior</option><option>Training Areas</option><option>Group Classes</option><option>Trainers</option><option>Gym Events</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="text-xs font-bold text-bone block mb-1">Caption</label>
+                  <input type="text" id="galCap" required placeholder="New Squat Racks" class="w-full px-3 py-2.5 rounded-xl bg-obsidian border border-charcoal-border text-white text-sm" />
+                </div>
+                <div>
+                  <label class="text-xs font-bold text-bone block mb-1">Photo URL</label>
+                  <input type="url" id="galUrl" required placeholder="https://images.unsplash.com/..." class="w-full px-3 py-2.5 rounded-xl bg-obsidian border border-charcoal-border text-white text-sm" />
+                </div>
+                <button type="submit" class="btn-orange py-2.5 px-4 rounded-xl text-xs font-extrabold uppercase">+ Add Photo</button>
+              </form>
+
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+                ${galleryData.map((g, i) => `
+                  <div class="bg-charcoal border border-charcoal-border rounded-2xl overflow-hidden">
+                    <img src="${g.img}" class="h-36 w-full object-cover" />
+                    <div class="p-3 flex items-center justify-between gap-2">
+                      <span class="text-xs font-bold text-white truncate">${g.captionEn}</span>
+                      <button onclick="galleryData.splice(${i},1); persistAll(); renderView('admin');" class="text-xs text-rose-400 font-bold">✕</button>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          ` : ''}
+
+          <!-- OPENING HOURS -->
+          ${adminSection === 'hours' ? `
+            <form onsubmit="saveAdminHours(event)" class="bg-charcoal border border-charcoal-border rounded-3xl p-8 max-w-xl space-y-4">
+              <h2 class="font-display text-3xl font-bold uppercase text-white">Update Opening Hours</h2>
+              <div>
+                <label class="text-xs font-bold text-bone block mb-1">Monday – Friday</label>
+                <input type="text" id="hrMonFri" value="${hoursData.monFri}" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-charcoal-border text-white text-sm" />
+              </div>
+              <div>
+                <label class="text-xs font-bold text-bone block mb-1">Saturday</label>
+                <input type="text" id="hrSat" value="${hoursData.sat}" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-charcoal-border text-white text-sm" />
+              </div>
+              <div>
+                <label class="text-xs font-bold text-bone block mb-1">Sunday</label>
+                <input type="text" id="hrSun" value="${hoursData.sun}" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-charcoal-border text-white text-sm" />
+              </div>
+              <button type="submit" class="btn-orange px-6 py-3 rounded-xl text-xs font-extrabold uppercase">Save Opening Hours</button>
+            </form>
+          ` : ''}
+        </div>
+      `;
+    }
+
+    function addAdminPlan(e) {
+      e.preventDefault();
+      const nameEn = document.getElementById('newPlanEn').value.trim();
+      const nameAr = document.getElementById('newPlanAr').value.trim();
+      const price = Number(document.getElementById('newPlanPrice').value);
+      plansData.push({
+        id: 'plan-' + Date.now(),
+        nameEn,
+        nameAr,
+        price,
+        durationEn: '1 Month',
+        durationAr: 'شهر واحد',
+        popular: false,
+        facilitiesEn: ['Weight & Cardio Areas', 'Changing Rooms & Showers'],
+        facilitiesAr: ['الأوزان والكارديو', 'غرف التبديل والاستحمام'],
+        benefitsEn: ['Full club access', 'Complimentary assessment'],
+        benefitsAr: ['دخول كامل للنادي', 'تقييم مجاني']
+      });
+      persistAll();
+      renderView('admin');
+      showToast('Plan Added', `${nameEn} ($${price})`);
+    }
+
+    function addAdminTrainer(e) {
+      e.preventDefault();
+      const nameEn = document.getElementById('trNameEn').value.trim();
+      const exp = Number(document.getElementById('trExp').value);
+      const spec = document.getElementById('trSpec').value.trim();
+      trainersData.push({
+        id: 'tr-' + Date.now(),
+        nameEn,
+        nameAr: nameEn,
+        exp,
+        qualEn: 'Certified Fitness Coach',
+        qualAr: 'مدرب لياقة معتمد',
+        specEn: [spec],
+        specAr: [spec],
+        bioEn: 'Dedicated Steelvane coach helping members build strength and confidence in Verdun.',
+        bioAr: 'مدرب في ستيلفين يساعد الأعضاء على بناء القوة واللياقة.',
+        img: 'https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=700&q=80'
+      });
+      persistAll();
+      renderView('admin');
+      showToast('Trainer Added', nameEn);
+    }
+
+    function addAdminClass(e) {
+      e.preventDefault();
+      classesData.push({
+        id: 'cls-' + Date.now(),
+        category: document.getElementById('clsCat').value,
+        classEn: document.getElementById('clsName').value.trim(),
+        classAr: document.getElementById('clsName').value.trim(),
+        instructor: 'Omar Mansour',
+        dayEn: document.getElementById('clsDay').value.trim(),
+        dayAr: document.getElementById('clsDay').value.trim(),
+        time: document.getElementById('clsTime').value.trim()
+      });
+      persistAll();
+      renderView('admin');
+      showToast('Class Scheduled', 'Timetable updated.');
+    }
+
+    function addAdminGallery(e) {
+      e.preventDefault();
+      const cap = document.getElementById('galCap').value.trim();
+      galleryData.unshift({
+        id: 'gal-' + Date.now(),
+        category: document.getElementById('galCat').value,
+        captionEn: cap,
+        captionAr: cap,
+        img: document.getElementById('galUrl').value.trim()
+      });
+      persistAll();
+      renderView('admin');
+      showToast('Photo Added', cap);
+    }
+
+    function saveAdminHours(e) {
+      e.preventDefault();
+      hoursData = {
+        monFri: document.getElementById('hrMonFri').value.trim(),
+        sat: document.getElementById('hrSat').value.trim(),
+        sun: document.getElementById('hrSun').value.trim()
+      };
+      persistAll();
+      syncHoursUI();
+      showToast('Hours Updated', 'Opening hours synced across the website.');
+    }
+
+    function resetGymDemo() {
+      plansData = JSON.parse(JSON.stringify(DEFAULT_PLANS));
+      trainersData = JSON.parse(JSON.stringify(DEFAULT_TRAINERS));
+      classesData = JSON.parse(JSON.stringify(DEFAULT_CLASSES));
+      galleryData = JSON.parse(JSON.stringify(DEFAULT_GALLERY));
+      hoursData = { ...DEFAULT_HOURS };
+      persistAll();
+      syncHoursUI();
+      renderView('admin');
+      showToast('Reset Complete', 'Default Steelvane data restored.');
+    }
+
+    // =========================================================================
+    // 8. TOAST & LIGHTBOX
+    // =========================================================================
+    function showToast(title, msg) {
+      const box = document.getElementById('toastBox');
+      document.getElementById('toastTitle').textContent = title;
+      document.getElementById('toastMsg').textContent = msg;
+      box.classList.remove('opacity-0', 'translate-y-[-12px]', 'pointer-events-none');
+      clearTimeout(window._idToast);
+      window._idToast = setTimeout(() => {
+        box.classList.add('opacity-0', 'translate-y-[-12px]', 'pointer-events-none');
+      }, 3800);
+    }
+
+    function openLightbox(src, caption) {
+      document.getElementById('lightboxImg').src = src;
+      document.getElementById('lightboxCaption').textContent = caption || '';
+      document.getElementById('lightboxModal').classList.remove('hidden');
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightboxModal').classList.add('hidden');
+    }
+
+    // =========================================================================
+    // 9. INITIALIZE
+    // =========================================================================
+    window.addEventListener('DOMContentLoaded', () => {
+      applyLanguage();
+      renderView('home');
+    });
+  </script>
+
+<!-- SiteUp Digital watermark -->
+<div aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2147483646;background-image:url(&quot;data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='360' height='240'><text x='50%' y='50%' text-anchor='middle' dominant-baseline='middle' transform='rotate(-24 180 120)' font-family='Arial,Helvetica,sans-serif' font-size='22' font-weight='700' letter-spacing='3' fill='%23808080' fill-opacity='0.16'>SiteUp Digital</text></svg>&quot;);background-repeat:repeat;"></div>
+<div aria-hidden="true" style="position:fixed;left:12px;bottom:12px;pointer-events:none;z-index:2147483647;padding:6px 12px;border-radius:999px;background:rgba(17,17,17,.72);color:#fff;font:600 11px/1 Arial,Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase;">Template by SiteUp Digital</div>
+</body>
+</html>

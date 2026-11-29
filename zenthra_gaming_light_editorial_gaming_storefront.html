@@ -1,0 +1,2371 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Meta Tags -->
+  <title>Zenthra Gaming | Level Up Your Game. — Gaming Store in Dbayeh, Lebanon</title>
+  <meta name="title" content="Zenthra Gaming | Level Up Your Game. — Gaming Store in Dbayeh, Lebanon" />
+  <meta name="description" content="Zenthra Gaming in Dbayeh, Lebanon. PlayStation, Xbox, Nintendo, gaming PCs, laptops, consoles, controllers, headsets, keyboards, mice, monitors, and accessories with EN/AR support." />
+  <meta name="keywords" content="Zenthra Gaming, Dbayeh Lebanon gaming store, PlayStation 5 Slim, Xbox Series X, Nintendo Switch OLED, gaming monitor, زنثرا ضبية" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#F4F5F7" />
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Zenthra Gaming | Level Up Your Game." />
+  <meta property="og:description" content="Consoles, gaming PCs, gear, and titles in Dbayeh, Lebanon." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1606813907291-d86efa9b94db?auto=format&fit=crop&w=1400&q=85" />
+
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Zenthra Gaming",
+    "alternateName": "زنثرا للألعاب",
+    "telephone": "+961-70-654-321",
+    "email": "support@zenthra.example",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Dbayeh",
+      "addressLocality": "Dbayeh",
+      "addressCountry": "LB"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "10:00",
+        "closes": "21:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "12:00",
+        "closes": "19:00"
+      }
+    ],
+    "sameAs": [
+      "https://instagram.com/zenthragaming"
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono (EN) + Cairo & IBM Plex Sans Arabic (AR) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            canvas: '#F4F5F7',
+            card: '#FFFFFF',
+            subtle: '#ECEEF2',
+            ink: '#111318',
+            slateText: '#5A6270',
+            cobalt: {
+              DEFAULT: '#2563EB',
+              hover: '#1D4ED8',
+              soft: '#EFF6FF'
+            },
+            plum: {
+              DEFAULT: '#7C3AED',
+              hover: '#6D28D9',
+              soft: '#F5F3FF'
+            },
+            emeraldOk: '#059669'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --pf-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+
+    body {
+      background-color: #F4F5F7;
+      color: #111318;
+      overflow-x: hidden;
+    }
+
+    html[lang="en"] body {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    }
+
+    html[lang="ar"] body {
+      font-family: 'IBM Plex Sans Arabic', 'Cairo', system-ui, sans-serif;
+    }
+
+    .mono-num {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Tactile Light-Mode Hardware Card */
+    .spec-card {
+      background: #FFFFFF;
+      border: 1px solid #E2E6EC;
+      transition: transform 220ms var(--pf-ease), box-shadow 220ms var(--pf-ease), border-color 220ms var(--pf-ease);
+    }
+
+    .spec-card:hover {
+      transform: translateY(-3px);
+      border-color: #2563EB;
+      box-shadow: 0 12px 28px -10px rgba(17, 19, 24, 0.12);
+    }
+
+    .pf-reveal {
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 280ms var(--pf-ease), transform 280ms var(--pf-ease);
+    }
+
+    .pf-reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .page-switch {
+      animation: pfPageIn 220ms var(--pf-ease) forwards;
+    }
+
+    @keyframes pfPageIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #F4F5F7; }
+    ::-webkit-scrollbar-thumb { background: #CBD2DC; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #2563EB; }
+  </style>
+</head>
+<body class="bg-canvas text-ink antialiased selection:bg-cobalt selection:text-white">
+
+  <!-- 1. TOP BAR: SITEUP INDICATOR + SEARCH (/) + TRACKER + ADMIN + WISHLIST + CART + EN/AR -->
+  <div class="bg-card border-b border-gray-200/90">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2 text-xs">
+      <div class="flex items-center gap-2.5">
+        <span class="mono-num px-2 py-0.5 rounded bg-plum-soft text-plum font-semibold text-[11px] border border-plum/20">
+          SiteUp Showcase
+        </span>
+        <span class="text-slateText hidden md:inline" data-i18n="top_location_hours">
+          Dbayeh, Lebanon • Mon–Sat 10 AM – 9 PM • Sun 12 PM – 7 PM
+        </span>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
+        <button onclick="openTrackerModal()" class="px-2.5 py-1 rounded-lg bg-subtle hover:bg-gray-200 text-ink font-medium transition-colors flex items-center gap-1">
+          <span class="mono-num text-cobalt">#</span>
+          <span data-i18n="track_order_btn">Track Order</span>
+        </button>
+
+        <button onclick="openAdminModal()" class="px-2.5 py-1 rounded-lg bg-subtle hover:bg-gray-200 text-ink font-medium transition-colors">
+          <span data-i18n="admin_btn">Admin Console</span>
+        </button>
+
+        <!-- EN / AR RTL Switcher -->
+        <div class="inline-flex items-center rounded-lg bg-subtle p-0.5 border border-gray-200" role="group" aria-label="Language Toggle">
+          <button onclick="setLanguage('en')" data-lang-btn="en" class="lang-btn px-2 py-0.5 rounded-md text-[11px] font-bold bg-cobalt text-white transition-colors">
+            EN
+          </button>
+          <button onclick="setLanguage('ar')" data-lang-btn="ar" class="lang-btn px-2 py-0.5 rounded-md text-[11px] font-semibold text-slateText hover:text-ink transition-colors">
+            العربية
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN STICKY HEADER WITH LIVE SEARCH (/) & DRAWER TRIGGERS -->
+  <header class="sticky top-0 z-40 bg-card/95 backdrop-blur-md border-b border-gray-200/90">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-18 gap-3">
+        <!-- Brand Logo -->
+        <a href="#home" onclick="navigateTo('home'); return false;" class="flex items-center gap-2.5 shrink-0">
+          <div class="w-9 h-9 rounded-lg bg-cobalt text-white flex items-center justify-center mono-num font-bold text-sm shadow-xs">
+            ZG
+          </div>
+          <div>
+            <span class="font-bold text-base sm:text-lg tracking-tight text-ink block leading-none" data-i18n="brand_name">
+              Zenthra Gaming
+            </span>
+            <span class="text-[11px] text-plum font-medium block mt-0.5" data-i18n="tagline">
+              Level Up Your Game.
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-medium">
+          <button onclick="navigateTo('home')" data-nav="home" class="nav-link text-cobalt font-bold border-b-2 border-cobalt pb-1" data-i18n="nav_home">Home</button>
+          <button onclick="navigateTo('shop')" data-nav="shop" class="nav-link text-slateText hover:text-ink pb-1" data-i18n="nav_shop">Shop</button>
+          <button onclick="navigateTo('about')" data-nav="about" class="nav-link text-slateText hover:text-ink pb-1" data-i18n="nav_about">About Us</button>
+          <button onclick="navigateTo('contact')" data-nav="contact" class="nav-link text-slateText hover:text-ink pb-1" data-i18n="nav_contact">Contact Us</button>
+        </nav>
+
+        <!-- Quick Search (/) + Wishlist + Cart + Mobile Toggle -->
+        <div class="flex items-center gap-2">
+          <div class="relative hidden md:block">
+            <input type="text" id="topQuickSearch" oninput="handleTopSearch(this.value)"
+                   placeholder="Search gear... (/)"
+                   class="w-44 xl:w-56 px-3 py-1.5 rounded-lg bg-canvas border border-gray-200 text-xs text-ink placeholder:text-slateText focus:outline-none focus:border-cobalt focus:bg-card transition-all" />
+          </div>
+
+          <button onclick="openWishlistDrawer()" aria-label="Open Wishlist"
+                  class="px-3 py-2 rounded-lg bg-subtle hover:bg-gray-200 text-ink text-xs font-semibold flex items-center gap-1.5 transition-colors">
+            <span class="text-plum">♡</span>
+            <span class="hidden sm:inline" data-i18n="wishlist_btn">Wishlist</span>
+            <span id="wishlistBadge" class="mono-num px-1.5 py-0.5 rounded bg-card text-ink text-[11px] border border-gray-200">0</span>
+          </button>
+
+          <button onclick="openCartDrawer()" aria-label="Open Cart"
+                  class="px-3.5 py-2 rounded-lg bg-cobalt hover:bg-cobalt-hover text-white text-xs font-semibold flex items-center gap-2 shadow-xs transition-colors">
+            <span data-i18n="cart_btn">Cart</span>
+            <span id="cartBadge" class="mono-num px-1.5 py-0.5 rounded bg-white/20 text-white text-[11px]">0</span>
+          </button>
+
+          <button onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="lg:hidden p-2 rounded-lg bg-subtle hover:bg-gray-200 text-ink">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-card border-t border-gray-200 px-4 py-3 space-y-1.5 text-sm">
+      <button onclick="navigateTo('home'); toggleMobileMenu();" class="block w-full text-start px-3.5 py-2.5 rounded-lg bg-cobalt-soft text-cobalt font-bold" data-i18n="nav_home">Home</button>
+      <button onclick="navigateTo('shop'); toggleMobileMenu();" class="block w-full text-start px-3.5 py-2.5 rounded-lg text-slateText hover:bg-subtle" data-i18n="nav_shop">Shop</button>
+      <button onclick="navigateTo('about'); toggleMobileMenu();" class="block w-full text-start px-3.5 py-2.5 rounded-lg text-slateText hover:bg-subtle" data-i18n="nav_about">About Us</button>
+      <button onclick="navigateTo('contact'); toggleMobileMenu();" class="block w-full text-start px-3.5 py-2.5 rounded-lg text-slateText hover:bg-subtle" data-i18n="nav_contact">Contact Us</button>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT CONTAINER -->
+  <main id="pfAppRoot" class="min-h-[75vh]"></main>
+
+  <!-- FLOATING WHATSAPP DISPATCH BUTTON -->
+  <div class="fixed bottom-5 end-5 z-40">
+    <a href="https://wa.me/96170654321?text=Hello%20Zenthra%20Gaming%20(Dbayeh)!%20I%20would%20like%20assistance%20with%20an%20order%20or%20product."
+       target="_blank" rel="noopener"
+       class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-card hover:bg-cobalt-soft text-ink border border-gray-300 hover:border-cobalt text-xs font-bold shadow-lg transition-all">
+      <span class="w-2.5 h-2.5 rounded-full bg-emeraldOk"></span>
+      <span data-i18n="whatsapp_btn">WhatsApp</span>
+    </a>
+  </div>
+
+  <!-- FOOTER: REVIEWS + NEWSLETTER + DBAYEH STORE DETAILS -->
+  <footer class="bg-card border-t border-gray-200 mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-12">
+      <!-- Newsletter Subscription -->
+      <div class="bg-canvas border border-gray-200 rounded-2xl p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+        <div class="space-y-1 max-w-xl">
+          <span class="mono-num text-[11px] font-semibold uppercase tracking-wider text-plum">NEWSLETTER</span>
+          <h3 class="text-lg sm:text-xl font-bold text-ink" data-i18n="newsletter_title">Get Restock & Deal Alerts</h3>
+          <p class="text-xs sm:text-sm text-slateText" data-i18n="newsletter_desc">Fresh console arrivals, monitor restocks, and promo codes from Dbayeh.</p>
+        </div>
+        <form onsubmit="handleNewsletter(event)" class="flex flex-col sm:flex-row gap-2.5 w-full lg:w-auto">
+          <input type="email" id="newsEmail" required placeholder="you@example.com" class="px-3.5 py-2.5 rounded-lg bg-card border border-gray-300 text-sm text-ink focus:outline-none focus:border-cobalt min-w-[230px]" />
+          <button type="submit" class="px-5 py-2.5 rounded-lg bg-cobalt hover:bg-cobalt-hover text-white text-xs font-bold transition-colors whitespace-nowrap" data-i18n="subscribe_btn">
+            Subscribe
+          </button>
+        </form>
+      </div>
+
+      <!-- Footer Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-sm">
+        <div class="space-y-2">
+          <span class="font-bold text-lg text-ink block" data-i18n="brand_name">Zenthra Gaming</span>
+          <p class="text-xs font-semibold text-plum" data-i18n="tagline">Level Up Your Game.</p>
+          <p class="text-xs text-slateText leading-relaxed" data-i18n="footer_about">
+            Your go-to destination in Dbayeh, Lebanon for consoles, PC gear, peripherals, and titles.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-slateText mb-3" data-i18n="nav_shop">Navigation</h4>
+          <ul class="space-y-2 text-xs text-slateText">
+            <li><button onclick="navigateTo('home')" class="hover:text-cobalt font-medium" data-i18n="nav_home">Home</button></li>
+            <li><button onclick="navigateTo('shop')" class="hover:text-cobalt font-medium" data-i18n="nav_shop">Shop</button></li>
+            <li><button onclick="navigateTo('about')" class="hover:text-cobalt font-medium" data-i18n="nav_about">About Us</button></li>
+            <li><button onclick="navigateTo('contact')" class="hover:text-cobalt font-medium" data-i18n="nav_contact">Contact Us</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-slateText mb-3" data-i18n="hours_title">Opening Hours</h4>
+          <ul class="space-y-1.5 text-xs text-slateText">
+            <li data-i18n="hours_mon_sat">Mon–Sat: 10 AM – 9 PM</li>
+            <li data-i18n="hours_sun">Sunday: 12 PM – 7 PM</li>
+            <li class="pt-1 font-semibold text-ink" data-i18n="address_dbayeh">Dbayeh, Lebanon</li>
+          </ul>
+        </div>
+
+        <div class="space-y-1.5 text-xs text-slateText">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-slateText mb-3" data-i18n="nav_contact">Contact Us</h4>
+          <p><a href="tel:+96170654321" dir="ltr" class="mono-num font-semibold text-ink hover:text-cobalt">+961 70 654 321</a></p>
+          <p><a href="mailto:support@zenthra.example" class="hover:text-cobalt">support@zenthra.example</a></p>
+          <p><a href="https://instagram.com/zenthragaming" target="_blank" rel="noopener" class="hover:text-cobalt">@zenthragaming</a></p>
+          <button onclick="openAdminModal()" class="pt-1 text-cobalt font-semibold hover:underline block">
+            <span data-i18n="admin_btn">Admin Console</span> →
+          </button>
+        </div>
+      </div>
+
+      <div class="border-t border-gray-200 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slateText">
+        <p>© 2026 Zenthra Gaming. <span data-i18n="rights">All rights reserved.</span></p>
+        <p>Built for <strong class="text-ink">SiteUp</strong> Portfolio Showcase</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PRODUCT DETAIL MODAL -->
+  <div id="productModal" class="fixed inset-0 z-50 hidden bg-ink/50 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6 overflow-y-auto" onclick="closeProductModal()">
+    <div id="productModalBody" class="bg-card border border-gray-200 rounded-2xl max-w-5xl w-full my-8 p-5 sm:p-7 shadow-2xl space-y-6" onclick="event.stopPropagation()"></div>
+  </div>
+
+  <!-- SLIDE-OVER SHOPPING CART DRAWER -->
+  <div id="cartDrawer" class="fixed inset-0 z-50 hidden bg-ink/45 backdrop-blur-xs flex justify-end" onclick="closeCartDrawer()">
+    <aside class="bg-card border-s border-gray-200 w-full max-w-md h-full flex flex-col justify-between p-5 sm:p-6 overflow-y-auto shadow-2xl" onclick="event.stopPropagation()">
+      <div class="space-y-5">
+        <div class="flex items-center justify-between border-b border-gray-200 pb-4">
+          <div>
+            <span class="mono-num text-[11px] font-bold uppercase tracking-wider text-cobalt">CART</span>
+            <h2 class="text-xl font-bold text-ink" data-i18n="cart_btn">Shopping Cart</h2>
+          </div>
+          <button onclick="closeCartDrawer()" aria-label="Close Cart" class="w-8 h-8 rounded-lg bg-subtle hover:bg-gray-200 text-ink font-bold flex items-center justify-center">✕</button>
+        </div>
+
+        <div id="cartItemsContainer" class="space-y-3"></div>
+
+        <!-- Discount Code Box -->
+        <div class="bg-canvas border border-gray-200 rounded-xl p-4 space-y-2">
+          <label class="block text-xs font-semibold text-ink" data-i18n="promo_label">Discount Code (PIXEL10 = 10% off, GG20 = $20 off $150+)</label>
+          <div class="flex gap-2">
+            <input type="text" id="promoInput" placeholder="PIXEL10" class="mono-num flex-1 px-3 py-2 rounded-lg bg-card border border-gray-300 text-xs uppercase text-ink focus:outline-none focus:border-cobalt" />
+            <button onclick="applyPromo()" class="px-4 py-2 rounded-lg bg-plum hover:bg-plum-hover text-white text-xs font-bold transition-colors">
+              Apply
+            </button>
+          </div>
+          <p id="promoMsg" class="text-xs text-slateText"></p>
+        </div>
+      </div>
+
+      <div id="cartFooterBox" class="border-t border-gray-200 pt-4 space-y-4 mt-6"></div>
+    </aside>
+  </div>
+
+  <!-- WISHLIST DRAWER -->
+  <div id="wishlistDrawer" class="fixed inset-0 z-50 hidden bg-ink/45 backdrop-blur-xs flex justify-end" onclick="closeWishlistDrawer()">
+    <aside class="bg-card border-s border-gray-200 w-full max-w-md h-full flex flex-col justify-between p-5 sm:p-6 overflow-y-auto shadow-2xl" onclick="event.stopPropagation()">
+      <div class="space-y-5">
+        <div class="flex items-center justify-between border-b border-gray-200 pb-4">
+          <div>
+            <span class="mono-num text-[11px] font-bold uppercase tracking-wider text-plum">SAVED</span>
+            <h2 class="text-xl font-bold text-ink" data-i18n="wishlist_btn">Wishlist</h2>
+          </div>
+          <button onclick="closeWishlistDrawer()" aria-label="Close Wishlist" class="w-8 h-8 rounded-lg bg-subtle hover:bg-gray-200 text-ink font-bold flex items-center justify-center">✕</button>
+        </div>
+        <div id="wishlistItemsContainer" class="space-y-3"></div>
+      </div>
+      <div class="border-t border-gray-200 pt-4">
+        <button onclick="closeWishlistDrawer(); navigateTo('shop');" class="w-full py-2.5 rounded-lg bg-subtle hover:bg-gray-200 text-ink text-xs font-bold">
+          Continue Browsing
+        </button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- CHECKOUT & ORDER CONFIRMATION MODAL -->
+  <div id="checkoutModal" class="fixed inset-0 z-50 hidden bg-ink/50 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto" onclick="closeCheckoutModal()">
+    <div id="checkoutModalBody" class="bg-card border border-gray-200 rounded-2xl max-w-3xl w-full my-8 p-6 sm:p-8 shadow-2xl space-y-6" onclick="event.stopPropagation()"></div>
+  </div>
+
+  <!-- ORDER TRACKER MODAL -->
+  <div id="trackerModal" class="fixed inset-0 z-50 hidden bg-ink/50 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto" onclick="closeTrackerModal()">
+    <div class="bg-card border border-gray-200 rounded-2xl max-w-2xl w-full my-8 p-6 sm:p-8 shadow-2xl space-y-5" onclick="event.stopPropagation()">
+      <div class="flex items-center justify-between border-b border-gray-200 pb-4">
+        <div>
+          <span class="mono-num text-[11px] font-bold uppercase tracking-wider text-cobalt">ORDER STATUS</span>
+          <h2 class="text-xl font-bold text-ink" data-i18n="track_order_btn">Track Order</h2>
+        </div>
+        <button onclick="closeTrackerModal()" class="w-8 h-8 rounded-lg bg-subtle hover:bg-gray-200 text-ink font-bold flex items-center justify-center">✕</button>
+      </div>
+
+      <form onsubmit="handleTrackerSubmit(event)" class="flex flex-col sm:flex-row gap-2.5">
+        <input type="text" id="trackerCodeInput" required placeholder="Enter Order ID (e.g. PF-8492)" class="mono-num flex-1 px-3.5 py-2.5 rounded-lg bg-canvas border border-gray-300 text-sm uppercase text-ink focus:outline-none focus:border-cobalt" />
+        <button type="submit" class="px-5 py-2.5 rounded-lg bg-cobalt hover:bg-cobalt-hover text-white text-xs font-bold transition-colors">
+          Track Order
+        </button>
+      </form>
+
+      <div id="trackerOutput" class="space-y-3"></div>
+    </div>
+  </div>
+
+  <!-- ADMIN CONSOLE MODAL -->
+  <div id="adminModal" class="fixed inset-0 z-50 hidden bg-ink/55 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6 overflow-y-auto" onclick="closeAdminModal()">
+    <div class="bg-card border border-gray-200 rounded-2xl max-w-6xl w-full my-8 p-5 sm:p-8 shadow-2xl space-y-6" onclick="event.stopPropagation()">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b border-gray-200 pb-4">
+        <div>
+          <span class="mono-num text-[11px] font-bold uppercase tracking-wider text-plum">MANAGEMENT</span>
+          <h2 class="text-2xl font-bold text-ink" data-i18n="admin_btn">Admin Console</h2>
+        </div>
+        <div class="flex items-center gap-2">
+          <button onclick="restoreDefaultCatalog()" class="px-3 py-1.5 rounded-lg bg-subtle hover:bg-gray-200 text-xs font-semibold text-ink">
+            Restore Default Items
+          </button>
+          <button onclick="closeAdminModal()" class="w-8 h-8 rounded-lg bg-subtle hover:bg-gray-200 text-ink font-bold flex items-center justify-center">✕</button>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap gap-2">
+        <button onclick="setAdminSection('products')" data-asec="products" class="admin-sec-btn px-4 py-2 rounded-lg text-xs font-bold bg-cobalt text-white">Products & Stock</button>
+        <button onclick="setAdminSection('orders')" data-asec="orders" class="admin-sec-btn px-4 py-2 rounded-lg text-xs font-semibold bg-subtle text-slateText hover:text-ink">Orders & Inquiries</button>
+        <button onclick="setAdminSection('promos')" data-asec="promos" class="admin-sec-btn px-4 py-2 rounded-lg text-xs font-semibold bg-subtle text-slateText hover:text-ink">Discount Codes</button>
+      </div>
+
+      <div id="adminSectionBody" class="space-y-6"></div>
+    </div>
+  </div>
+
+  <!-- TOAST BANNER -->
+  <div id="pfToast" class="fixed top-20 end-5 z-50 max-w-sm w-full pointer-events-none opacity-0 translate-y-[-8px] transition-all duration-200">
+    <div class="bg-ink text-white rounded-xl p-3.5 shadow-xl flex items-start gap-3">
+      <span class="w-5 h-5 rounded-full bg-emeraldOk text-white mono-num text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">✓</span>
+      <div>
+        <p id="pfToastTitle" class="text-xs font-bold"></p>
+        <p id="pfToastMsg" class="text-xs text-white/80 mt-0.5"></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. TRANSLATIONS (ENGLISH LTR & ARABIC RTL)
+    // =========================================================================
+    const TRANSLATIONS = {
+      en: {
+        brand_name: "Zenthra Gaming",
+        tagline: "Level Up Your Game.",
+        top_location_hours: "Dbayeh, Lebanon • Mon–Sat 10 AM – 9 PM • Sun 12 PM – 7 PM",
+        track_order_btn: "Track Order",
+        admin_btn: "Admin Console",
+        nav_home: "Home",
+        nav_shop: "Shop",
+        nav_about: "About Us",
+        nav_contact: "Contact Us",
+        wishlist_btn: "Wishlist",
+        cart_btn: "Cart",
+        whatsapp_btn: "WhatsApp",
+        hero_eyebrow: "DBAYEH, LEBANON • GAMING HARDWARE & TITLES",
+        hero_title: "Level Up Your Game.",
+        hero_desc: "Shop consoles, gaming PCs, laptops, controllers, headsets, keyboards, mice, monitors, and game titles with transparent pricing and fast local support in Dbayeh.",
+        shop_now_cta: "Shop Now",
+        explore_gear_cta: "Explore Gear",
+        categories_heading: "Browse by Category",
+        showcase_heading: "Store Highlights",
+        tab_featured: "Featured",
+        tab_bestsellers: "Best Sellers",
+        tab_arrivals: "Latest Arrivals",
+        tab_offers: "Special Offers",
+        reviews_heading: "Gamer Reviews",
+        newsletter_title: "Get Restock & Deal Alerts",
+        newsletter_desc: "Fresh console arrivals, monitor restocks, and promo codes from Dbayeh.",
+        subscribe_btn: "Subscribe",
+        hours_title: "Opening Hours",
+        hours_mon_sat: "Mon–Sat: 10 AM – 9 PM",
+        hours_sun: "Sunday: 12 PM – 7 PM",
+        address_dbayeh: "Dbayeh, Lebanon",
+        footer_about: "Your go-to destination in Dbayeh, Lebanon for consoles, PC gear, peripherals, and titles.",
+        rights: "All rights reserved.",
+        promo_label: "Discount Code (PIXEL10 = 10% off, GG20 = $20 off $150+)",
+        add_to_cart: "Add to Cart",
+        view_details: "Details",
+        in_stock: "In Stock",
+        out_of_stock: "Out of Stock"
+      },
+      ar: {
+        brand_name: "زنثرا للألعاب",
+        tagline: "ارتقِ بمستوى لعبك.",
+        top_location_hours: "ضبية، لبنان • الإثنين–السبت 10 ص – 9 م • الأحد 12 ظ – 7 م",
+        track_order_btn: "تتبع الطلب",
+        admin_btn: "لوحة الإدارة",
+        nav_home: "الرئيسية",
+        nav_shop: "المتجر",
+        nav_about: "من نحن",
+        nav_contact: "تواصل معنا",
+        wishlist_btn: "المفضلة",
+        cart_btn: "السلة",
+        whatsapp_btn: "واتساب",
+        hero_eyebrow: "ضبية، لبنان • أجهزة وألعاب وملحقات",
+        hero_title: "ارتقِ بمستوى لعبك.",
+        hero_desc: "تسوّق أجهزة الكونسول، أجهزة الألعاب، اللابتوبات، السماعات، الكيبورد والماوس، الشاشات، والألعاب بأسعار واضحة وخدمة محلية في ضبية.",
+        shop_now_cta: "تسوّق الآن",
+        explore_gear_cta: "استكشف العتاد",
+        categories_heading: "تصفح حسب الفئة",
+        showcase_heading: "مختارات المتجر",
+        tab_featured: "مميز",
+        tab_bestsellers: "الأكثر مبيعاً",
+        tab_arrivals: "وصل حديثاً",
+        tab_offers: "عروض خاصة",
+        reviews_heading: "آراء اللاعبين",
+        newsletter_title: "تنبيهات توفر المنتجات والعروض",
+        newsletter_desc: "كن أول من يعلم بوصول الأجهزة الجديدة والشاشات وأكواد الخصم في ضبية.",
+        subscribe_btn: "اشتراك",
+        hours_title: "ساعات العمل",
+        hours_mon_sat: "الإثنين–السبت: 10 ص – 9 م",
+        hours_sun: "الأحد: 12 ظ – 7 م",
+        address_dbayeh: "ضبية، لبنان",
+        footer_about: "وجهتك في ضبية، لبنان لأجهزة الألعاب، الملحقات، الشاشات، والعناوين.",
+        rights: "جميع الحقوق محفوظة.",
+        promo_label: "كود الخصم (PIXEL10 خصم 10%، GG20 خصم 20$ فوق 150$)",
+        add_to_cart: "أضف إلى السلة",
+        view_details: "التفاصيل",
+        in_stock: "متوفر",
+        out_of_stock: "غير متوفر"
+      }
+    };
+
+    // =========================================================================
+    // 2. ALL 11 CATEGORIES & SAFE FALLBACK PHOTOGRAPH
+    // =========================================================================
+    const ALL_CATEGORIES = [
+      "PlayStation Games",
+      "Xbox Games",
+      "Nintendo Games",
+      "Gaming PCs",
+      "Gaming Laptops",
+      "Gaming Consoles",
+      "Controllers",
+      "Headsets",
+      "Keyboards & Mice",
+      "Gaming Monitors",
+      "Accessories"
+    ];
+
+    const FALLBACK_PHOTO = "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1000&q=85";
+
+    // =========================================================================
+    // 3. SEEDED INVENTORY (ALL 8 REQUIRED PRODUCTS + EXTRA GAMING ITEMS)
+    // =========================================================================
+    const DEFAULT_CATALOG = [
+      {
+        id: 'ps5-slim',
+        sku: 'SKU-101',
+        nameEn: 'PlayStation 5 Slim',
+        nameAr: 'بلايستيشن 5 سليم',
+        category: 'Gaming Consoles',
+        platform: 'PS5',
+        brand: 'Sony',
+        price: 499,
+        oldPrice: 539,
+        stock: 12,
+        rating: 4.9,
+        featured: true,
+        bestseller: true,
+        latest: false,
+        warranty: '12-Month Store Warranty (Dbayeh)',
+        descEn: 'Compact PlayStation 5 Slim console with 1TB SSD, 4K up to 120Hz output, ray tracing, and DualSense wireless controller.',
+        descAr: 'بلايستيشن 5 سليم بسعة 1TB SSD، دعم 4K حتى 120 هرتز، تتبع الأشعة، مع يد تحكم DualSense.',
+        specs: {
+          Storage: '1TB NVMe SSD',
+          Resolution: 'Up to 4K @ 120Hz',
+          Audio: 'Tempest 3D AudioTech',
+          Included: 'Console, DualSense Controller, HDMI & Power Cable'
+        },
+        images: [
+          'https://images.unsplash.com/photo-1606813907291-d86efa9b94db?auto=format&fit=crop&w=1000&q=85',
+          'https://images.unsplash.com/photo-1486401899868-0e435ed85128?auto=format&fit=crop&w=1000&q=85'
+        ],
+        reviews: [
+          { author: 'Fadi Haddad', rating: 5, comment: 'Picked up in Dbayeh—fast checkout and sealed box.' }
+        ]
+      },
+      {
+        id: 'xbox-series-x',
+        sku: 'SKU-102',
+        nameEn: 'Xbox Series X',
+        nameAr: 'إكس بوكس سيريس إكس',
+        category: 'Gaming Consoles',
+        platform: 'Xbox Series X|S',
+        brand: 'Microsoft',
+        price: 479,
+        oldPrice: null,
+        stock: 9,
+        rating: 4.8,
+        featured: true,
+        bestseller: true,
+        latest: false,
+        warranty: '12-Month Store Warranty',
+        descEn: 'High-power Xbox Series X with 1TB custom SSD, 4K UHD Blu-ray drive, Quick Resume, and up to 120 FPS gameplay.',
+        descAr: 'إكس بوكس سيريس إكس بسعة 1TB SSD، مشغل 4K UHD، ميزة Quick Resume، وأداء حتى 120 إطاراً.',
+        specs: {
+          Storage: '1TB Custom NVMe SSD',
+          Graphics: '12 TFLOPS RDNA 2',
+          Optical: '4K UHD Blu-ray Drive',
+          FrameRate: 'Up to 120 FPS'
+        },
+        images: [
+          'https://images.unsplash.com/photo-1621259182978-fbf93132d53d?auto=format&fit=crop&w=1000&q=85',
+          'https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=1000&q=85'
+        ],
+        reviews: []
+      },
+      {
+        id: 'switch-oled',
+        sku: 'SKU-103',
+        nameEn: 'Nintendo Switch OLED',
+        nameAr: 'نينتندو سويتش أوليد',
+        category: 'Gaming Consoles',
+        platform: 'Switch',
+        brand: 'Nintendo',
+        price: 329,
+        oldPrice: 349,
+        stock: 15,
+        rating: 4.9,
+        featured: true,
+        bestseller: true,
+        latest: false,
+        warranty: '12-Month Store Warranty',
+        descEn: '7-inch vibrant OLED screen, wide adjustable stand, 64GB internal storage, and dock with wired LAN port.',
+        descAr: 'شاشة OLED بقياس 7 بوصات، قاعدة واسعة قابلة للتعديل، سعة 64GB، وقاعدة توصيل بمنفذ شبكة.',
+        specs: {
+          Screen: '7.0" OLED Multi-Touch',
+          Storage: '64GB Internal + microSDXC',
+          Dock: 'HDMI + Wired LAN Port',
+          PlayModes: 'TV, Tabletop, Handheld'
+        },
+        images: [
+          'https://images.unsplash.com/photo-1578303512597-81e6cc155b3e?auto=format&fit=crop&w=1000&q=85',
+          'https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1000&q=85'
+        ],
+        reviews: []
+      },
+      {
+        id: 'hyperx-headset',
+        sku: 'SKU-201',
+        nameEn: 'HyperX Gaming Headset',
+        nameAr: 'سماعة ألعاب هايبر إكس',
+        category: 'Headsets',
+        platform: 'Cross-Platform',
+        brand: 'HyperX',
+        price: 89,
+        oldPrice: 105,
+        stock: 22,
+        rating: 4.7,
+        featured: false,
+        bestseller: true,
+        latest: false,
+        warranty: '12-Month Warranty',
+        descEn: 'Clear positional audio with 53mm drivers, plush memory foam cushions, durable frame, and detachable mic.',
+        descAr: 'صوت واضح بمشغلات 53 ملم، وسائد مريحة، هيكل متين، ومايكروفون قابل للفصل.',
+        specs: {
+          Drivers: '53mm Dynamic',
+          Connection: '3.5mm Audio Jack',
+          Microphone: 'Detachable Noise-Cancelling',
+          Comfort: 'Memory Foam Ear Cushions'
+        },
+        images: [
+          'https://images.unsplash.com/photo-1599669454699-248893623134?auto=format&fit=crop&w=1000&q=85',
+          'https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?auto=format&fit=crop&w=1000&q=85'
+        ],
+        reviews: []
+      },
+      {
+        id: 'logitech-g502',
+        sku: 'SKU-301',
+        nameEn: 'Logitech G502 Mouse',
+        nameAr: 'ماوس لوجيتك G502',
+        category: 'Keyboards & Mice',
+        platform: 'PC',
+        brand: 'Logitech',
+        price: 59,
+        oldPrice: 69,
+        stock: 28,
+        rating: 4.9,
+        featured: true,
+        bestseller: true,
+        latest: false,
+        warranty: '12-Month Warranty',
+        descEn: 'Precision HERO sensor up to 25,600 DPI, 11 customizable buttons, dual-mode scroll wheel, and tunable weights.',
+        descAr: 'مستشعر HERO حتى 25,600 DPI، 11 زر قابل للتخصيص، عجلة تمرير مزدوجة، وأوزان قابلة للتعديل.',
+        specs: {
+          Sensor: 'HERO up to 25,600 DPI',
+          Buttons: '11 Programmable',
+          ReportRate: '1000Hz (1ms)',
+          Weights: 'Adjustable Tuning Weights'
+        },
+        images: [
+          'https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=1000&q=85',
+          'https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=1000&q=85'
+        ],
+        reviews: []
+      },
+      {
+        id: 'mech-rgb-keyboard',
+        sku: 'SKU-302',
+        nameEn: 'Mechanical RGB Keyboard',
+        nameAr: 'لوحة مفاتيح ميكانيكية RGB',
+        category: 'Keyboards & Mice',
+        platform: 'PC',
+        brand: 'Zenthra',
+        price: 75,
+        oldPrice: 89,
+        stock: 17,
+        rating: 4.7,
+        featured: false,
+        bestseller: false,
+        latest: true,
+        warranty: '12-Month Warranty',
+        descEn: 'Responsive mechanical switches, full anti-ghosting N-key rollover, detachable USB-C cable, and RGB backlighting.',
+        descAr: 'مفاتيح ميكانيكية سريعة الاستجابة، N-Key Rollover، كيبل USB-C قابل للفصل، وإضاءة RGB.',
+        specs: {
+          Switches: 'Tactile Mechanical',
+          Rollover: 'Full N-Key Rollover',
+          Lighting: 'Per-Key RGB',
+          Connectivity: 'Detachable USB-C'
+        },
+        images: [
+          'https://images.unsplash.com/photo-1595225476474-87563907a212?auto=format&fit=crop&w=1000&q=85',
+          'https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?auto=format&fit=crop&w=1000&q=85'
+        ],
+        reviews: []
+      },
+      {
+        id: 'gaming-monitor-27',
+        sku: 'SKU-401',
+        nameEn: 'Gaming Monitor 27"',
+        nameAr: 'شاشة ألعاب 27 بوصة',
+        category: 'Gaming Monitors',
+        platform: 'PC',
+        brand: 'Zenthra',
+        price: 249,
+        oldPrice: 279,
+        stock: 7,
+        rating: 4.8,
+        featured: true,
+        bestseller: false,
+        latest: true,
+        warranty: '24-Month Warranty',
+        descEn: '27-inch QHD IPS gaming monitor with 165Hz refresh rate, 1ms response time, Adaptive-Sync, and HDMI/DP inputs.',
+        descAr: 'شاشة ألعاب 27 بوصة QHD IPS بمعدل تحديث 165 هرتز واستجابة 1ms ودعم Adaptive-Sync.',
+        specs: {
+          Display: '27" QHD (2560x1440) IPS',
+          Refresh: '165Hz / 1ms',
+          Sync: 'Adaptive-Sync Compatible',
+          Inputs: 'DisplayPort + HDMI'
+        },
+        images: [
+          'https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1000&q=85',
+          'https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1000&q=85'
+        ],
+        reviews: []
+      },
+      {
+        id: 'wireless-controller',
+        sku: 'SKU-501',
+        nameEn: 'Wireless Gaming Controller',
+        nameAr: 'يد تحكم لاسلكية للألعاب',
+        category: 'Controllers',
+        platform: 'Cross-Platform',
+        brand: 'Zenthra',
+        price: 65,
+        oldPrice: null,
+        stock: 25,
+        rating: 4.6,
+        featured: false,
+        bestseller: false,
+        latest: true,
+        warranty: '12-Month Warranty',
+        descEn: 'Wireless controller with low-latency 2.4GHz USB receiver and Bluetooth, ergonomic grip, and rechargeable battery.',
+        descAr: 'يد تحكم لاسلكية مع مستقبل 2.4GHz وبلوتوث، قبضة مريحة، وبطارية قابلة للشحن.',
+        specs: {
+          Connection: '2.4GHz Wireless & Bluetooth',
+          Battery: 'Rechargeable USB-C',
+          Compatibility: 'PC, Steam, Mobile',
+          Grip: 'Textured Ergonomic Shell'
+        },
+        images: [
+          'https://images.unsplash.com/photo-1600080972464-8e5f35f63d08?auto=format&fit=crop&w=1000&q=85',
+          'https://images.unsplash.com/photo-1592840496694-26d035ef52b3?auto=format&fit=crop&w=1000&q=85'
+        ],
+        reviews: []
+      },
+      // Additional items across PCs, Laptops, Games, and Accessories
+      {
+        id: 'forge-tower-rtx',
+        sku: 'SKU-601',
+        nameEn: 'Forge Tower RTX Gaming PC',
+        nameAr: 'كمبيوتر ألعاب فورج RTX',
+        category: 'Gaming PCs',
+        platform: 'PC',
+        brand: 'Zenthra',
+        price: 1120,
+        oldPrice: 1199,
+        stock: 5,
+        rating: 4.9,
+        featured: true,
+        bestseller: false,
+        latest: true,
+        warranty: '24-Month System Warranty',
+        descEn: 'Ready-to-play desktop gaming rig with discrete RTX graphics, 32GB DDR5 memory, 1TB NVMe SSD, and clean airflow.',
+        descAr: 'جهاز كمبيوتر ألعاب جاهز ببطاقة RTX، ذاكرة 32GB DDR5، قرص 1TB NVMe SSD، وتهوية ممتازة.',
+        specs: {
+          Memory: '32GB DDR5',
+          Storage: '1TB NVMe SSD',
+          System: 'Windows 11 Pro',
+          Support: 'Dbayeh Bench Tested'
+        },
+        images: [
+          'https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1000&q=85'
+        ],
+        reviews: []
+      },
+      {
+        id: 'pulse-16-laptop',
+        sku: 'SKU-701',
+        nameEn: 'Pulse 16" Gaming Laptop',
+        nameAr: 'لابتوب ألعاب بالس 16 بوصة',
+        category: 'Gaming Laptops',
+        platform: 'PC',
+        brand: 'Zenthra',
+        price: 999,
+        oldPrice: null,
+        stock: 6,
+        rating: 4.8,
+        featured: false,
+        bestseller: false,
+        latest: true,
+        warranty: '12-Month Store Warranty',
+        descEn: '16-inch high-refresh gaming laptop with 16GB RAM, 1TB SSD, and dual-fan thermal design for gaming and daily tasks.',
+        descAr: 'لابتوب ألعاب 16 بوصة بذاكرة 16GB وقرص 1TB SSD ونظام تبريد مزدوج للألعاب والمهام اليومية.',
+        specs: {
+          Display: '16" High-Refresh Panel',
+          Memory: '16GB RAM',
+          Storage: '1TB SSD',
+          Portability: 'Dual-Fan Thermal Chassis'
+        },
+        images: [
+          'https://images.unsplash.com/photo-1603302576837-37561b2e2302?auto=format&fit=crop&w=1000&q=85'
+        ],
+        reviews: []
+      },
+      {
+        id: 'ps5-racing-disc',
+        sku: 'SKU-801',
+        nameEn: 'Apex Drift Championship (PS5)',
+        nameAr: 'لعبة أبيكس دريفت (بلايستيشن 5)',
+        category: 'PlayStation Games',
+        platform: 'PS5',
+        brand: 'Sony',
+        price: 55,
+        oldPrice: null,
+        stock: 18,
+        rating: 4.7,
+        featured: false,
+        bestseller: false,
+        latest: true,
+        warranty: 'Sealed Disc',
+        descEn: 'Physical PS5 disc edition featuring career circuits, split-screen local play, and smooth frame rates.',
+        descAr: 'نسخة قرص PS5 تتضمن بطولات، لعب محلي، وأداء سلس.',
+        specs: {
+          Format: 'PS5 Disc',
+          Modes: 'Solo & Split-Screen',
+          Audio: '3D Spatial Sound',
+          Region: 'Standard Edition'
+        },
+        images: [
+          'https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=1000&q=85'
+        ],
+        reviews: []
+      },
+      {
+        id: 'desk-mat-xl',
+        sku: 'SKU-901',
+        nameEn: 'Pro Desk Mat XL',
+        nameAr: 'بساط مكتب احترافي XL',
+        category: 'Accessories',
+        platform: 'Cross-Platform',
+        brand: 'Zenthra',
+        price: 20,
+        oldPrice: 25,
+        stock: 35,
+        rating: 4.7,
+        featured: false,
+        bestseller: false,
+        latest: false,
+        warranty: '6-Month Warranty',
+        descEn: 'Wide cloth desk mat with stitched edges and non-slip rubber backing for consistent mouse glide and clean desk look.',
+        descAr: 'بساط مكتب واسع بحواف مخيطة وقاعدة مطاطية مانعة للانزلاق لحركة ماوس سلسة.',
+        specs: {
+          Size: '900 x 400 x 4 mm',
+          Surface: 'Smooth Micro-Cloth',
+          Edge: 'Stitched Border',
+          Base: 'Non-Slip Rubber'
+        },
+        images: [
+          'https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=1000&q=85'
+        ],
+        reviews: []
+      }
+    ];
+
+    const DEFAULT_CODES = [
+      { code: 'PIXEL10', type: 'percent', value: 10, minSubtotal: 0, active: true },
+      { code: 'GG20', type: 'flat', value: 20, minSubtotal: 150, active: true }
+    ];
+
+    const SEEDED_ORDERS = [
+      {
+        id: 'PF-8492',
+        name: 'Nabil Saab',
+        phone: '+961 70 310 884',
+        email: 'nabil.saab@example.com',
+        city: 'Dbayeh',
+        address: 'Dbayeh Main Road, Bldg 14',
+        payment: 'Cash on Delivery',
+        notes: 'Call on arrival',
+        subtotal: 558,
+        discount: 20,
+        total: 538,
+        status: 'Out for Delivery',
+        date: '2026-11-29',
+        items: [
+          { id: 'ps5-slim', name: 'PlayStation 5 Slim', qty: 1, price: 499 },
+          { id: 'logitech-g502', name: 'Logitech G502 Mouse', qty: 1, price: 59 }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 4. SAFE STORAGE & APPLICATION STATE
+    // =========================================================================
+    function loadStore(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    function saveStore(key, val) {
+      try {
+        localStorage.setItem(key, JSON.stringify(val));
+      } catch (e) {
+        // Ignore quota/sandbox storage errors
+      }
+    }
+
+    let currentLang = loadStore('pf2_lang', 'en');
+    let activePage = 'home';
+    let activeShowcaseTab = 'featured';
+    let catalog = loadStore('pf2_catalog', null) || JSON.parse(JSON.stringify(DEFAULT_CATALOG));
+    let cartItems = loadStore('pf2_cart', []);
+    let wishlistIds = loadStore('pf2_wishlist', ['ps5-slim', 'gaming-monitor-27']);
+    let promoCodes = loadStore('pf2_promos', null) || JSON.parse(JSON.stringify(DEFAULT_CODES));
+    let ordersList = loadStore('pf2_orders', null) || JSON.parse(JSON.stringify(SEEDED_ORDERS));
+    let customerInquiries = loadStore('pf2_inquiries', []);
+    let activePromoCode = null;
+    let adminSection = 'products';
+    let adminUploadedImage = '';
+
+    let shopState = {
+      search: '',
+      category: 'All',
+      platform: 'All',
+      brand: 'All',
+      maxPrice: 1500,
+      inStockOnly: false,
+      minRating: 0,
+      sortBy: 'featured'
+    };
+
+    function syncAll() {
+      saveStore('pf2_catalog', catalog);
+      saveStore('pf2_cart', cartItems);
+      saveStore('pf2_wishlist', wishlistIds);
+      saveStore('pf2_promos', promoCodes);
+      saveStore('pf2_orders', ordersList);
+      saveStore('pf2_inquiries', customerInquiries);
+      updateBadges();
+    }
+
+    function updateBadges() {
+      const cBadge = document.getElementById('cartBadge');
+      const wBadge = document.getElementById('wishlistBadge');
+      if (cBadge) cBadge.textContent = cartItems.reduce((acc, item) => acc + item.qty, 0);
+      if (wBadge) wBadge.textContent = wishlistIds.length;
+    }
+
+    // =========================================================================
+    // 5. LANGUAGE, ROUTING & KEYBOARD SHORTCUTS (/ AND ESC)
+    // =========================================================================
+    function msg(key) {
+      return (TRANSLATIONS[currentLang] && TRANSLATIONS[currentLang][key]) || TRANSLATIONS.en[key] || key;
+    }
+
+    function applyLang() {
+      document.documentElement.setAttribute('lang', currentLang);
+      document.documentElement.setAttribute('dir', currentLang === 'ar' ? 'rtl' : 'ltr');
+
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        const isCur = btn.getAttribute('data-lang-btn') === currentLang;
+        btn.classList.toggle('bg-cobalt', isCur);
+        btn.classList.toggle('text-white', isCur);
+        btn.classList.toggle('font-bold', isCur);
+        btn.classList.toggle('text-slateText', !isCur);
+      });
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const k = el.getAttribute('data-i18n');
+        if (TRANSLATIONS[currentLang] && TRANSLATIONS[currentLang][k]) {
+          el.textContent = TRANSLATIONS[currentLang][k];
+        }
+      });
+    }
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      saveStore('pf2_lang', lang);
+      applyLang();
+      renderPage(activePage);
+      toast(
+        lang === 'ar' ? 'تم تغيير اللغة' : 'Language Updated',
+        lang === 'ar' ? 'العربية (RTL)' : 'English (LTR)'
+      );
+    }
+
+    function navigateTo(page, categoryOverride = null) {
+      activePage = page;
+      if (categoryOverride) shopState.category = categoryOverride;
+
+      document.querySelectorAll('.nav-link').forEach(btn => {
+        const isCur = btn.getAttribute('data-nav') === page;
+        btn.classList.toggle('text-cobalt', isCur);
+        btn.classList.toggle('font-bold', isCur);
+        btn.classList.toggle('border-b-2', isCur);
+        btn.classList.toggle('border-cobalt', isCur);
+        btn.classList.toggle('text-slateText', !isCur);
+        btn.classList.toggle('font-medium', !isCur);
+      });
+
+      renderPage(page);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    }
+
+    function handleTopSearch(val) {
+      shopState.search = val;
+      if (activePage !== 'shop') {
+        activePage = 'shop';
+        document.querySelectorAll('.nav-link').forEach(btn => {
+          const isCur = btn.getAttribute('data-nav') === 'shop';
+          btn.classList.toggle('text-cobalt', isCur);
+          btn.classList.toggle('font-bold', isCur);
+          btn.classList.toggle('border-b-2', isCur);
+          btn.classList.toggle('border-cobalt', isCur);
+          btn.classList.toggle('text-slateText', !isCur);
+        });
+        renderPage('shop');
+      } else {
+        const shopSearch = document.getElementById('shopSearchInput');
+        if (shopSearch) shopSearch.value = val;
+        filterShopCatalog();
+      }
+    }
+
+    function closeAllOverlays() {
+      ['productModal', 'cartDrawer', 'wishlistDrawer', 'checkoutModal', 'trackerModal', 'adminModal'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.classList.add('hidden');
+      });
+    }
+
+    document.addEventListener('keydown', (e) => {
+      const tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : '';
+      const typing = tag === 'input' || tag === 'textarea' || tag === 'select';
+
+      if (e.key === 'Escape') {
+        closeAllOverlays();
+        return;
+      }
+
+      if (e.key === '/' && !typing) {
+        e.preventDefault();
+        const topInp = document.getElementById('topQuickSearch');
+        if (topInp && window.innerWidth >= 768) {
+          topInp.focus();
+        } else {
+          navigateTo('shop');
+          setTimeout(() => {
+            const sInp = document.getElementById('shopSearchInput');
+            if (sInp) sInp.focus();
+          }, 80);
+        }
+      }
+    });
+
+    function runReveal() {
+      if (!('IntersectionObserver' in window)) {
+        document.querySelectorAll('.pf-reveal').forEach(el => el.classList.add('is-visible'));
+        return;
+      }
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.05 });
+      document.querySelectorAll('.pf-reveal').forEach(el => io.observe(el));
+    }
+
+    // =========================================================================
+    // 6. PRODUCT CARD COMPONENT
+    // =========================================================================
+    function prodName(p) {
+      return currentLang === 'ar' ? (p.nameAr || p.nameEn) : p.nameEn;
+    }
+
+    function prodDesc(p) {
+      return currentLang === 'ar' ? (p.descAr || p.descEn) : p.descEn;
+    }
+
+    function renderCatalogCard(p) {
+      const name = prodName(p);
+      const saved = wishlistIds.includes(p.id);
+      const onSale = p.oldPrice && Number(p.oldPrice) > Number(p.price);
+      const available = Number(p.stock) > 0;
+
+      return `
+        <article class="pf-reveal spec-card rounded-xl overflow-hidden flex flex-col justify-between group">
+          <div>
+            <div class="relative h-48 bg-subtle overflow-hidden border-b border-gray-100">
+              <img src="${(p.images && p.images[0]) || FALLBACK_PHOTO}"
+                   onerror="this.onerror=null;this.src='${FALLBACK_PHOTO}';"
+                   alt="${name}"
+                   onclick="openProductDetail('${p.id}')"
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 cursor-pointer"
+                   loading="lazy" />
+
+              <div class="absolute top-2.5 start-2.5 flex items-center gap-1.5">
+                <span class="mono-num text-[10px] font-semibold px-2 py-0.5 rounded bg-card/95 text-slateText border border-gray-200">${p.sku || 'ITEM'}</span>
+                ${onSale ? `<span class="mono-num text-[10px] font-bold px-2 py-0.5 rounded bg-plum text-white">-$${Number(p.oldPrice) - Number(p.price)}</span>` : ''}
+              </div>
+
+              <button onclick="toggleWish('${p.id}')" aria-label="Save to Wishlist"
+                      class="absolute top-2.5 end-2.5 w-8 h-8 rounded-full bg-card/95 hover:bg-plum-soft border border-gray-200 flex items-center justify-center text-sm shadow-2xs transition-colors ${saved ? 'text-plum font-bold' : 'text-slateText'}">
+                ${saved ? '♥' : '♡'}
+              </button>
+            </div>
+
+            <div class="p-4 space-y-2">
+              <div class="flex items-center justify-between text-[11px] text-slateText">
+                <span>${p.brand} • ${p.platform}</span>
+                <span class="${available ? 'text-emeraldOk' : 'text-rose-600'} font-semibold">
+                  ${available ? `${msg('in_stock')} (${p.stock})` : msg('out_of_stock')}
+                </span>
+              </div>
+
+              <h3 onclick="openProductDetail('${p.id}')" class="font-bold text-sm sm:text-base text-ink hover:text-cobalt cursor-pointer line-clamp-1 transition-colors">
+                ${name}
+              </h3>
+
+              <div class="flex items-center justify-between pt-1">
+                <div class="flex items-baseline gap-2">
+                  <span class="mono-num text-base font-bold text-ink">$${Number(p.price).toFixed(0)}</span>
+                  ${onSale ? `<span class="mono-num text-xs text-slateText line-through">$${Number(p.oldPrice).toFixed(0)}</span>` : ''}
+                </div>
+                <span class="mono-num text-xs font-semibold text-amber-600">${Number(p.rating).toFixed(1)} ★</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-4 pb-4 pt-1 flex gap-2">
+            <button onclick="addToCart('${p.id}')" ${!available ? 'disabled' : ''}
+                    class="flex-1 py-2 px-3 rounded-lg bg-cobalt hover:bg-cobalt-hover disabled:opacity-40 text-white text-xs font-bold transition-colors">
+              ${msg('add_to_cart')}
+            </button>
+            <button onclick="openProductDetail('${p.id}')"
+                    class="py-2 px-3 rounded-lg bg-subtle hover:bg-gray-200 text-ink text-xs font-semibold transition-colors">
+              ${msg('view_details')}
+            </button>
+          </div>
+        </article>
+      `;
+    }
+
+    // =========================================================================
+    // 7. PAGES: HOME, SHOP, ABOUT US, CONTACT US
+    // =========================================================================
+    function renderPage(page) {
+      const root = document.getElementById('pfAppRoot');
+      if (page === 'home') {
+        root.innerHTML = homeViewHtml();
+        renderShowcaseGrid();
+      } else if (page === 'shop') {
+        root.innerHTML = shopViewHtml();
+        filterShopCatalog();
+      } else if (page === 'about') {
+        root.innerHTML = aboutViewHtml();
+      } else if (page === 'contact') {
+        root.innerHTML = contactViewHtml();
+      } else {
+        root.innerHTML = homeViewHtml();
+        renderShowcaseGrid();
+      }
+      setTimeout(runReveal, 25);
+    }
+
+    function homeViewHtml() {
+      const heroItem = catalog.find(p => p.id === 'ps5-slim') || catalog[0];
+
+      const gamerReviews = [
+        {
+          name: 'Marc El-Khoury',
+          tagEn: 'PlayStation 5 Slim Buyer',
+          tagAr: 'مشتري بلايستيشن 5 سليم',
+          quoteEn: 'Picked up my PS5 Slim and headset in Dbayeh—clear pricing, helpful staff, and zero hassle.',
+          quoteAr: 'استلمت جهاز PS5 Slim والسماعة من ضبية؛ أسعار واضحة وتعامل ممتاز.'
+        },
+        {
+          name: 'Nour Al-Hassan',
+          tagEn: 'PC & Monitor Setup',
+          tagAr: 'إعداد PC وشاشة',
+          quoteEn: 'Got the 27-inch monitor and G502 mouse together. Everything was in stock and tested.',
+          quoteAr: 'أخذت الشاشة 27 بوصة وماوس G502 معاً، وكل شيء كان متوفراً.'
+        },
+        {
+          name: 'Jad Nassar',
+          tagEn: 'Nintendo Switch OLED',
+          tagAr: 'نينتندو سويتش أوليد',
+          quoteEn: 'Easy ordering and fast WhatsApp confirmation when I had a question about stock.',
+          quoteAr: 'طلب سهل وتأكيد سريع عبر واتساب عندما استفسرت عن التوفر.'
+        }
+      ];
+
+      return `
+        <div class="page-switch">
+          <!-- HERO -->
+          <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-12">
+            <div class="bg-card border border-gray-200 rounded-2xl p-6 sm:p-10 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center shadow-2xs">
+              <div class="lg:col-span-7 space-y-4">
+                <span class="mono-num inline-block text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-cobalt-soft text-cobalt">
+                  ${msg('hero_eyebrow')}
+                </span>
+                <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-ink leading-[1.05]">
+                  ${msg('hero_title')}
+                </h1>
+                <p class="text-sm sm:text-base text-slateText leading-relaxed max-w-xl">
+                  ${msg('hero_desc')}
+                </p>
+                <div class="flex flex-wrap gap-3 pt-2">
+                  <button onclick="navigateTo('shop')" class="px-6 py-3 rounded-xl bg-cobalt hover:bg-cobalt-hover text-white text-xs sm:text-sm font-bold shadow-xs transition-colors">
+                    ${msg('shop_now_cta')} →
+                  </button>
+                  <button onclick="navigateTo('shop', 'Gaming Monitors')" class="px-6 py-3 rounded-xl bg-subtle hover:bg-gray-200 text-ink text-xs sm:text-sm font-bold transition-colors">
+                    ${msg('explore_gear_cta')}
+                  </button>
+                </div>
+              </div>
+
+              <div class="lg:col-span-5">
+                <div class="bg-canvas border border-gray-200 rounded-xl overflow-hidden">
+                  <img src="${(heroItem && heroItem.images && heroItem.images[0]) || FALLBACK_PHOTO}"
+                       onerror="this.onerror=null;this.src='${FALLBACK_PHOTO}';"
+                       alt="${prodName(heroItem)}"
+                       class="w-full h-60 sm:h-68 object-cover" />
+                  <div class="p-4 flex items-center justify-between gap-3 bg-card border-t border-gray-200">
+                    <div>
+                      <span class="mono-num text-[11px] font-semibold text-plum">${heroItem.sku} • ${heroItem.category}</span>
+                      <p class="font-bold text-sm text-ink">${prodName(heroItem)}</p>
+                    </div>
+                    <div class="text-end">
+                      <span class="mono-num font-bold text-base text-ink block">$${heroItem.price}</span>
+                      <button onclick="openProductDetail('${heroItem.id}')" class="text-xs font-semibold text-cobalt hover:underline">Specs →</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ALL 11 CATEGORIES -->
+          <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12 space-y-5">
+            <div class="flex items-center justify-between">
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-ink">${msg('categories_heading')}</h2>
+              <button onclick="navigateTo('shop', 'All')" class="text-xs font-bold text-cobalt hover:underline">View All →</button>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
+              ${ALL_CATEGORIES.map(cat => `
+                <button onclick="navigateTo('shop', '${cat}')" class="pf-reveal spec-card rounded-xl p-3.5 text-start">
+                  <span class="font-bold text-xs sm:text-sm text-ink block">${cat}</span>
+                  <span class="mono-num text-[11px] text-slateText block mt-1">${catalog.filter(p => p.category === cat).length} items</span>
+                </button>
+              `).join('')}
+            </div>
+          </section>
+
+          <!-- TABBED SHOWCASE: FEATURED / BEST SELLERS / LATEST ARRIVALS / SPECIAL OFFERS -->
+          <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12 space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-ink">${msg('showcase_heading')}</h2>
+              <div class="flex flex-wrap gap-1.5 bg-card p-1 rounded-xl border border-gray-200">
+                <button onclick="switchShowcaseTab('featured')" data-stab="featured" class="stab-btn px-3.5 py-1.5 rounded-lg text-xs font-bold ${activeShowcaseTab === 'featured' ? 'bg-cobalt text-white' : 'text-slateText hover:text-ink'}" data-i18n="tab_featured">Featured</button>
+                <button onclick="switchShowcaseTab('bestsellers')" data-stab="bestsellers" class="stab-btn px-3.5 py-1.5 rounded-lg text-xs font-bold ${activeShowcaseTab === 'bestsellers' ? 'bg-cobalt text-white' : 'text-slateText hover:text-ink'}" data-i18n="tab_bestsellers">Best Sellers</button>
+                <button onclick="switchShowcaseTab('arrivals')" data-stab="arrivals" class="stab-btn px-3.5 py-1.5 rounded-lg text-xs font-bold ${activeShowcaseTab === 'arrivals' ? 'bg-cobalt text-white' : 'text-slateText hover:text-ink'}" data-i18n="tab_arrivals">Latest Arrivals</button>
+                <button onclick="switchShowcaseTab('offers')" data-stab="offers" class="stab-btn px-3.5 py-1.5 rounded-lg text-xs font-bold ${activeShowcaseTab === 'offers' ? 'bg-cobalt text-white' : 'text-slateText hover:text-ink'}" data-i18n="tab_offers">Special Offers</button>
+              </div>
+            </div>
+
+            <div id="homeShowcaseGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+          </section>
+
+          <!-- CUSTOMER REVIEWS SECTION -->
+          <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-8 space-y-5">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-ink">${msg('reviews_heading')}</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+              ${gamerReviews.map(rev => `
+                <div class="pf-reveal spec-card rounded-xl p-5 space-y-3">
+                  <div class="mono-num text-xs font-bold text-amber-600">★★★★★</div>
+                  <p class="text-sm text-ink leading-relaxed">“${currentLang === 'ar' ? rev.quoteAr : rev.quoteEn}”</p>
+                  <div class="pt-2 border-t border-gray-100 text-xs">
+                    <p class="font-bold text-ink">${rev.name}</p>
+                    <p class="text-slateText">${currentLang === 'ar' ? rev.tagAr : rev.tagEn}</p>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function switchShowcaseTab(tab) {
+      activeShowcaseTab = tab;
+      document.querySelectorAll('.stab-btn').forEach(btn => {
+        const active = btn.getAttribute('data-stab') === tab;
+        btn.className = `stab-btn px-3.5 py-1.5 rounded-lg text-xs font-bold ${active ? 'bg-cobalt text-white' : 'text-slateText hover:text-ink'}`;
+      });
+      renderShowcaseGrid();
+      setTimeout(runReveal, 20);
+    }
+
+    function renderShowcaseGrid() {
+      const grid = document.getElementById('homeShowcaseGrid');
+      if (!grid) return;
+
+      let items = [];
+      if (activeShowcaseTab === 'featured') items = catalog.filter(p => p.featured);
+      else if (activeShowcaseTab === 'bestsellers') items = catalog.filter(p => p.bestseller);
+      else if (activeShowcaseTab === 'arrivals') items = catalog.filter(p => p.latest);
+      else items = catalog.filter(p => p.oldPrice && Number(p.oldPrice) > Number(p.price));
+
+      if (!items.length) items = catalog.slice(0, 4);
+      grid.innerHTML = items.slice(0, 4).map(renderCatalogCard).join('');
+    }
+
+    // =========================================================================
+    // FULL SHOP VIEW WITH FILTERS & SORTING
+    // =========================================================================
+    function shopViewHtml() {
+      const platforms = ['All', 'PS5', 'Xbox Series X|S', 'Switch', 'PC', 'Cross-Platform'];
+      const brands = ['All', ...Array.from(new Set(catalog.map(p => p.brand)))];
+
+      return `
+        <div class="page-switch max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-6">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+            <div>
+              <h1 class="text-3xl sm:text-4xl font-extrabold text-ink">${msg('nav_shop')}</h1>
+              <p class="text-xs sm:text-sm text-slateText mt-1">Filter by category, platform, brand, price, stock availability, or rating.</p>
+            </div>
+            <span id="shopCountBadge" class="mono-num text-xs font-semibold text-slateText"></span>
+          </div>
+
+          <!-- Filter Controls -->
+          <div class="bg-card border border-gray-200 rounded-2xl p-4 sm:p-5 space-y-4 shadow-2xs">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+              <div>
+                <label class="block font-semibold text-ink mb-1">Search</label>
+                <input type="text" id="shopSearchInput" value="${shopState.search}" oninput="shopState.search=this.value; filterShopCatalog();"
+                       placeholder="Search product or SKU..." class="w-full px-3 py-2 rounded-lg bg-canvas border border-gray-300 text-sm text-ink focus:outline-none focus:border-cobalt" />
+              </div>
+
+              <div>
+                <label class="block font-semibold text-ink mb-1">Category</label>
+                <select onchange="shopState.category=this.value; filterShopCatalog();" class="w-full px-3 py-2 rounded-lg bg-canvas border border-gray-300 text-sm text-ink">
+                  <option value="All" ${shopState.category === 'All' ? 'selected' : ''}>All Categories</option>
+                  ${ALL_CATEGORIES.map(c => `<option value="${c}" ${shopState.category === c ? 'selected' : ''}>${c}</option>`).join('')}
+                </select>
+              </div>
+
+              <div>
+                <label class="block font-semibold text-ink mb-1">Platform</label>
+                <select onchange="shopState.platform=this.value; filterShopCatalog();" class="w-full px-3 py-2 rounded-lg bg-canvas border border-gray-300 text-sm text-ink">
+                  ${platforms.map(pl => `<option value="${pl}" ${shopState.platform === pl ? 'selected' : ''}>${pl}</option>`).join('')}
+                </select>
+              </div>
+
+              <div>
+                <label class="block font-semibold text-ink mb-1">Brand</label>
+                <select onchange="shopState.brand=this.value; filterShopCatalog();" class="w-full px-3 py-2 rounded-lg bg-canvas border border-gray-300 text-sm text-ink">
+                  ${brands.map(b => `<option value="${b}" ${shopState.brand === b ? 'selected' : ''}>${b}</option>`).join('')}
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs pt-3 border-t border-gray-100 items-end">
+              <div>
+                <div class="flex justify-between font-semibold text-ink mb-1">
+                  <span>Max Price</span>
+                  <span id="shopMaxPriceVal" class="mono-num text-cobalt">$${shopState.maxPrice}</span>
+                </div>
+                <input type="range" min="20" max="1500" step="10" value="${shopState.maxPrice}"
+                       oninput="shopState.maxPrice=Number(this.value); document.getElementById('shopMaxPriceVal').textContent='$'+this.value; filterShopCatalog();"
+                       class="w-full accent-cobalt" />
+              </div>
+
+              <div>
+                <label class="block font-semibold text-ink mb-1">Min Rating</label>
+                <select onchange="shopState.minRating=Number(this.value); filterShopCatalog();" class="w-full px-3 py-2 rounded-lg bg-canvas border border-gray-300 text-sm text-ink">
+                  <option value="0" ${shopState.minRating === 0 ? 'selected' : ''}>All Ratings</option>
+                  <option value="4.5" ${shopState.minRating === 4.5 ? 'selected' : ''}>4.5+ ★</option>
+                  <option value="4.8" ${shopState.minRating === 4.8 ? 'selected' : ''}>4.8+ ★</option>
+                </select>
+              </div>
+
+              <label class="flex items-center gap-2 py-2 font-semibold text-ink cursor-pointer">
+                <input type="checkbox" ${shopState.inStockOnly ? 'checked' : ''} onchange="shopState.inStockOnly=this.checked; filterShopCatalog();" class="rounded accent-cobalt" />
+                <span>In Stock Only</span>
+              </label>
+
+              <div class="flex gap-2">
+                <select onchange="shopState.sortBy=this.value; filterShopCatalog();" class="flex-1 px-3 py-2 rounded-lg bg-canvas border border-gray-300 text-sm text-ink">
+                  <option value="featured" ${shopState.sortBy === 'featured' ? 'selected' : ''}>Sort: Featured</option>
+                  <option value="price-asc" ${shopState.sortBy === 'price-asc' ? 'selected' : ''}>Price: Low to High</option>
+                  <option value="price-desc" ${shopState.sortBy === 'price-desc' ? 'selected' : ''}>Price: High to Low</option>
+                  <option value="rating" ${shopState.sortBy === 'rating' ? 'selected' : ''}>Highest Rated</option>
+                </select>
+                <button onclick="clearShopFilters()" class="px-3 py-2 rounded-lg bg-subtle hover:bg-gray-200 text-ink font-bold">
+                  Clear
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div id="shopGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+        </div>
+      `;
+    }
+
+    function clearShopFilters() {
+      shopState = {
+        search: '',
+        category: 'All',
+        platform: 'All',
+        brand: 'All',
+        maxPrice: 1500,
+        inStockOnly: false,
+        minRating: 0,
+        sortBy: 'featured'
+      };
+      const topInp = document.getElementById('topQuickSearch');
+      if (topInp) topInp.value = '';
+      renderPage('shop');
+    }
+
+    function filterShopCatalog() {
+      const grid = document.getElementById('shopGrid');
+      if (!grid) return;
+
+      const q = shopState.search.trim().toLowerCase();
+      let list = catalog.filter(p => {
+        const matchSearch = !q ||
+          p.nameEn.toLowerCase().includes(q) ||
+          (p.nameAr && p.nameAr.toLowerCase().includes(q)) ||
+          (p.sku && p.sku.toLowerCase().includes(q)) ||
+          p.brand.toLowerCase().includes(q) ||
+          p.category.toLowerCase().includes(q);
+        const matchCat = shopState.category === 'All' || p.category === shopState.category;
+        const matchPlat = shopState.platform === 'All' || p.platform === shopState.platform;
+        const matchBrand = shopState.brand === 'All' || p.brand === shopState.brand;
+        const matchPrice = Number(p.price) <= Number(shopState.maxPrice);
+        const matchStock = !shopState.inStockOnly || Number(p.stock) > 0;
+        const matchRating = Number(p.rating) >= Number(shopState.minRating);
+        return matchSearch && matchCat && matchPlat && matchBrand && matchPrice && matchStock && matchRating;
+      });
+
+      if (shopState.sortBy === 'price-asc') list.sort((a, b) => a.price - b.price);
+      else if (shopState.sortBy === 'price-desc') list.sort((a, b) => b.price - a.price);
+      else if (shopState.sortBy === 'rating') list.sort((a, b) => b.rating - a.rating);
+      else list.sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
+
+      const countEl = document.getElementById('shopCountBadge');
+      if (countEl) countEl.textContent = `${list.length} products`;
+
+      if (!list.length) {
+        grid.innerHTML = `
+          <div class="col-span-full bg-card border border-gray-200 rounded-2xl p-10 text-center space-y-3">
+            <p class="text-sm font-semibold text-ink">No products match your active filters.</p>
+            <button onclick="clearShopFilters()" class="px-4 py-2 rounded-lg bg-cobalt text-white text-xs font-bold">Reset Filters</button>
+          </div>
+        `;
+      } else {
+        grid.innerHTML = list.map(renderCatalogCard).join('');
+      }
+
+      setTimeout(runReveal, 20);
+    }
+
+    // =========================================================================
+    // ABOUT US & CONTACT US PAGES
+    // =========================================================================
+    function aboutViewHtml() {
+      return `
+        <div class="page-switch max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-8">
+          <div class="bg-card border border-gray-200 rounded-2xl p-6 sm:p-10 space-y-3 max-w-4xl">
+            <span class="mono-num text-xs font-bold uppercase tracking-wider text-cobalt">${msg('nav_about')}</span>
+            <h1 class="text-3xl sm:text-5xl font-extrabold text-ink">About Zenthra Gaming</h1>
+            <p class="text-sm sm:text-base text-slateText leading-relaxed">
+              Based in Dbayeh, Lebanon, Zenthra Gaming serves console players, PC gamers, and everyday enthusiasts with consoles, gaming PCs, laptops, peripherals, and titles backed by straightforward local support.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="pf-reveal spec-card rounded-xl p-6 space-y-2">
+              <span class="mono-num text-xs font-bold text-cobalt">OUR STORY & MISSION</span>
+              <h2 class="text-lg font-bold text-ink">Gear You Can Trust</h2>
+              <p class="text-xs sm:text-sm text-slateText leading-relaxed">We focus on clear product specs, honest USD pricing, and practical recommendations whether you are buying a first console or upgrading a desk setup.</p>
+            </div>
+
+            <div class="pf-reveal spec-card rounded-xl p-6 space-y-2">
+              <span class="mono-num text-xs font-bold text-plum">WHY GAMERS CHOOSE US</span>
+              <h2 class="text-lg font-bold text-ink">Dbayeh Showroom & Support</h2>
+              <p class="text-xs sm:text-sm text-slateText leading-relaxed">Convenient hours in Dbayeh, order tracking, warranty coverage, and direct WhatsApp help before and after purchase.</p>
+            </div>
+
+            <div class="pf-reveal spec-card rounded-xl p-6 space-y-2">
+              <span class="mono-num text-xs font-bold text-emeraldOk">GAMING COMMUNITY</span>
+              <h2 class="text-lg font-bold text-ink">Built for Local Players</h2>
+              <p class="text-xs sm:text-sm text-slateText leading-relaxed">From weekend multiplayer sessions and new release drops to custom PC and monitor setups across Lebanon.</p>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function contactViewHtml() {
+      return `
+        <div class="page-switch max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-8">
+          <div>
+            <span class="mono-num text-xs font-bold uppercase tracking-wider text-cobalt">${msg('nav_contact')}</span>
+            <h1 class="text-3xl sm:text-5xl font-extrabold text-ink mt-1">Visit Us in Dbayeh, Lebanon</h1>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div class="lg:col-span-5 space-y-4">
+              <div class="bg-card border border-gray-200 rounded-2xl p-6 space-y-2.5 text-sm">
+                <h2 class="text-lg font-bold text-ink">${msg('brand_name')}</h2>
+                <p class="text-slateText"><strong class="text-ink">Location:</strong> ${msg('address_dbayeh')}</p>
+                <p class="text-slateText"><strong class="text-ink">Phone:</strong> <a href="tel:+96170654321" dir="ltr" class="mono-num font-bold text-cobalt hover:underline">+961 70 654 321</a></p>
+                <p class="text-slateText"><strong class="text-ink">Email:</strong> <a href="mailto:support@zenthra.example" class="font-semibold text-plum hover:underline">support@zenthra.example</a></p>
+                <p class="text-slateText"><strong class="text-ink">Instagram:</strong> <a href="https://instagram.com/zenthragaming" target="_blank" rel="noopener" class="font-semibold text-ink hover:text-cobalt">@zenthragaming</a></p>
+                <div class="pt-2 border-t border-gray-100 text-xs text-slateText space-y-1">
+                  <p class="font-bold text-ink">${msg('hours_title')}</p>
+                  <p data-i18n="hours_mon_sat">Mon–Sat: 10 AM – 9 PM</p>
+                  <p data-i18n="hours_sun">Sunday: 12 PM – 7 PM</p>
+                </div>
+                <div class="flex gap-2 pt-2">
+                  <a href="https://wa.me/96170654321" target="_blank" rel="noopener" class="flex-1 text-center py-2.5 rounded-lg bg-emeraldOk hover:opacity-95 text-white text-xs font-bold">WhatsApp</a>
+                  <a href="https://www.google.com/maps/search/?api=1&query=Dbayeh+Lebanon" target="_blank" rel="noopener" class="flex-1 text-center py-2.5 rounded-lg bg-subtle hover:bg-gray-200 text-ink text-xs font-bold">Google Maps ↗</a>
+                </div>
+              </div>
+
+              <div class="h-56 rounded-2xl overflow-hidden border border-gray-200 shadow-2xs">
+                <iframe title="Dbayeh Map"
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=35.5650%2C33.9320%2C35.5880%2C33.9460&layer=mapnik&marker=33.9390%2C35.5765"
+                        class="w-full h-full" loading="lazy"></iframe>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 bg-card border border-gray-200 rounded-2xl p-6 sm:p-8 shadow-2xs">
+              <h2 class="text-xl font-bold text-ink mb-4">Send a Message</h2>
+              <form onsubmit="handleContactSubmit(event)" class="space-y-4 text-xs">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block font-semibold text-ink mb-1">Full Name *</label>
+                    <input type="text" id="cName" required placeholder="Your name" class="w-full px-3.5 py-2.5 rounded-lg bg-canvas border border-gray-300 text-sm text-ink" />
+                  </div>
+                  <div>
+                    <label class="block font-semibold text-ink mb-1">Phone or Email *</label>
+                    <input type="text" id="cContact" required placeholder="+961 70 654 321 / email" class="w-full px-3.5 py-2.5 rounded-lg bg-canvas border border-gray-300 text-sm text-ink" />
+                  </div>
+                </div>
+                <div>
+                  <label class="block font-semibold text-ink mb-1">Message *</label>
+                  <textarea id="cMsg" rows="4" required placeholder="Ask about product availability, pickup in Dbayeh, or orders..." class="w-full px-3.5 py-2.5 rounded-lg bg-canvas border border-gray-300 text-sm text-ink"></textarea>
+                </div>
+                <button type="submit" class="px-6 py-2.5 rounded-lg bg-cobalt hover:bg-cobalt-hover text-white text-xs font-bold transition-colors">
+                  Send Inquiry
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      customerInquiries.unshift({
+        id: 'INQ-' + Math.floor(100 + Math.random() * 900),
+        name: document.getElementById('cName').value.trim(),
+        contact: document.getElementById('cContact').value.trim(),
+        message: document.getElementById('cMsg').value.trim(),
+        date: new Date().toISOString().split('T')[0]
+      });
+      syncAll();
+      e.target.reset();
+      toast('Inquiry Sent', 'Logged for support@zenthra.example and Admin Console.');
+    }
+
+    // =========================================================================
+    // 8. PRODUCT DETAIL MODAL (MULTI-IMAGE, SPECS, WARRANTY, REVIEWS, RELATED)
+    // =========================================================================
+    function openProductDetail(id) {
+      const p = catalog.find(item => item.id === id);
+      if (!p) return;
+      const related = catalog.filter(item => item.id !== p.id && item.category === p.category).slice(0, 3);
+      const relList = related.length ? related : catalog.filter(item => item.id !== p.id).slice(0, 3);
+      const specRows = Object.entries(p.specs || {});
+      const imgs = (p.images && p.images.length) ? p.images : [FALLBACK_PHOTO];
+
+      document.getElementById('productModalBody').innerHTML = `
+        <div class="flex items-start justify-between gap-4 border-b border-gray-200 pb-4">
+          <div>
+            <span class="mono-num text-xs font-bold text-cobalt">${p.sku} • ${p.category} • ${p.brand}</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-ink mt-0.5">${prodName(p)}</h2>
+          </div>
+          <button onclick="closeProductModal()" class="w-8 h-8 rounded-lg bg-subtle hover:bg-gray-200 text-ink font-bold flex items-center justify-center">✕</button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <div class="lg:col-span-5 space-y-3">
+            <img id="modalHeroImg" src="${imgs[0]}" onerror="this.onerror=null;this.src='${FALLBACK_PHOTO}';" alt="${prodName(p)}" class="w-full h-72 rounded-xl object-cover border border-gray-200" />
+            <div class="flex gap-2">
+              ${imgs.map((src, i) => `
+                <button onclick="document.getElementById('modalHeroImg').src='${src}'" class="w-16 h-16 rounded-lg overflow-hidden border-2 ${i === 0 ? 'border-cobalt' : 'border-gray-200'}">
+                  <img src="${src}" onerror="this.onerror=null;this.src='${FALLBACK_PHOTO}';" class="w-full h-full object-cover" />
+                </button>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 space-y-4 text-xs sm:text-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-baseline gap-2.5">
+                <span class="mono-num text-2xl font-extrabold text-ink">$${Number(p.price).toFixed(0)}</span>
+                ${p.oldPrice ? `<span class="mono-num text-sm text-slateText line-through">$${Number(p.oldPrice).toFixed(0)}</span>` : ''}
+              </div>
+              <span class="mono-num text-xs font-bold text-emeraldOk">${Number(p.stock)} in stock • ${Number(p.rating).toFixed(1)} ★</span>
+            </div>
+
+            <p class="text-slateText leading-relaxed">${prodDesc(p)}</p>
+
+            ${specRows.length ? `
+              <div class="border border-gray-200 rounded-xl overflow-hidden">
+                <table class="w-full text-xs">
+                  <tbody>
+                    ${specRows.map(([k, v]) => `
+                      <tr class="border-b last:border-b-0 border-gray-100">
+                        <td class="py-2 px-3.5 bg-canvas font-semibold text-ink w-2/5">${k}</td>
+                        <td class="py-2 px-3.5 mono-num text-slateText">${v}</td>
+                      </tr>
+                    `).join('')}
+                  </tbody>
+                </table>
+              </div>
+            ` : ''}
+
+            <div class="text-xs text-slateText space-y-1 bg-canvas rounded-xl p-3.5 border border-gray-200">
+              <p><strong class="text-ink">Compatible Platforms:</strong> ${p.platform}</p>
+              <p><strong class="text-ink">Warranty:</strong> ${p.warranty || '12-Month Store Warranty'}</p>
+            </div>
+
+            <div class="flex flex-wrap gap-2.5 pt-1">
+              <button onclick="addToCart('${p.id}'); closeProductModal();" ${p.stock <= 0 ? 'disabled' : ''} class="flex-1 py-2.5 px-4 rounded-lg bg-cobalt hover:bg-cobalt-hover disabled:opacity-40 text-white text-xs font-bold">
+                ${msg('add_to_cart')} — $${p.price}
+              </button>
+              <button onclick="toggleWish('${p.id}')" class="py-2.5 px-4 rounded-lg bg-subtle hover:bg-gray-200 text-ink text-xs font-bold">
+                ${wishlistIds.includes(p.id) ? '♥ Saved' : '♡ Wishlist'}
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Reviews & Review Form -->
+        <div class="border-t border-gray-200 pt-5 grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <div class="lg:col-span-7 space-y-2.5">
+            <h3 class="font-bold text-sm text-ink">Customer Reviews (${(p.reviews || []).length})</h3>
+            ${(p.reviews && p.reviews.length) ? p.reviews.map(r => `
+              <div class="bg-canvas border border-gray-200 rounded-xl p-3 text-xs space-y-1">
+                <div class="flex justify-between"><strong class="text-ink">${r.author}</strong><span class="mono-num font-bold text-amber-600">${r.rating}.0 ★</span></div>
+                <p class="text-slateText">${r.comment}</p>
+              </div>
+            `).join('') : `<p class="text-xs text-slateText">No reviews yet. Be the first to review this item.</p>`}
+          </div>
+
+          <form onsubmit="handleAddReview(event, '${p.id}')" class="lg:col-span-5 bg-canvas border border-gray-200 rounded-xl p-4 space-y-2.5 text-xs">
+            <p class="font-bold text-ink">Add a Review</p>
+            <input type="text" id="rName" required placeholder="Your name" class="w-full px-3 py-2 rounded-lg bg-card border border-gray-300 text-ink" />
+            <select id="rStars" class="w-full px-3 py-2 rounded-lg bg-card border border-gray-300 text-ink">
+              <option value="5">5 ★</option>
+              <option value="4">4 ★</option>
+              <option value="3">3 ★</option>
+            </select>
+            <input type="text" id="rText" required placeholder="Your review..." class="w-full px-3 py-2 rounded-lg bg-card border border-gray-300 text-ink" />
+            <button type="submit" class="w-full py-2 rounded-lg bg-plum hover:bg-plum-hover text-white font-bold">Post Review</button>
+          </form>
+        </div>
+
+        <!-- Related Products -->
+        <div class="border-t border-gray-200 pt-5 space-y-2.5">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-slateText">Related Products</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            ${relList.map(rel => `
+              <div onclick="openProductDetail('${rel.id}')" class="flex items-center gap-3 p-2.5 rounded-xl bg-canvas hover:bg-subtle border border-gray-200 cursor-pointer">
+                <img src="${(rel.images && rel.images[0]) || FALLBACK_PHOTO}" onerror="this.onerror=null;this.src='${FALLBACK_PHOTO}';" class="w-12 h-12 rounded-lg object-cover shrink-0" />
+                <div class="min-w-0">
+                  <p class="text-xs font-bold text-ink truncate">${prodName(rel)}</p>
+                  <p class="mono-num text-xs font-semibold text-cobalt">$${rel.price}</p>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+      document.getElementById('productModal').classList.remove('hidden');
+    }
+
+    function closeProductModal() {
+      document.getElementById('productModal').classList.add('hidden');
+    }
+
+    function handleAddReview(e, prodId) {
+      e.preventDefault();
+      const p = catalog.find(item => item.id === prodId);
+      if (!p) return;
+      p.reviews = p.reviews || [];
+      p.reviews.unshift({
+        author: document.getElementById('rName').value.trim(),
+        rating: Number(document.getElementById('rStars').value),
+        comment: document.getElementById('rText').value.trim()
+      });
+      syncAll();
+      openProductDetail(prodId);
+      toast('Review Added', 'Thank you for your feedback.');
+    }
+
+    // =========================================================================
+    // 9. CART, WISHLIST, CHECKOUT & ORDER TRACKER
+    // =========================================================================
+    function addToCart(prodId) {
+      const p = catalog.find(item => item.id === prodId);
+      if (!p || p.stock <= 0) return;
+      const existing = cartItems.find(c => c.id === prodId);
+      if (existing) {
+        if (existing.qty < p.stock) existing.qty += 1;
+        else { toast('Stock Limit', `Only ${p.stock} available.`); return; }
+      } else {
+        cartItems.push({ id: p.id, nameEn: p.nameEn, nameAr: p.nameAr, price: Number(p.price), qty: 1, img: p.images[0] });
+      }
+      syncAll();
+      toast('Added to Cart', `${prodName(p)} — $${p.price}`);
+    }
+
+    function updateCartQty(idx, delta) {
+      if (!cartItems[idx]) return;
+      const next = cartItems[idx].qty + delta;
+      if (next <= 0) cartItems.splice(idx, 1);
+      else cartItems[idx].qty = next;
+      syncAll();
+      drawCartDrawer();
+    }
+
+    function removeFromCart(idx) {
+      cartItems.splice(idx, 1);
+      syncAll();
+      drawCartDrawer();
+    }
+
+    function openCartDrawer() {
+      drawCartDrawer();
+      document.getElementById('cartDrawer').classList.remove('hidden');
+    }
+
+    function closeCartDrawer() {
+      document.getElementById('cartDrawer').classList.add('hidden');
+    }
+
+    function applyPromo() {
+      const entered = (document.getElementById('promoInput').value || '').trim().toUpperCase();
+      const promo = promoCodes.find(pr => pr.code.toUpperCase() === entered && pr.active);
+      const sub = cartItems.reduce((sum, item) => sum + item.price * item.qty, 0);
+      const msgEl = document.getElementById('promoMsg');
+
+      if (!promo) {
+        activePromoCode = null;
+        msgEl.textContent = 'Invalid or inactive discount code.';
+        msgEl.className = 'text-xs text-rose-600 font-medium';
+      } else if (sub < (promo.minSubtotal || 0)) {
+        activePromoCode = null;
+        msgEl.textContent = `${promo.code} requires a minimum order of $${promo.minSubtotal}.`;
+        msgEl.className = 'text-xs text-amber-700 font-medium';
+      } else {
+        activePromoCode = promo.code;
+        msgEl.textContent = `${promo.code} applied (${promo.type === 'percent' ? promo.value + '% off' : '$' + promo.value + ' off'}).`;
+        msgEl.className = 'text-xs text-emeraldOk font-semibold';
+      }
+      drawCartDrawer();
+    }
+
+    function calcTotals() {
+      const subtotal = cartItems.reduce((sum, item) => sum + item.price * item.qty, 0);
+      let discount = 0;
+      if (activePromoCode) {
+        const promo = promoCodes.find(pr => pr.code === activePromoCode && pr.active);
+        if (promo && subtotal >= (promo.minSubtotal || 0)) {
+          discount = promo.type === 'percent' ? (subtotal * promo.value) / 100 : promo.value;
+          discount = Math.min(discount, subtotal);
+        }
+      }
+      return { subtotal, discount, total: Math.max(0, subtotal - discount) };
+    }
+
+    function drawCartDrawer() {
+      const list = document.getElementById('cartItemsContainer');
+      const foot = document.getElementById('cartFooterBox');
+      if (!list || !foot) return;
+
+      if (!cartItems.length) {
+        list.innerHTML = `<p class="text-xs text-slateText text-center py-8">Your cart is currently empty.</p>`;
+        foot.innerHTML = `<button onclick="closeCartDrawer(); navigateTo('shop');" class="w-full py-2.5 rounded-lg bg-cobalt text-white text-xs font-bold">Go to Shop</button>`;
+        return;
+      }
+
+      list.innerHTML = cartItems.map((item, idx) => `
+        <div class="flex items-center justify-between gap-3 bg-canvas border border-gray-200 rounded-xl p-3 text-xs">
+          <img src="${item.img || FALLBACK_PHOTO}" onerror="this.onerror=null;this.src='${FALLBACK_PHOTO}';" class="w-12 h-12 rounded-lg object-cover shrink-0" />
+          <div class="flex-1 min-w-0">
+            <p class="font-bold text-ink truncate">${currentLang === 'ar' ? (item.nameAr || item.nameEn) : item.nameEn}</p>
+            <p class="mono-num text-slateText">$${item.price}</p>
+          </div>
+          <div class="flex items-center gap-1.5 mono-num">
+            <button onclick="updateCartQty(${idx}, -1)" class="w-6 h-6 rounded bg-card border border-gray-300 font-bold">-</button>
+            <span class="px-1 font-bold">${item.qty}</span>
+            <button onclick="updateCartQty(${idx}, 1)" class="w-6 h-6 rounded bg-card border border-gray-300 font-bold">+</button>
+            <button onclick="removeFromCart(${idx})" class="ms-1 text-slateText hover:text-rose-600 font-bold">✕</button>
+          </div>
+        </div>
+      `).join('');
+
+      const { subtotal, discount, total } = calcTotals();
+      foot.innerHTML = `
+        <div class="space-y-1.5 text-xs">
+          <div class="flex justify-between text-slateText"><span>Subtotal</span><span class="mono-num font-bold text-ink">$${subtotal.toFixed(2)}</span></div>
+          <div class="flex justify-between text-slateText"><span>Discount</span><span class="mono-num font-bold text-emeraldOk">-$${discount.toFixed(2)}</span></div>
+          <div class="flex justify-between text-sm font-extrabold text-ink pt-2 border-t border-gray-200"><span>Total</span><span class="mono-num">$${total.toFixed(2)}</span></div>
+        </div>
+        <button onclick="openCheckoutFlow()" class="w-full py-3 rounded-xl bg-cobalt hover:bg-cobalt-hover text-white text-xs font-bold transition-colors">
+          Proceed to Checkout
+        </button>
+      `;
+    }
+
+    function openCheckoutFlow() {
+      if (!cartItems.length) return;
+      closeCartDrawer();
+      const { subtotal, discount, total } = calcTotals();
+
+      document.getElementById('checkoutModalBody').innerHTML = `
+        <div class="flex items-center justify-between border-b border-gray-200 pb-4">
+          <div>
+            <span class="mono-num text-[11px] font-bold uppercase tracking-wider text-cobalt">CHECKOUT</span>
+            <h2 class="text-2xl font-extrabold text-ink">Complete Your Order</h2>
+          </div>
+          <button onclick="closeCheckoutModal()" class="w-8 h-8 rounded-lg bg-subtle hover:bg-gray-200 text-ink font-bold flex items-center justify-center">✕</button>
+        </div>
+
+        <form onsubmit="submitOrderFlow(event)" class="space-y-4 text-xs">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block font-semibold text-ink mb-1">Full Name *</label>
+              <input type="text" id="oName" required placeholder="Full name" class="w-full px-3.5 py-2.5 rounded-lg bg-canvas border border-gray-300 text-sm text-ink" />
+            </div>
+            <div>
+              <label class="block font-semibold text-ink mb-1">Phone Number *</label>
+              <input type="tel" id="oPhone" required dir="ltr" placeholder="+961 70 654 321" class="w-full px-3.5 py-2.5 rounded-lg bg-canvas border border-gray-300 text-sm text-ink" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block font-semibold text-ink mb-1">Email *</label>
+              <input type="email" id="oEmail" required placeholder="name@example.com" class="w-full px-3.5 py-2.5 rounded-lg bg-canvas border border-gray-300 text-sm text-ink" />
+            </div>
+            <div>
+              <label class="block font-semibold text-ink mb-1">City *</label>
+              <select id="oCity" class="w-full px-3.5 py-2.5 rounded-lg bg-canvas border border-gray-300 text-sm text-ink">
+                <option value="Dbayeh" selected>Dbayeh</option>
+                <option value="Beirut">Beirut</option>
+                <option value="Jounieh">Jounieh</option>
+                <option value="Mount Lebanon">Mount Lebanon</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="block font-semibold text-ink mb-1">Delivery Address *</label>
+            <input type="text" id="oAddress" required placeholder="Street, building, floor..." class="w-full px-3.5 py-2.5 rounded-lg bg-canvas border border-gray-300 text-sm text-ink" />
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block font-semibold text-ink mb-1">Payment Method *</label>
+              <select id="oPayment" class="w-full px-3.5 py-2.5 rounded-lg bg-canvas border border-gray-300 text-sm text-ink">
+                <option value="Cash on Delivery">Cash on Delivery</option>
+                <option value="Card on Delivery">Card on Delivery</option>
+                <option value="Bank Transfer / Whish">Bank Transfer / Whish</option>
+              </select>
+            </div>
+            <div>
+              <label class="block font-semibold text-ink mb-1">Order Notes</label>
+              <input type="text" id="oNotes" placeholder="Delivery notes or pickup request" class="w-full px-3.5 py-2.5 rounded-lg bg-canvas border border-gray-300 text-sm text-ink" />
+            </div>
+          </div>
+
+          <div class="bg-canvas border border-gray-200 rounded-xl p-4 flex items-center justify-between">
+            <span class="text-slateText">Subtotal $${subtotal.toFixed(2)} • Discount -$${discount.toFixed(2)}</span>
+            <span class="mono-num text-lg font-extrabold text-ink">$${total.toFixed(2)}</span>
+          </div>
+
+          <button type="submit" class="w-full py-3 rounded-xl bg-cobalt hover:bg-cobalt-hover text-white text-xs font-bold transition-colors">
+            Confirm Order
+          </button>
+        </form>
+      `;
+      document.getElementById('checkoutModal').classList.remove('hidden');
+    }
+
+    function closeCheckoutModal() {
+      document.getElementById('checkoutModal').classList.add('hidden');
+    }
+
+    function submitOrderFlow(e) {
+      e.preventDefault();
+      const { subtotal, discount, total } = calcTotals();
+      const refCode = 'PF-' + Math.floor(1000 + Math.random() * 9000);
+      const record = {
+        id: refCode,
+        name: document.getElementById('oName').value.trim(),
+        phone: document.getElementById('oPhone').value.trim(),
+        email: document.getElementById('oEmail').value.trim(),
+        city: document.getElementById('oCity').value,
+        address: document.getElementById('oAddress').value.trim(),
+        payment: document.getElementById('oPayment').value,
+        notes: document.getElementById('oNotes').value.trim() || 'None',
+        subtotal,
+        discount,
+        total,
+        status: 'Confirmed',
+        date: new Date().toISOString().split('T')[0],
+        items: cartItems.map(c => ({ id: c.id, name: c.nameEn, qty: c.qty, price: c.price }))
+      };
+
+      cartItems.forEach(c => {
+        const prod = catalog.find(p => p.id === c.id);
+        if (prod) prod.stock = Math.max(0, Number(prod.stock) - c.qty);
+      });
+
+      ordersList.unshift(record);
+      cartItems = [];
+      activePromoCode = null;
+      syncAll();
+
+      const waLink = `https://wa.me/96170654321?text=${encodeURIComponent(
+        `Hello Zenthra Gaming! Order ${refCode} for ${record.name} (${record.city}) — Total: $${total.toFixed(2)}.`
+      )}`;
+
+      document.getElementById('checkoutModalBody').innerHTML = `
+        <div class="space-y-4">
+          <div class="flex items-center justify-between border-b border-gray-200 pb-3">
+            <div>
+              <span class="mono-num text-xs font-bold text-emeraldOk">ORDER CONFIRMED</span>
+              <h2 class="text-2xl font-extrabold text-ink mt-0.5">Thank You, ${record.name}!</h2>
+            </div>
+            <span class="mono-num text-xs font-bold px-3 py-1 rounded-full bg-cobalt-soft text-cobalt">${refCode}</span>
+          </div>
+
+          <p class="text-xs sm:text-sm text-slateText">
+            Your order reference is <strong class="mono-num text-ink">${refCode}</strong>. You can track it anytime or send your order details directly on WhatsApp.
+          </p>
+
+          <div class="bg-canvas border border-gray-200 rounded-xl p-4 grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+            <div><span class="text-slateText block">City & Address</span><strong class="text-ink">${record.city} — ${record.address}</strong></div>
+            <div><span class="text-slateText block">Payment</span><strong class="text-ink">${record.payment}</strong></div>
+            <div><span class="text-slateText block">Total</span><strong class="mono-num text-ink">$${total.toFixed(2)}</strong></div>
+          </div>
+
+          <div class="flex flex-wrap gap-2.5 pt-1">
+            <a href="${waLink}" target="_blank" rel="noopener" class="px-4 py-2.5 rounded-lg bg-emeraldOk text-white text-xs font-bold">Send on WhatsApp</a>
+            <button onclick="closeCheckoutModal(); openTrackerModal('${refCode}');" class="px-4 py-2.5 rounded-lg bg-cobalt text-white text-xs font-bold">Track Order</button>
+          </div>
+        </div>
+      `;
+      toast('Order Placed', `Reference ${refCode}`);
+    }
+
+    function toggleWish(prodId) {
+      const idx = wishlistIds.indexOf(prodId);
+      if (idx >= 0) wishlistIds.splice(idx, 1);
+      else wishlistIds.push(prodId);
+      syncAll();
+      renderPage(activePage);
+      toast('Wishlist', idx >= 0 ? 'Removed from wishlist.' : 'Saved to wishlist.');
+    }
+
+    function openWishlistDrawer() {
+      const container = document.getElementById('wishlistItemsContainer');
+      const items = catalog.filter(p => wishlistIds.includes(p.id));
+      if (!items.length) {
+        container.innerHTML = `<p class="text-xs text-slateText text-center py-8">No items saved in your wishlist yet.</p>`;
+      } else {
+        container.innerHTML = items.map(p => `
+          <div class="flex items-center justify-between gap-3 bg-canvas border border-gray-200 rounded-xl p-3 text-xs">
+            <img src="${(p.images && p.images[0]) || FALLBACK_PHOTO}" onerror="this.onerror=null;this.src='${FALLBACK_PHOTO}';" class="w-12 h-12 rounded-lg object-cover shrink-0" />
+            <div class="flex-1 min-w-0">
+              <p class="font-bold text-ink truncate">${prodName(p)}</p>
+              <p class="mono-num text-slateText">$${p.price}</p>
+              <div class="flex gap-2 mt-1.5">
+                <button onclick="addToCart('${p.id}'); closeWishlistDrawer();" class="px-2.5 py-1 rounded bg-cobalt text-white font-bold">Add to Cart</button>
+                <button onclick="toggleWish('${p.id}'); openWishlistDrawer();" class="px-2 py-1 rounded bg-subtle text-slateText hover:text-rose-600 font-semibold">Remove</button>
+              </div>
+            </div>
+          </div>
+        `).join('');
+      }
+      document.getElementById('wishlistDrawer').classList.remove('hidden');
+    }
+
+    function closeWishlistDrawer() {
+      document.getElementById('wishlistDrawer').classList.add('hidden');
+    }
+
+    function openTrackerModal(prefill = '') {
+      document.getElementById('trackerModal').classList.remove('hidden');
+      const inp = document.getElementById('trackerCodeInput');
+      if (prefill) {
+        inp.value = prefill;
+        showTrackedOrder(prefill);
+      } else if (ordersList[0]) {
+        inp.value = ordersList[0].id;
+        showTrackedOrder(ordersList[0].id);
+      }
+    }
+
+    function closeTrackerModal() {
+      document.getElementById('trackerModal').classList.add('hidden');
+    }
+
+    function handleTrackerSubmit(e) {
+      e.preventDefault();
+      showTrackedOrder(document.getElementById('trackerCodeInput').value.trim().toUpperCase());
+    }
+
+    function showTrackedOrder(code) {
+      const out = document.getElementById('trackerOutput');
+      const found = ordersList.find(o => o.id.toUpperCase() === code.toUpperCase());
+      if (!found) {
+        out.innerHTML = `<div class="p-4 rounded-xl bg-rose-50 border border-rose-200 text-xs text-rose-700 font-medium">No order found for <strong class="mono-num">${code}</strong>.</div>`;
+        return;
+      }
+      const steps = ['Confirmed', 'Out for Delivery', 'Delivered'];
+      const curIdx = Math.max(0, steps.indexOf(found.status));
+
+      out.innerHTML = `
+        <div class="bg-canvas border border-gray-200 rounded-xl p-4 space-y-3 text-xs">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div><strong class="mono-num text-ink">${found.id}</strong> • <span class="text-slateText">${found.name} (${found.city})</span></div>
+            <span class="mono-num font-bold px-2.5 py-0.5 rounded-full bg-cobalt-soft text-cobalt">${found.status}</span>
+          </div>
+          <div class="grid grid-cols-3 gap-2">
+            ${steps.map((st, i) => `
+              <div class="p-2 rounded-lg text-center border ${i <= curIdx ? 'bg-cobalt-soft border-cobalt/30 text-cobalt font-bold' : 'bg-card border-gray-200 text-slateText'}">${st}</div>
+            `).join('')}
+          </div>
+          <p class="mono-num text-slateText">Total: <strong class="text-ink">$${Number(found.total).toFixed(2)}</strong> • Payment: <strong class="text-ink">${found.payment}</strong></p>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 10. ADMIN CONSOLE (ADD/EDIT/DELETE PRODUCTS, PRICES/STOCK, ORDERS, PROMOS)
+    // =========================================================================
+    function openAdminModal() {
+      adminUploadedImage = '';
+      document.getElementById('adminModal').classList.remove('hidden');
+      renderAdminSection();
+    }
+
+    function closeAdminModal() {
+      document.getElementById('adminModal').classList.add('hidden');
+    }
+
+    function setAdminSection(sec) {
+      adminSection = sec;
+      document.querySelectorAll('.admin-sec-btn').forEach(btn => {
+        const active = btn.getAttribute('data-asec') === sec;
+        btn.className = `admin-sec-btn px-4 py-2 rounded-lg text-xs font-bold ${active ? 'bg-cobalt text-white' : 'bg-subtle text-slateText hover:text-ink'}`;
+      });
+      renderAdminSection();
+    }
+
+    function onAdminPhotoUpload(input) {
+      const f = input.files && input.files[0];
+      if (!f) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        adminUploadedImage = ev.target.result;
+        toast('Photo Selected', f.name);
+      };
+      reader.readAsDataURL(f);
+    }
+
+    function renderAdminSection() {
+      const body = document.getElementById('adminSectionBody');
+      if (!body) return;
+
+      if (adminSection === 'products') {
+        body.innerHTML = `
+          <form onsubmit="adminCreateProduct(event)" class="bg-canvas border border-gray-200 rounded-xl p-4 sm:p-5 space-y-3 text-xs">
+            <h3 class="font-bold text-sm text-ink">+ Add New Product</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+              <input type="text" id="aNameEn" required placeholder="Product Name (EN) *" class="px-3 py-2 rounded-lg bg-card border border-gray-300 text-ink" />
+              <input type="text" id="aNameAr" placeholder="الاسم بالعربية" class="px-3 py-2 rounded-lg bg-card border border-gray-300 text-ink" />
+              <select id="aCat" class="px-3 py-2 rounded-lg bg-card border border-gray-300 text-ink">
+                ${ALL_CATEGORIES.map(c => `<option value="${c}">${c}</option>`).join('')}
+              </select>
+              <input type="number" id="aPrice" required min="1" step="1" placeholder="Price USD *" class="mono-num px-3 py-2 rounded-lg bg-card border border-gray-300 text-ink" />
+              <input type="text" id="aBrand" value="Zenthra" placeholder="Brand" class="px-3 py-2 rounded-lg bg-card border border-gray-300 text-ink" />
+              <input type="number" id="aStock" required min="0" value="10" placeholder="Stock *" class="mono-num px-3 py-2 rounded-lg bg-card border border-gray-300 text-ink" />
+              <input type="url" id="aImgUrl" placeholder="Photo URL (optional)" class="px-3 py-2 rounded-lg bg-card border border-gray-300 text-ink" />
+              <input type="file" accept="image/*" onchange="onAdminPhotoUpload(this)" class="px-2 py-1.5 rounded-lg bg-card border border-gray-300 text-slateText" />
+            </div>
+            <button type="submit" class="px-4 py-2 rounded-lg bg-cobalt hover:bg-cobalt-hover text-white font-bold">Add Product</button>
+          </form>
+
+          <div class="space-y-2 max-h-96 overflow-y-auto">
+            ${catalog.map((p, idx) => `
+              <div class="bg-canvas border border-gray-200 rounded-xl p-3 flex flex-col lg:flex-row lg:items-center justify-between gap-3 text-xs">
+                <div class="flex items-center gap-3">
+                  <img src="${(p.images && p.images[0]) || FALLBACK_PHOTO}" onerror="this.onerror=null;this.src='${FALLBACK_PHOTO}';" class="w-11 h-11 rounded-lg object-cover shrink-0" />
+                  <div>
+                    <p class="font-bold text-ink text-sm">${p.nameEn} <span class="mono-num text-xs text-slateText">(${p.sku})</span></p>
+                    <p class="text-slateText">${p.category} • ${p.brand}</p>
+                  </div>
+                </div>
+                <div class="flex flex-wrap items-center gap-2 mono-num">
+                  <label class="text-slateText">$ <input type="number" min="1" value="${p.price}" onchange="adminEditProduct(${idx}, 'price', this.value)" class="w-20 px-2 py-1 rounded bg-card border border-gray-300 text-ink font-bold" /></label>
+                  <label class="text-slateText">Stock <input type="number" min="0" value="${p.stock}" onchange="adminEditProduct(${idx}, 'stock', this.value)" class="w-16 px-2 py-1 rounded bg-card border border-gray-300 text-ink font-bold" /></label>
+                  <button onclick="adminToggleFeatured(${idx})" class="px-2.5 py-1 rounded-full font-bold ${p.featured ? 'bg-plum text-white' : 'bg-subtle text-slateText'}">${p.featured ? '★ Featured' : '☆ Feature'}</button>
+                  <button onclick="adminRemoveProduct(${idx})" class="px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 font-bold">Delete</button>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      } else if (adminSection === 'orders') {
+        body.innerHTML = `
+          <div class="space-y-3 text-xs">
+            <h3 class="font-bold text-sm text-ink">Customer Orders (${ordersList.length})</h3>
+            ${ordersList.map((o, idx) => `
+              <div class="bg-canvas border border-gray-200 rounded-xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div>
+                  <p class="mono-num font-bold text-ink">${o.id} • ${o.name} • $${Number(o.total).toFixed(2)}</p>
+                  <p class="text-slateText">${o.city}, ${o.address} • ${o.phone} • ${o.payment}</p>
+                </div>
+                <select onchange="ordersList[${idx}].status=this.value; syncAll(); toast('Order Status', '${o.id} → ' + this.value);" class="px-3 py-1.5 rounded-lg bg-card border border-gray-300 text-ink font-bold">
+                  ${['Confirmed', 'Out for Delivery', 'Delivered'].map(st => `<option value="${st}" ${o.status === st ? 'selected' : ''}>${st}</option>`).join('')}
+                </select>
+              </div>
+            `).join('')}
+          </div>
+
+          <div class="space-y-2.5 pt-3 border-t border-gray-200 text-xs">
+            <h3 class="font-bold text-sm text-ink">Contact Inquiries (${customerInquiries.length})</h3>
+            ${customerInquiries.length ? customerInquiries.map(inq => `
+              <div class="bg-canvas border border-gray-200 rounded-xl p-3.5 space-y-1">
+                <div class="flex justify-between"><strong class="text-ink">${inq.name} (${inq.contact})</strong><span class="mono-num text-slateText">${inq.date}</span></div>
+                <p class="text-slateText">${inq.message}</p>
+              </div>
+            `).join('') : `<p class="text-slateText">No inquiries yet.</p>`}
+          </div>
+        `;
+      } else if (adminSection === 'promos') {
+        body.innerHTML = `
+          <form onsubmit="adminCreatePromo(event)" class="flex flex-wrap gap-2.5 text-xs">
+            <input type="text" id="pCode" required placeholder="SAVE15" class="mono-num px-3 py-2 rounded-lg bg-canvas border border-gray-300 text-ink uppercase" />
+            <select id="pType" class="px-3 py-2 rounded-lg bg-canvas border border-gray-300 text-ink">
+              <option value="percent">Percent (%)</option>
+              <option value="flat">Flat USD ($)</option>
+            </select>
+            <input type="number" id="pVal" required min="1" value="15" class="mono-num w-24 px-3 py-2 rounded-lg bg-canvas border border-gray-300 text-ink" />
+            <button type="submit" class="px-4 py-2 rounded-lg bg-plum hover:bg-plum-hover text-white font-bold">Create Code</button>
+          </form>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+            ${promoCodes.map((pr, idx) => `
+              <div class="bg-canvas border border-gray-200 rounded-xl p-3.5 flex items-center justify-between">
+                <div><strong class="mono-num text-ink">${pr.code}</strong> <span class="text-slateText">(${pr.type === 'percent' ? pr.value + '% off' : '$' + pr.value + ' off'})</span></div>
+                <button onclick="promoCodes[${idx}].active=!promoCodes[${idx}].active; syncAll(); renderAdminSection();" class="px-2.5 py-1 rounded-full font-bold ${pr.active ? 'bg-emeraldOk/15 text-emeraldOk' : 'bg-subtle text-slateText'}">${pr.active ? 'Active' : 'Disabled'}</button>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      }
+    }
+
+    function adminCreateProduct(e) {
+      e.preventDefault();
+      const nameEn = document.getElementById('aNameEn').value.trim();
+      const nameAr = document.getElementById('aNameAr').value.trim() || nameEn;
+      const category = document.getElementById('aCat').value;
+      const price = Number(document.getElementById('aPrice').value);
+      const brand = document.getElementById('aBrand').value.trim() || 'Zenthra';
+      const stock = Number(document.getElementById('aStock').value);
+      const urlVal = document.getElementById('aImgUrl').value.trim();
+      const chosenImg = adminUploadedImage || urlVal || FALLBACK_PHOTO;
+
+      catalog.unshift({
+        id: 'pf-' + Date.now(),
+        sku: 'SKU-' + Math.floor(100 + Math.random() * 899),
+        nameEn,
+        nameAr,
+        category,
+        platform: category.includes('PlayStation') ? 'PS5' : category.includes('Xbox') ? 'Xbox Series X|S' : category.includes('Nintendo') ? 'Switch' : 'PC',
+        brand,
+        price,
+        oldPrice: null,
+        stock,
+        rating: 4.8,
+        featured: true,
+        bestseller: false,
+        latest: true,
+        warranty: '12-Month Store Warranty',
+        descEn: `${nameEn} available at Zenthra Gaming in Dbayeh, Lebanon.`,
+        descAr: `${nameAr} متوفر في زنثرا في ضبية، لبنان.`,
+        specs: { Category: category, Brand: brand, Location: 'Dbayeh, Lebanon' },
+        images: [chosenImg],
+        reviews: []
+      });
+
+      adminUploadedImage = '';
+      syncAll();
+      e.target.reset();
+      renderAdminSection();
+      toast('Product Added', nameEn);
+    }
+
+    function adminEditProduct(idx, field, val) {
+      const n = Number(val);
+      if (Number.isNaN(n) || n < 0) return;
+      catalog[idx][field] = n;
+      syncAll();
+      toast('Updated', `${catalog[idx].nameEn} saved.`);
+    }
+
+    function adminToggleFeatured(idx) {
+      catalog[idx].featured = !catalog[idx].featured;
+      syncAll();
+      renderAdminSection();
+    }
+
+    function adminRemoveProduct(idx) {
+      const removed = catalog[idx].nameEn;
+      catalog.splice(idx, 1);
+      syncAll();
+      renderAdminSection();
+      toast('Deleted', removed);
+    }
+
+    function adminCreatePromo(e) {
+      e.preventDefault();
+      const code = document.getElementById('pCode').value.trim().toUpperCase();
+      const type = document.getElementById('pType').value;
+      const value = Number(document.getElementById('pVal').value);
+      promoCodes.unshift({ code, type, value, minSubtotal: 0, active: true });
+      syncAll();
+      e.target.reset();
+      renderAdminSection();
+      toast('Code Added', code);
+    }
+
+    function restoreDefaultCatalog() {
+      catalog = JSON.parse(JSON.stringify(DEFAULT_CATALOG));
+      syncAll();
+      renderAdminSection();
+      toast('Catalog Restored', 'Default Zenthra items loaded.');
+    }
+
+    // =========================================================================
+    // 11. NEWSLETTER, TOAST & INITIALIZATION
+    // =========================================================================
+    function handleNewsletter(e) {
+      e.preventDefault();
+      const email = document.getElementById('newsEmail').value.trim();
+      e.target.reset();
+      toast('Subscribed', `${email} added to Dbayeh restock alerts.`);
+    }
+
+    function toast(title, message) {
+      const box = document.getElementById('pfToast');
+      document.getElementById('pfToastTitle').textContent = title;
+      document.getElementById('pfToastMsg').textContent = message;
+      box.classList.remove('opacity-0', 'translate-y-[-8px]', 'pointer-events-none');
+      clearTimeout(window._pfToastTimer);
+      window._pfToastTimer = setTimeout(() => {
+        box.classList.add('opacity-0', 'translate-y-[-8px]', 'pointer-events-none');
+      }, 2800);
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      applyLang();
+      updateBadges();
+      renderPage('home');
+    });
+  </script>
+
+<!-- SiteUp Digital watermark -->
+<div aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2147483646;background-image:url(&quot;data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='360' height='240'><text x='50%' y='50%' text-anchor='middle' dominant-baseline='middle' transform='rotate(-24 180 120)' font-family='Arial,Helvetica,sans-serif' font-size='22' font-weight='700' letter-spacing='3' fill='%23808080' fill-opacity='0.16'>SiteUp Digital</text></svg>&quot;);background-repeat:repeat;"></div>
+<div aria-hidden="true" style="position:fixed;left:12px;bottom:12px;pointer-events:none;z-index:2147483647;padding:6px 12px;border-radius:999px;background:rgba(17,17,17,.72);color:#fff;font:600 11px/1 Arial,Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase;">Template by SiteUp Digital</div>
+</body>
+</html>

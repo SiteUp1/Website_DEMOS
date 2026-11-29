@@ -1,0 +1,1746 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary SEO Meta Tags -->
+  <title>The Nerovelle Beirut | Where Luxury Finds Its Home. — 5-Star Boutique Hotel in Ain El Mreisseh</title>
+  <meta name="title" content="The Nerovelle Beirut | Where Luxury Finds Its Home. — 5-Star Boutique Hotel in Ain El Mreisseh" />
+  <meta name="description" content="The Nerovelle Beirut is a five-star luxury boutique hotel in Ain El Mreisseh, Beirut, Lebanon. Featuring curated suites, rooftop and fine dining, spa and pool experiences, and bespoke hospitality." />
+  <meta name="keywords" content="The Nerovelle Beirut, Luxury Boutique Hotel Beirut, Ain El Mreisseh Hotel Lebanon, Suites Beirut, فندق بوتيك بيروت, عين المريسة بيروت" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#C59B48" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="The Nerovelle Beirut | Where Luxury Finds Its Home." />
+  <meta property="og:description" content="Five-star luxury boutique sanctuary overlooking the Mediterranean in Ain El Mreisseh, Beirut." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1600&q=85" />
+
+  <!-- Structured Data (JSON-LD Hotel) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Hotel",
+    "name": "The Nerovelle Beirut",
+    "alternateName": ["لو نيروفيل بيروت", "The Nerovelle Beyrouth"],
+    "description": "Where Luxury Finds Its Home. Five-star luxury boutique hotel in Ain El Mreisseh, Beirut, Lebanon.",
+    "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1600&q=85",
+    "telephone": "+961-70-321-654",
+    "email": "reservations@nerovelle.example",
+    "priceRange": "$$$",
+    "checkinTime": "15:00",
+    "checkoutTime": "12:00",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Ain El Mreisseh Waterfront",
+      "addressLocality": "Beirut",
+      "addressCountry": "LB"
+    },
+    "sameAs": [
+      "https://instagram.com/nerovellebeirut"
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans (EN/FR) + Amiri & Cairo (AR) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF7F2',
+            champagne: '#EFE4D2',
+            champagneDeep: '#E2D2B8',
+            espresso: {
+              DEFAULT: '#241711',
+              dark: '#18100C',
+              soft: '#3A261D'
+            },
+            gold: {
+              DEFAULT: '#C59B48',
+              light: '#DFBC6E',
+              dark: '#9F7A30'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF7F2;
+      color: #241711;
+      overflow-x: hidden;
+    }
+
+    html[lang="en"] body,
+    html[lang="fr"] body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+    html[lang="en"] .font-serif-lux,
+    html[lang="fr"] .font-serif-lux {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    html[lang="ar"] body {
+      font-family: 'Cairo', system-ui, sans-serif;
+    }
+    html[lang="ar"] .font-serif-lux {
+      font-family: 'Amiri', Georgia, serif;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #EFE4D2;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C59B48;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #9F7A30;
+    }
+
+    /* Gold Luxury Button */
+    .btn-gold {
+      background: linear-gradient(135deg, #DFBC6E 0%, #C59B48 55%, #A67E31 100%);
+      color: #18100C;
+      transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-gold:hover {
+      filter: brightness(1.06);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px -6px rgba(197, 155, 72, 0.45);
+    }
+    .btn-gold:active {
+      transform: translateY(0);
+    }
+
+    /* Smooth View Transition */
+    .view-panel {
+      animation: luxFadeIn 0.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes luxFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Scroll Reveal */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-item.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-ivory text-espresso antialiased selection:bg-gold selection:text-espresso-dark">
+
+  <!-- TOP CONCIERGE & LANGUAGE BAR -->
+  <div class="bg-espresso-dark text-champagne text-xs border-b border-gold/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-3">
+        <span class="inline-block w-2 h-2 rounded-full bg-gold-light"></span>
+        <span data-i18n="top_loc">Ain El Mreisseh, Beirut • Lebanon</span>
+        <span class="hidden md:inline text-champagne/30">|</span>
+        <span class="hidden md:inline text-champagne/80" data-i18n="top_checkin">Check-in: 3 PM • Check-out: 12 PM</span>
+      </div>
+
+      <div class="flex items-center gap-2 sm:gap-3">
+        <a href="tel:+96170321654" dir="ltr" class="hidden sm:inline text-gold-light hover:underline font-medium">+961 70 321 654</a>
+        <span class="hidden sm:inline text-champagne/30">|</span>
+
+        <!-- Admin Dashboard Button -->
+        <button onclick="navigateTo('admin')" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-espresso-soft hover:bg-gold text-champagne hover:text-espresso-dark border border-gold/30 font-semibold transition-all">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>
+          <span data-i18n="nav_admin">Admin Dashboard</span>
+        </button>
+
+        <!-- Trilingual Selector: EN / FR / AR -->
+        <div class="inline-flex items-center rounded-full bg-espresso-soft border border-gold/30 p-0.5" role="group" aria-label="Language Selector">
+          <button onclick="setLanguage('en')" data-lang-btn="en" class="lang-pill px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-gold text-espresso-dark transition-all">EN</button>
+          <button onclick="setLanguage('fr')" data-lang-btn="fr" class="lang-pill px-2.5 py-0.5 rounded-full text-[11px] font-semibold text-champagne hover:text-gold-light transition-all">FR</button>
+          <button onclick="setLanguage('ar')" data-lang-btn="ar" class="lang-pill px-2.5 py-0.5 rounded-full text-[11px] font-semibold text-champagne hover:text-gold-light transition-all">العربية</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY NAVIGATION HEADER -->
+  <header class="sticky top-0 z-40 bg-ivory/95 backdrop-blur-md border-b border-champagneDeep shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo -->
+        <a href="#home" onclick="navigateTo('home'); return false;" class="flex items-center gap-3 group">
+          <div class="w-11 h-11 rounded-full bg-espresso-dark text-gold-light border border-gold/50 flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+            <span class="font-serif-lux text-2xl font-bold italic leading-none">N</span>
+          </div>
+          <div>
+            <span class="font-serif-lux text-2xl sm:text-3xl font-bold tracking-wide text-espresso-dark block leading-none" data-i18n="hotel_name">The Nerovelle Beirut</span>
+            <span class="text-[10px] uppercase tracking-[0.26em] text-gold-dark font-bold mt-1 block" data-i18n="hotel_badge">Five-Star Boutique • Beirut</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold">
+          <button onclick="navigateTo('home')" data-nav="home" class="nav-link text-gold-dark transition-colors py-2" data-i18n="nav_home">Home</button>
+          <button onclick="navigateTo('rooms')" data-nav="rooms" class="nav-link text-espresso/75 hover:text-espresso-dark transition-colors py-2" data-i18n="nav_rooms">Rooms & Suites</button>
+          <button onclick="navigateTo('dining')" data-nav="dining" class="nav-link text-espresso/75 hover:text-espresso-dark transition-colors py-2" data-i18n="nav_dining">Dining</button>
+          <button onclick="navigateTo('experiences')" data-nav="experiences" class="nav-link text-espresso/75 hover:text-espresso-dark transition-colors py-2" data-i18n="nav_experiences">Experiences</button>
+          <button onclick="navigateTo('about')" data-nav="about" class="nav-link text-espresso/75 hover:text-espresso-dark transition-colors py-2" data-i18n="nav_about">About Us</button>
+          <button onclick="navigateTo('contact')" data-nav="contact" class="nav-link text-espresso/75 hover:text-espresso-dark transition-colors py-2" data-i18n="nav_contact">Contact</button>
+        </nav>
+
+        <!-- Reserve CTA & Mobile Menu Button -->
+        <div class="flex items-center gap-3">
+          <button onclick="navigateTo('booking')" class="btn-gold px-4 sm:px-5 py-2.5 rounded-xl text-xs font-extrabold uppercase tracking-wider">
+            <span data-i18n="book_now">Book Stay</span>
+          </button>
+
+          <button onclick="toggleMobileDrawer()" aria-label="Open Navigation Menu" class="lg:hidden p-2.5 rounded-xl bg-champagne border border-gold/30 text-espresso-dark hover:bg-champagneDeep">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileDrawer" class="hidden lg:hidden bg-champagne border-t border-champagneDeep px-4 pt-3 pb-6 space-y-1.5">
+      <button onclick="navigateTo('home'); toggleMobileDrawer();" class="block w-full text-start px-4 py-3 rounded-xl bg-ivory text-gold-dark font-bold" data-i18n="nav_home">Home</button>
+      <button onclick="navigateTo('rooms'); toggleMobileDrawer();" class="block w-full text-start px-4 py-3 rounded-xl text-espresso-dark hover:bg-ivory" data-i18n="nav_rooms">Rooms & Suites</button>
+      <button onclick="navigateTo('dining'); toggleMobileDrawer();" class="block w-full text-start px-4 py-3 rounded-xl text-espresso-dark hover:bg-ivory" data-i18n="nav_dining">Dining</button>
+      <button onclick="navigateTo('experiences'); toggleMobileDrawer();" class="block w-full text-start px-4 py-3 rounded-xl text-espresso-dark hover:bg-ivory" data-i18n="nav_experiences">Experiences</button>
+      <button onclick="navigateTo('about'); toggleMobileDrawer();" class="block w-full text-start px-4 py-3 rounded-xl text-espresso-dark hover:bg-ivory" data-i18n="nav_about">About Us</button>
+      <button onclick="navigateTo('contact'); toggleMobileDrawer();" class="block w-full text-start px-4 py-3 rounded-xl text-espresso-dark hover:bg-ivory" data-i18n="nav_contact">Contact</button>
+      <button onclick="navigateTo('booking'); toggleMobileDrawer();" class="block w-full text-start px-4 py-3 rounded-xl bg-espresso-dark text-gold-light font-bold" data-i18n="book_now">Book Stay</button>
+      <button onclick="navigateTo('admin'); toggleMobileDrawer();" class="block w-full text-start px-4 py-3 rounded-xl bg-ivory border border-gold/40 text-gold-dark font-bold" data-i18n="nav_admin">Admin Dashboard</button>
+    </div>
+  </header>
+
+  <!-- MAIN DYNAMIC PAGE CONTAINER -->
+  <main id="appRoot" class="min-h-[75vh]"></main>
+
+  <!-- LUXURY FOOTER -->
+  <footer class="bg-espresso-dark text-champagne border-t border-gold/25 mt-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <!-- Brand Summary -->
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-espresso-soft text-gold-light border border-gold/40 flex items-center justify-center">
+              <span class="font-serif-lux text-xl font-bold italic">N</span>
+            </div>
+            <span class="font-serif-lux text-2xl font-bold text-white" data-i18n="hotel_name">The Nerovelle Beirut</span>
+          </div>
+          <p class="text-sm text-champagne/75 leading-relaxed" data-i18n="footer_desc">
+            Where Luxury Finds Its Home. A five-star boutique sanctuary of warm stone, quiet sophistication, and coastal grace in Ain El Mreisseh, Beirut.
+          </p>
+          <div class="flex items-center gap-3 pt-1">
+            <a href="https://instagram.com/nerovellebeirut" target="_blank" rel="noopener" aria-label="Instagram" class="w-10 h-10 rounded-full bg-espresso-soft hover:bg-gold text-gold-light hover:text-espresso-dark border border-gold/30 flex items-center justify-center transition-colors">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="https://wa.me/96170321654" target="_blank" rel="noopener" aria-label="WhatsApp Concierge" class="w-10 h-10 rounded-full bg-espresso-soft hover:bg-gold text-gold-light hover:text-espresso-dark border border-gold/30 flex items-center justify-center transition-colors">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Navigation -->
+        <div>
+          <h4 class="font-serif-lux text-2xl font-bold text-white mb-4" data-i18n="footer_explore">Explore</h4>
+          <ul class="space-y-2 text-sm text-champagne/75">
+            <li><button onclick="navigateTo('rooms')" class="hover:text-gold-light transition-colors" data-i18n="nav_rooms">Rooms & Suites</button></li>
+            <li><button onclick="navigateTo('dining')" class="hover:text-gold-light transition-colors" data-i18n="nav_dining">Dining</button></li>
+            <li><button onclick="navigateTo('experiences')" class="hover:text-gold-light transition-colors" data-i18n="nav_experiences">Experiences</button></li>
+            <li><button onclick="navigateTo('about')" class="hover:text-gold-light transition-colors" data-i18n="nav_about">About Us</button></li>
+            <li><button onclick="navigateTo('contact')" class="hover:text-gold-light transition-colors" data-i18n="nav_contact">Contact</button></li>
+            <li><button onclick="navigateTo('admin')" class="text-gold-light font-semibold hover:underline" data-i18n="nav_admin">Admin Dashboard</button></li>
+          </ul>
+        </div>
+
+        <!-- Address & Stay Policies -->
+        <div>
+          <h4 class="font-serif-lux text-2xl font-bold text-white mb-4" data-i18n="footer_address">Ain El Mreisseh</h4>
+          <ul class="space-y-2.5 text-sm text-champagne/75">
+            <li>📍 <span data-i18n="top_loc">Ain El Mreisseh, Beirut • Lebanon</span></li>
+            <li>🕒 <span data-i18n="top_checkin">Check-in: 3 PM • Check-out: 12 PM</span></li>
+            <li>📞 <a href="tel:+96170321654" dir="ltr" class="hover:text-gold-light text-gold-light font-medium">+961 70 321 654</a></li>
+            <li>✉️ <a href="mailto:reservations@nerovelle.example" class="hover:text-gold-light text-white">reservations@nerovelle.example</a></li>
+          </ul>
+        </div>
+
+        <!-- Direct Concierge -->
+        <div class="space-y-4">
+          <h4 class="font-serif-lux text-2xl font-bold text-white" data-i18n="footer_concierge">Private Concierge</h4>
+          <p class="text-sm text-champagne/75 leading-relaxed" data-i18n="footer_concierge_desc">
+            Bespoke airport transfers, suite previews, and dining reservations tailored around your arrival in Beirut.
+          </p>
+          <button onclick="navigateTo('booking')" class="btn-gold w-full py-3 rounded-xl text-xs font-extrabold uppercase tracking-wider">
+            <span data-i18n="book_now">Book Stay</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="border-t border-gold/20 mt-12 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-champagne/60">
+        <p>© 2026 <span data-i18n="hotel_name">The Nerovelle Beirut</span>. <span data-i18n="rights">All rights reserved.</span></p>
+        <p class="italic font-serif-lux text-sm text-gold-light" data-i18n="tagline">Where Luxury Finds Its Home.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP CONCIERGE BUTTON -->
+  <div class="fixed bottom-5 end-5 z-40">
+    <a href="https://wa.me/96170321654?text=Bonjour%20/%20Hello%20The%20Nerovelle%20Beirut!%20I%20would%20like%20assistance%20with%20a%20reservation." target="_blank" rel="noopener" aria-label="WhatsApp Concierge"
+       class="btn-gold flex items-center gap-2 px-4 py-3.5 rounded-full shadow-2xl border border-gold-dark/30">
+      <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+      <span class="text-xs font-extrabold uppercase tracking-wider hidden sm:inline" data-i18n="concierge_btn">Concierge</span>
+    </a>
+  </div>
+
+  <!-- TOAST NOTIFICATION (Zero alert() usage) -->
+  <div id="toastBox" class="fixed top-24 end-5 z-50 max-w-sm w-full pointer-events-none opacity-0 translate-y-[-12px] transition-all duration-300">
+    <div class="bg-espresso-dark text-champagne border border-gold/60 rounded-2xl p-4 shadow-2xl flex items-start gap-3">
+      <div class="w-8 h-8 rounded-full bg-gold text-espresso-dark flex items-center justify-center font-bold shrink-0">✦</div>
+      <div>
+        <p id="toastTitle" class="text-sm font-bold text-white"></p>
+        <p id="toastMsg" class="text-xs text-champagne/80 mt-0.5"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX MODAL -->
+  <div id="lightboxModal" class="fixed inset-0 z-50 hidden bg-espresso-dark/95 backdrop-blur-md flex items-center justify-center p-4" onclick="closeLightbox()">
+    <div class="relative max-w-5xl w-full" onclick="event.stopPropagation()">
+      <button onclick="closeLightbox()" class="absolute -top-12 end-0 w-10 h-10 rounded-full bg-gold text-espresso-dark flex items-center justify-center font-bold">✕</button>
+      <img id="lightboxImg" src="" alt="The Nerovelle Beirut Preview" class="w-full max-h-[80vh] object-contain rounded-2xl border border-gold/40" />
+      <p id="lightboxCaption" class="text-center text-sm text-champagne mt-3 font-medium"></p>
+    </div>
+  </div>
+
+  <!-- COMPLETE APPLICATION SCRIPT -->
+  <script>
+    // =========================================================================
+    // 1. TRILINGUAL DICTIONARY (ENGLISH LTR, FRENCH LTR, ARABIC RTL)
+    // =========================================================================
+    const I18N = {
+      en: {
+        hotel_name: "The Nerovelle Beirut",
+        hotel_badge: "Five-Star Boutique • Beirut",
+        top_loc: "Ain El Mreisseh, Beirut • Lebanon",
+        top_checkin: "Check-in: 3 PM • Check-out: 12 PM",
+        nav_admin: "Admin Dashboard",
+        nav_home: "Home",
+        nav_rooms: "Rooms & Suites",
+        nav_dining: "Dining",
+        nav_experiences: "Experiences",
+        nav_about: "About Us",
+        nav_contact: "Contact",
+        book_now: "Book Stay",
+        explore_rooms: "Explore Rooms & Suites",
+        tagline: "Where Luxury Finds Its Home.",
+        hero_sub: "Set along the coastal calm of Ain El Mreisseh in Beirut, The Nerovelle Beirut blends warm architectural stone, tailored Lebanese hospitality, and quiet five-star poise.",
+        intro_eyebrow: "THE NEROVELLE SANCTUARY",
+        intro_title: "A Quiet Masterpiece Overlooking Ain El Mreisseh",
+        intro_body: "Designed for discerning travelers, couples, executives, and global guests, every corner of The Nerovelle Beirut balances timeless Mediterranean elegance with effortless service.",
+        feat_rooms_eyebrow: "ACCOMMODATION",
+        feat_rooms_title: "Signature Rooms & Suites",
+        view_all_rooms: "All 5 Room Categories →",
+        per_night: "/ night",
+        guests_lbl: "Guests",
+        amenities_eyebrow: "FIVE-STAR COMFORTS",
+        amenities_title: "Signature Hotel Amenities",
+        dining_eyebrow: "CULINARY ATELIER",
+        dining_title: "Dining Highlights",
+        view_dining: "Explore Restaurants & Menus →",
+        offers_eyebrow: "CURATED PRIVILEGES",
+        offers_title: "Seasonal Special Offers",
+        reviews_eyebrow: "GUEST IMPRESSIONS",
+        reviews_title: "Words from Our Guests",
+        rooms_page_title: "Rooms & Suites",
+        rooms_page_sub: "Five distinct categories from intimate Deluxe Rooms to the panoramic Presidential Suite in Ain El Mreisseh.",
+        reserve_room: "Reserve This Room",
+        dining_page_title: "Culinary Experiences & Menus",
+        dining_page_sub: "From sunlit Levantine-Mediterranean dining to rooftop evenings, lobby lounge aperitifs, and 24-hour suite service.",
+        exp_page_title: "Curated Hotel Experiences",
+        exp_page_sub: "Six signature spaces and services dedicated to wellness, celebration, and executive gatherings.",
+        about_page_title: "Our Story, Leadership & Craft",
+        about_story_t: "Hotel Story & Hospitality Philosophy",
+        about_story_b: "Conceived as an intimate residential retreat in Ain El Mreisseh, Beirut, The Nerovelle Beirut honors unhurried warmth, architectural serenity, and attentive anticipation of every guest’s preference.",
+        team_title: "Management & Leadership Directory",
+        gallery_title: "Hotel Gallery",
+        contact_page_title: "Contact The Nerovelle Beirut",
+        contact_page_sub: "Ain El Mreisseh, Beirut • Check-in 3 PM • Check-out 12 PM",
+        booking_page_title: "Reserve Your Stay",
+        booking_page_sub: "Select your dates, guests, and room category to check real-time availability and receive instant confirmation.",
+        footer_desc: "Where Luxury Finds Its Home. A five-star boutique sanctuary of warm stone, quiet sophistication, and coastal grace in Ain El Mreisseh, Beirut.",
+        footer_explore: "Explore",
+        footer_address: "Ain El Mreisseh",
+        footer_concierge: "Private Concierge",
+        footer_concierge_desc: "Bespoke airport transfers, suite previews, and dining reservations tailored around your arrival in Beirut.",
+        rights: "All rights reserved.",
+        concierge_btn: "Concierge"
+      },
+      fr: {
+        hotel_name: "The Nerovelle Beirut",
+        hotel_badge: "Boutique Cinq Étoiles • Beyrouth",
+        top_loc: "Aïn el-Mreïssé, Beyrouth • Liban",
+        top_checkin: "Arrivée : 15h00 • Départ : 12h00",
+        nav_admin: "Tableau Admin",
+        nav_home: "Accueil",
+        nav_rooms: "Chambres & Suites",
+        nav_dining: "Gastronomie",
+        nav_experiences: "Expériences",
+        nav_about: "À Propos",
+        nav_contact: "Contact",
+        book_now: "Réserver",
+        explore_rooms: "Découvrir les Suites",
+        tagline: "Là où le luxe trouve sa demeure.",
+        hero_sub: "Sur le front de mer apaisant d’Aïn el-Mreïssé à Beyrouth, The Nerovelle Beirut allie pierre chaleureuse, hospitalité libanaise raffinée et élégance cinq étoiles.",
+        intro_eyebrow: "SANCTUAIRE NEROVELLE",
+        intro_title: "Une Adresse Confidentielle Face à Aïn el-Mreïssé",
+        intro_body: "Pensé pour les voyageurs internationaux, couples et hôtes d’affaires, chaque espace de The Nerovelle Beirut conjugue élégance méditerranéenne et service sur mesure.",
+        feat_rooms_eyebrow: "HÉBERGEMENT",
+        feat_rooms_title: "Chambres & Suites d’Exception",
+        view_all_rooms: "Voir les 5 Catégories →",
+        per_night: "/ nuit",
+        guests_lbl: "Voyageurs",
+        amenities_eyebrow: "PRESTATIONS CINQ ÉTOILES",
+        amenities_title: "Services & Équipements Phares",
+        dining_eyebrow: "ART CULINAIRE",
+        dining_title: "Tables & Saveurs",
+        view_dining: "Découvrir les Menus →",
+        offers_eyebrow: "PRIVILÈGES SAISONNIERS",
+        offers_title: "Offres Spéciales",
+        reviews_eyebrow: "TÉMOIGNAGES",
+        reviews_title: "Paroles de Nos Hôtes",
+        rooms_page_title: "Chambres & Suites",
+        rooms_page_sub: "Cinq catégories élégantes, de la Chambre Deluxe à la Suite Présidentielle à Aïn el-Mreïssé.",
+        reserve_room: "Réserver cette Chambre",
+        dining_page_title: "Gastronomie & Cartes",
+        dining_page_sub: "Restaurant principal, table sur le toit, salon du hall et service en chambre 24h/24.",
+        exp_page_title: "Expériences & Salons",
+        exp_page_sub: "Six univers dédiés au bien-être, aux célébrations privées et aux événements d’affaires.",
+        about_page_title: "Notre Histoire & Direction",
+        about_story_t: "Histoire & Philosophie d’Hospitalité",
+        about_story_b: "Imaginé comme une demeure confidentielle à Aïn el-Mreïssé, Beyrouth, The Nerovelle Beirut privilégie la sérénité, l’élégance discrète et l’attention sincère.",
+        team_title: "Équipe de Direction",
+        gallery_title: "Galerie de l’Hôtel",
+        contact_page_title: "Contacter The Nerovelle Beirut",
+        contact_page_sub: "Aïn el-Mreïssé, Beyrouth • Arrivée 15h00 • Départ 12h00",
+        booking_page_title: "Réserver Votre Séjour",
+        booking_page_sub: "Choisissez vos dates, le nombre d’hôtes et la catégorie de chambre pour vérifier la disponibilité en direct.",
+        footer_desc: "Là où le luxe trouve sa demeure. Un hôtel boutique cinq étoiles alliant pierre dorée et grâce méditerranéenne à Aïn el-Mreïssé, Beyrouth.",
+        footer_explore: "Découvrir",
+        footer_address: "Aïn el-Mreïssé",
+        footer_concierge: "Conciergerie Privée",
+        footer_concierge_desc: "Transferts aéroport, visites de suites et réservations gastronomiques préparés avant votre arrivée à Beyrouth.",
+        rights: "Tous droits réservés.",
+        concierge_btn: "Conciergerie"
+      },
+      ar: {
+        hotel_name: "لو نيروفيل بيروت",
+        hotel_badge: "فندق بوتيك خمس نجوم • بيروت",
+        top_loc: "عين المريسة، بيروت • لبنان",
+        top_checkin: "الدخول: 3:00 عصراً • المغادرة: 12:00 ظهراً",
+        nav_admin: "لوحة الإدارة",
+        nav_home: "الرئيسية",
+        nav_rooms: "الغرف والأجنحة",
+        nav_dining: "المطاعم والضيافة",
+        nav_experiences: "التجارب والخدمات",
+        nav_about: "عن الفندق",
+        nav_contact: "تواصل معنا",
+        book_now: "احجز إقامتك",
+        explore_rooms: "استكشف الغرف والأجنحة",
+        tagline: "حيث يجد الفخامةُ منزلَها.",
+        hero_sub: "على ضفاف عين المريسة الهادئة في بيروت، يجمع لو نيروفيل بيروت بين دفء الحجر المعماري، وحفاوة الضيافة اللبنانية الأصيلة، والسكينة الخمس نجوم.",
+        intro_eyebrow: "واحة لو نيروفيل",
+        intro_title: "تحفة معمارية هادئة مطلة على عين المريسة",
+        intro_body: "صُمم لو نيروفيل بيروت للمسافرين الدوليين والأزواج ورجال الأعمال ليقدم تجربة إقامة راقية تجمع بين الأصالة المتوسطية والخدمة الشخصية المتقنة.",
+        feat_rooms_eyebrow: "الإقامة",
+        feat_rooms_title: "الغرف والأجنحة المختارة",
+        view_all_rooms: "جميع الفئات (5) ←",
+        per_night: "/ ليلة",
+        guests_lbl: "ضيوف",
+        amenities_eyebrow: "مزايا الخمس نجوم",
+        amenities_title: "أبرز مرافق وخدمات الفندق",
+        dining_eyebrow: "تجارب الطهي",
+        dining_title: "أبرز المطاعم والردهات",
+        view_dining: "استكشف المطاعم والقوائم ←",
+        offers_eyebrow: "عروض حصرية",
+        offers_title: "العروض الموسمية الخاصة",
+        reviews_eyebrow: "آراء الضيوف",
+        reviews_title: "انطباعات ضيوفنا",
+        rooms_page_title: "الغرف والأجنحة",
+        rooms_page_sub: "خمس فئات مميزة تبدأ من غرفة ديلوكس وصولاً إلى الجناح الرئاسي في عين المريسة، بيروت.",
+        reserve_room: "احجز هذه الغرفة",
+        dining_page_title: "المطاعم والقوائم وساعات العمل",
+        dining_page_sub: "من المطعم الرئيسي ومطعم السطح إلى ردهة اللوبي وخدمة الغرف على مدار 24 ساعة.",
+        exp_page_title: "تجارب ومرافق الفندق",
+        exp_page_sub: "ستة أقسام متكاملة للاستجمام والسبا واللياقة والفعاليات الخاصة وحفلات الزفاف والأعمال.",
+        about_page_title: "قصتنا وفريق الإدارة",
+        about_story_t: "قصة الفندق وفلسفة الضيافة",
+        about_story_b: "وُلد لو نيروفيل بيروت في عين المريسة ليكون ملاذاً راقياً يحتفي بالهدوء والفخامة الهادئة والاهتمام الدقيق بكل تفصيل.",
+        team_title: "فريق الإدارة والقيادة",
+        gallery_title: "معرض صور الفندق",
+        contact_page_title: "تواصل مع لو نيروفيل بيروت",
+        contact_page_sub: "عين المريسة، بيروت • الدخول 3:00 عصراً • المغادرة 12:00 ظهراً",
+        booking_page_title: "احجز إقامتك الفاخرة",
+        booking_page_sub: "اختر التواريخ وعدد الضيوف وفئة الغرفة للاطلاع على التوافر الفوري وتأكيد الحجز.",
+        footer_desc: "حيث يجد الفخامةُ منزلَها. فندق بوتيك خمس نجوم في عين المريسة، بيروت.",
+        footer_explore: "تصفح الفندق",
+        footer_address: "عين المريسة، بيروت",
+        footer_concierge: "الكونسيرج الخاص",
+        footer_concierge_desc: "خدمات النقل من المطار، معاينة الأجنحة، وحجوزات المطاعم المنسقة مسبقاً لوصولك إلى بيروت.",
+        rights: "جميع الحقوق محفوظة.",
+        concierge_btn: "الكونسيرج"
+      }
+    };
+
+    // =========================================================================
+    // 2. ROOMS & SUITES DATA (EXACT REQUIRED RATES & CATEGORIES)
+    // =========================================================================
+    const DEFAULT_ROOMS = [
+      {
+        id: 'deluxe-room',
+        nameEn: 'Deluxe Room',
+        nameFr: 'Chambre Deluxe',
+        nameAr: 'غرفة ديلوكس',
+        price: 180,
+        availableCount: 8,
+        capacity: 2,
+        sizeSqm: 38,
+        featured: true,
+        img: 'https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1100&q=80',
+        descEn: 'Warm ivory plasterwork, bespoke walnut joinery, and tranquil courtyard or partial sea glimpses designed for serene rest in Ain El Mreisseh.',
+        descFr: 'Enduits ivoire chaleureux, boiseries en noyer et aperçus apaisants pour un séjour serein à Aïn el-Mreïssé.',
+        descAr: 'تصميم دافئ بألوان العاج والخشب الفاخر وإطلالات هادئة تمنح راحة مثالية في عين المريسة.',
+        amenitiesEn: ['King or Twin Bed', 'Rain Shower & Marble Vanity', 'Espresso Machine', 'High-Speed Wi-Fi'],
+        amenitiesFr: ['Lit King ou Lits Jumeaux', 'Douche Pluie & Marbre', 'Machine Espresso', 'Wi-Fi Haut Débit'],
+        amenitiesAr: ['سرير كينغ أو مزدوج', 'دش مطري ومغاسل رخام', 'آلة إسبريسو', 'إنترنت فائق السرعة']
+      },
+      {
+        id: 'executive-room',
+        nameEn: 'Executive Room',
+        nameFr: 'Chambre Executive',
+        nameAr: 'غرفة تنفيذية',
+        price: 240,
+        availableCount: 6,
+        capacity: 2,
+        sizeSqm: 48,
+        featured: true,
+        img: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1100&q=80',
+        descEn: 'Generous corner proportions with a dedicated writing desk, coastal daylight, and complimentary evening lounge access.',
+        descFr: 'Volumes généreux avec bureau d’écriture, lumière naturelle et accès salon en soirée.',
+        descAr: 'مساحة رحبة مع مكتب عمل أنيق وإضاءة طبيعية وإمكانية الدخول إلى ردهة الضيوف مساءً.',
+        amenitiesEn: ['Executive Work Desk', 'Coastal Glimpse', 'Evening Lounge Privileges', '400-Thread Linen'],
+        amenitiesFr: ['Bureau Exécutif', 'Aperçu Côtier', 'Privilèges Salon du Soir', 'Linge Haute Densité'],
+        amenitiesAr: ['مكتب عمل تنفيذي', 'إطلالة ساحلية', 'امتيازات الردهة المسائية', 'مفروشات قطنية فاخرة']
+      },
+      {
+        id: 'junior-suite',
+        nameEn: 'Junior Suite',
+        nameFr: 'Suite Junior',
+        nameAr: 'جناح جونيور',
+        price: 320,
+        availableCount: 5,
+        capacity: 3,
+        sizeSqm: 65,
+        featured: true,
+        img: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1100&q=80',
+        descEn: 'Open-plan suite featuring a distinct champagne-toned lounge, private balcony, and deep soaking tub.',
+        descFr: 'Suite ouverte avec salon champagne, balcon privé et baignoire profonde.',
+        descAr: 'جناح مفتوح يضم منطقة جلوس أنيقة وشرفة خاصة وحوض استحمام عميق.',
+        amenitiesEn: ['Private Balcony', 'Separate Lounge Area', 'Deep Soaking Tub', 'Butler Turndown'],
+        amenitiesFr: ['Balcon Privé', 'Espace Salon Distinct', 'Baignoire Profonde', 'Service Couverture'],
+        amenitiesAr: ['شرفة خاصة', 'ركن جلوس مستقل', 'حوض استحمام عميق', 'خدمة تجهيز مسائية']
+      },
+      {
+        id: 'executive-suite',
+        nameEn: 'Executive Suite',
+        nameFr: 'Suite Executive',
+        nameAr: 'جناح تنفيذي',
+        price: 450,
+        availableCount: 4,
+        capacity: 3,
+        sizeSqm: 88,
+        featured: false,
+        img: 'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1100&q=80',
+        descEn: 'Separate living and dining salon, panoramic Mediterranean views, and tailored concierge amenities for extended or executive stays.',
+        descFr: 'Salon et salle à manger séparés, vue panoramique sur la Méditerranée et conciergerie dédiée.',
+        descAr: 'صالون وغرفة طعام مستقلة مع إطلالة بانورامية على المتوسط وخدمات كونسيرج خاصة.',
+        amenitiesEn: ['Living & Dining Salon', 'Mediterranean Panorama', 'Complimentary Airport Transfer', 'Dual Marble Bath'],
+        amenitiesFr: ['Salon & Salle à Manger', 'Vue Méditerranée', 'Transfert Aéroport Inclus', 'Double Salle de Bain'],
+        amenitiesAr: ['صالون وغرفة طعام', 'إطلالة بانورامية على البحر', 'نقل من المطار مشمول', 'حمامان رخاميان']
+      },
+      {
+        id: 'presidential-suite',
+        nameEn: 'Presidential Suite',
+        nameFr: 'Suite Présidentielle',
+        nameAr: 'الجناح الرئاسي',
+        price: 850,
+        availableCount: 2,
+        capacity: 4,
+        sizeSqm: 155,
+        featured: true,
+        img: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80',
+        descEn: 'Our crown residence in Ain El Mreisseh with expansive terrace, private dining room, master dressing suite, and round-the-clock private butler service.',
+        descFr: 'Notre résidence d’exception à Aïn el-Mreïssé avec terrasse panoramique, salle à manger privée et majordome dédié.',
+        descAr: 'إقامتنا الأرقى في عين المريسة مع شرفة واسعة وغرفة طعام خاصة وخدمة بتلر على مدار الساعة.',
+        amenitiesEn: ['Private Sea Terrace', '24h Dedicated Butler', 'Dining Room for 6', 'Spa Bath & Walk-In Closet'],
+        amenitiesFr: ['Terrasse Vue Mer', 'Majordome Dédié 24h/24', 'Table à Manger 6 Convives', 'Bain Spa & Dressing'],
+        amenitiesAr: ['تراس خاص مطل على البحر', 'خدمة بتلر 24 ساعة', 'مائدة طعام لـ 6 ضيوف', 'حمام سبا وخزانة ملابس']
+      }
+    ];
+
+    // =========================================================================
+    // 3. DINING, EXPERIENCES, 8-PERSON MANAGEMENT TEAM & GALLERY DATA
+    // =========================================================================
+    const DINING_VENUES = [
+      {
+        id: 'main-restaurant',
+        nameEn: 'Main Restaurant — L’Atelier d’Or',
+        nameFr: 'Restaurant Principal — L’Atelier d’Or',
+        nameAr: 'المطعم الرئيسي — لاتولييه دور',
+        hours: '07:00 AM – 11:00 PM',
+        img: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80',
+        descEn: 'Artisanal Lebanese & Mediterranean plates served amidst warm champagne drapery, carved stone arches, and morning light.',
+        descFr: 'Cuisine libanaise et méditerranéenne raffinée servie dans un cadre lumineux aux accents dorés.',
+        descAr: 'أطباق لبنانية ومتوسطية راقية في أجواء مشرقة تجمع بين الحجر الطبيعي واللمسات الذهبية.',
+        menuEn: ['Poached Halloumi, Wild Za’atar & Citrus Oil', 'Seared Mediterranean Sea Bass with Fennel', 'Orange Blossom & Pistachio Mille-Feuille'],
+        menuFr: ['Halloumi Poché, Zaatar Sauvage & Agrumes', 'Bar de Méditerranée Saisi au Fenouil', 'Mille-Feuille Fleur d’Oranger & Pistache'],
+        menuAr: ['حلومي مسلوق مع الزعتر البري وزيت الحمضيات', 'سمك القاروس المتوسطي مع الشمر', 'ميل فوي بماء الزهر والفستق الحلبي']
+      },
+      {
+        id: 'rooftop-restaurant',
+        nameEn: 'Rooftop Restaurant — Le Ciel de Beyrouth',
+        nameFr: 'Restaurant sur le Toit — Le Ciel de Beyrouth',
+        nameAr: 'مطعم السطح — لو سييل دو بيروت',
+        hours: '05:00 PM – 01:00 AM',
+        img: 'https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1000&q=80',
+        descEn: 'Sunset coastal grilling, botanical infusions, and lantern-lit evening dining overlooking Ain El Mreisseh and the sea.',
+        descFr: 'Grillades côtières au coucher du soleil, infusions botaniques et dîners étoilés face à la mer.',
+        descAr: 'مشاوي بحرية عند الغروب ومشروبات عطرية وعشاء مسائي بإطلالة بحرية ساحرة على عين المريسة.',
+        menuEn: ['Charcoal Octopus, Smoked Labneh & Capers', 'Prime Ribeye with Rosemary Sea Salt', 'Jasmine & Bergamot Evening Elixir'],
+        menuFr: ['Poulpe Grillé au Feu de Bois, Labneh Fumé', 'Côte de Bœuf à la Fleur de Sel & Romarin', 'Élixir du Soir Jasmin & Bergamote'],
+        menuAr: ['أخطبوط مشوي على الفحم مع لبنة مدخنة', 'ريب آي فاخر بملح البحر وإكليل الجبل', 'مشروب المساء بالياسمين والبرغموت']
+      },
+      {
+        id: 'lobby-lounge',
+        nameEn: 'Lobby Lounge — Salon Nerovelle',
+        nameFr: 'Salon du Hall — Salon Nerovelle',
+        nameAr: 'ردهة اللوبي — صالون نيروفيل',
+        hours: '08:00 AM – 11:30 PM',
+        img: 'https://images.unsplash.com/photo-1578474846511-04ba529f0b88?auto=format&fit=crop&w=1000&q=80',
+        descEn: 'Afternoon tea, Lebanese cardamom coffee, delicate pastries, and quiet conversation in plush velvet armchairs.',
+        descFr: 'Thé de l’après-midi, café à la cardamome, pâtisseries fines et instants feutrés.',
+        descAr: 'شاي ما بعد الظهيرة، قهوة بالهيل، وحلويات فاخرة في جلسات مخملية هادئة.',
+        menuEn: ['Afternoon Tea Tier with Rosewater Macarons', 'Cardamom Qahwa & Pistachio Ma’amoul', 'Signature Citrus & Mint Spritz'],
+        menuFr: ['Tea Time avec Macarons à l’Eau de Rose', 'Café à la Cardamome & Maamoul Pistache', 'Spritz Agrumes & Menthe Fraîche'],
+        menuAr: ['تشكيلة شاي ما بعد الظهيرة مع ماكارون الورد', 'قهوة بالهيل ومعمول الفستق', 'مشروب الحمضيات والنعناع المنعش']
+      },
+      {
+        id: 'room-service',
+        nameEn: '24-Hour In-Room Dining',
+        nameFr: 'Service en Chambre 24h/24',
+        nameAr: 'خدمة الغرف على مدار 24 ساعة',
+        hours: '24 Hours Daily',
+        img: 'https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=1000&q=80',
+        descEn: 'Discreet round-the-clock culinary service delivering breakfast trays, late-night comfort dishes, and private suite dining.',
+        descFr: 'Service discret 24h/24 : petits-déjeuners en suite, plats réconfortants et dîners privés.',
+        descAr: 'خدمة راقية وسريعة على مدار الساعة تشمل الفطور في الجناح والأطباق الخاصة في أي وقت.',
+        menuEn: ['Sunrise Lebanese Breakfast Tray', 'Truffle & Parmesan Club Sandwich', 'Warm Chocolate & Tahini Tart'],
+        menuFr: ['Plateau Petit-Déjeuner Libanais', 'Club Sandwich Truffe & Parmesan', 'Tarte Tiède Chocolat & Tahiné'],
+        menuAr: ['صينية فطور لبناني صباحية', 'كلوب ساندويش بالكمأة والبارميزان', 'تارت الشوكولاتة والطحينة الدافئة']
+      }
+    ];
+
+    const EXPERIENCES_LIST = [
+      {
+        id: 'pool',
+        titleEn: 'Swimming Pool',
+        titleFr: 'Piscine',
+        titleAr: 'حوض السباحة',
+        img: 'https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1000&q=80',
+        descEn: 'Temperature-controlled lap & leisure pool framed by ivory loungers, cabanas, and calm coastal light.',
+        descFr: 'Piscine à température maîtrisée entourée de transats ivoire, cabanas et lumière côtière apaisante.',
+        descAr: 'حوض سباحة بدرجة حرارة مثالية محاط بكراسي استرخاء عاجية وأجواء هادئة.'
+      },
+      {
+        id: 'spa',
+        titleEn: 'Luxury Spa',
+        titleFr: 'Spa de Luxe',
+        titleAr: 'السبا الفاخر',
+        img: 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1000&q=80',
+        descEn: 'Aromatic cedar & olive treatments, warm stone massages, and quiet relaxation suites guided by our Spa Director.',
+        descFr: 'Soins au cèdre et à l’huile d’olive, massages aux pierres chaudes et suites de détente.',
+        descAr: 'جلسات مساج بالأحجار الدافئة وعلاجات الأرز وزيت الزيتون في غرف استرخاء هادئة.'
+      },
+      {
+        id: 'fitness',
+        titleEn: 'Fitness Center',
+        titleFr: 'Centre de Fitness',
+        titleAr: 'النادي الرياضي',
+        img: 'https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=1000&q=80',
+        descEn: 'Intimate boutique fitness studio equipped with modern cardio, free weights, and stretching space for daily routines.',
+        descFr: 'Salle de fitness intimiste dotée d’équipements cardio modernes, poids libres et espace d’étirement.',
+        descAr: 'نادي رياضي أنيق مجهز بأجهزة كارديو وأوزان حرة ومساحة تمارين للحفاظ على نشاطك اليومي.'
+      },
+      {
+        id: 'private-events',
+        titleEn: 'Private Events',
+        titleFr: 'Événements Privés',
+        titleAr: 'الفعاليات الخاصة',
+        img: 'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1000&q=80',
+        descEn: 'Tailored galas, milestones, and intimate celebrations curated with custom menus and dedicated hospitality staff.',
+        descFr: 'Réceptions privées, anniversaires et célébrations sur mesure avec menus personnalisés.',
+        descAr: 'استضافة المناسبات الخاصة والاحتفالات الراقية بقوائم مخصصة وخدمة فندقية متكاملة.'
+      },
+      {
+        id: 'weddings',
+        titleEn: 'Wedding Services',
+        titleFr: 'Services Mariage',
+        titleAr: 'خدمات الأعراس',
+        img: 'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1000&q=80',
+        descEn: 'Romantic Beirut wedding receptions, bridal suite preparation, and refined banquet hospitality with personal coordination.',
+        descFr: 'Réceptions de mariage à Beyrouth, suite nuptiale et coordination dédiée pour une journée inoubliable.',
+        descAr: 'تنظيم حفلات الزفاف في بيروت مع جناح للعروسين وقوائم ضيافة راقية وتنسيق متكامل.'
+      },
+      {
+        id: 'business',
+        titleEn: 'Business Facilities',
+        titleFr: 'Espaces d’Affaires',
+        titleAr: 'مرافق الأعمال',
+        img: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=80',
+        descEn: 'Private boardrooms, high-speed connectivity, and executive catering for discreet meetings and diplomatic visits.',
+        descFr: 'Salons de réunion privés, connectivité haute performance et restauration exécutive.',
+        descAr: 'قاعات اجتماعات خاصة واتصال عالي السرعة وخدمات ضيافة لرجال الأعمال والوفود.'
+      }
+    ];
+
+    // All 8 Required Management Directory Profiles
+    const MANAGEMENT_TEAM = [
+      {
+        name: 'Adrian Khoury',
+        roleEn: 'General Manager',
+        roleFr: 'Directeur Général',
+        roleAr: 'المدير العام',
+        img: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        name: 'Elias Haddad',
+        roleEn: 'Head of Guest Relations',
+        roleFr: 'Responsable des Relations Clients',
+        roleAr: 'رئيس علاقات الضيوف',
+        img: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        name: 'Maya Nassar',
+        roleEn: 'Front Office Manager',
+        roleFr: 'Directrice de la Réception',
+        roleAr: 'مديرة الاستقبال الأمامي',
+        img: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        name: 'Karim Mansour',
+        roleEn: 'Executive Chef',
+        roleFr: 'Chef Exécutif',
+        roleAr: 'الشيف التنفيذي',
+        img: 'https://images.unsplash.com/photo-1583394293214-28ded15ee548?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        name: 'Sophie Rahal',
+        roleEn: 'Head of Housekeeping',
+        roleFr: 'Responsable de l’Étage',
+        roleAr: 'رئيسة التدبير الفندقي',
+        img: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        name: 'Nadim Farhat',
+        roleEn: 'Reservations Manager',
+        roleFr: 'Responsable des Réservations',
+        roleAr: 'مدير الحجوزات',
+        img: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        name: 'Layla Saad',
+        roleEn: 'Spa Director',
+        roleFr: 'Directrice du Spa',
+        roleAr: 'مديرة السبا',
+        img: 'https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?auto=format&fit=crop&w=600&q=80'
+      },
+      {
+        name: 'Rami Karam',
+        roleEn: 'Food & Beverage Manager',
+        roleFr: 'Directeur Restauration & Boissons',
+        roleAr: 'مدير الأغذية والمشروبات',
+        img: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=600&q=80'
+      }
+    ];
+
+    const HOTEL_GALLERY = [
+      { capEn: 'Ain El Mreisseh Boutique Facade & Terrace', capFr: 'Façade & Terrasse à Aïn el-Mreïssé', capAr: 'واجهة الفندق والتراس في عين المريسة', img: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1100&q=80' },
+      { capEn: 'Champagne & Ivory Presidential Suite', capFr: 'Suite Présidentielle Champagne & Ivoire', capAr: 'الجناح الرئاسي بألوان الشمبانيا والعاج', img: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1100&q=80' },
+      { capEn: 'L’Atelier d’Or Main Dining Room', capFr: 'Salle à Manger Principale L’Atelier d’Or', capAr: 'قاعة الطعام الرئيسية لاتولييه دور', img: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1100&q=80' },
+      { capEn: 'Serene Spa & Wellness Sanctuary', capFr: 'Sanctuaire Spa & Bien-Être', capAr: 'السبا والهدوء والاستجمام', img: 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1100&q=80' }
+    ];
+
+    // =========================================================================
+    // 4. STATE & PERSISTENCE (ROOMS, AVAILABILITY, RESERVATIONS)
+    // =========================================================================
+    let currentLang = localStorage.getItem('nv_lang') || 'en';
+    let currentView = 'home';
+    let preselectedRoomId = 'deluxe-room';
+
+    let roomsData = JSON.parse(localStorage.getItem('nv_rooms')) || JSON.parse(JSON.stringify(DEFAULT_ROOMS));
+    let reservationsData = JSON.parse(localStorage.getItem('nv_reservations')) || [
+      {
+        code: 'NV-5012',
+        roomId: 'junior-suite',
+        roomName: 'Junior Suite',
+        checkIn: '2026-12-10',
+        checkOut: '2026-12-13',
+        nights: 3,
+        guests: 2,
+        total: 960,
+        guestName: 'Tariq Chammaa',
+        guestEmail: 'tariq.chammaa@example.com',
+        guestPhone: '+961 71 220 441',
+        notes: 'Late arrival around 8 PM, quiet suite preferred.',
+        status: 'Confirmed'
+      }
+    ];
+
+    let lastBookingReceipt = null;
+
+    function persistHotelState() {
+      localStorage.setItem('nv_rooms', JSON.stringify(roomsData));
+      localStorage.setItem('nv_reservations', JSON.stringify(reservationsData));
+    }
+
+    // =========================================================================
+    // 5. LANGUAGE, NAVIGATION & HELPERS
+    // =========================================================================
+    function t(key) {
+      return (I18N[currentLang] && I18N[currentLang][key]) || I18N.en[key] || key;
+    }
+
+    function getRoomTitle(room) {
+      if (currentLang === 'fr') return room.nameFr || room.nameEn;
+      if (currentLang === 'ar') return room.nameAr || room.nameEn;
+      return room.nameEn;
+    }
+
+    function getRoomDesc(room) {
+      if (currentLang === 'fr') return room.descFr || room.descEn;
+      if (currentLang === 'ar') return room.descAr || room.descEn;
+      return room.descEn;
+    }
+
+    function getRoomAmenities(room) {
+      if (currentLang === 'fr') return room.amenitiesFr || room.amenitiesEn;
+      if (currentLang === 'ar') return room.amenitiesAr || room.amenitiesEn;
+      return room.amenitiesEn;
+    }
+
+    function applyLanguage() {
+      const html = document.documentElement;
+      html.setAttribute('lang', currentLang);
+      html.setAttribute('dir', currentLang === 'ar' ? 'rtl' : 'ltr');
+
+      document.querySelectorAll('.lang-pill').forEach(btn => {
+        const active = btn.getAttribute('data-lang-btn') === currentLang;
+        btn.classList.toggle('bg-gold', active);
+        btn.classList.toggle('text-espresso-dark', active);
+        btn.classList.toggle('font-bold', active);
+        btn.classList.toggle('text-champagne', !active);
+      });
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (I18N[currentLang] && I18N[currentLang][key]) {
+          el.textContent = I18N[currentLang][key];
+        }
+      });
+    }
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      localStorage.setItem('nv_lang', lang);
+      applyLanguage();
+      renderView(currentView);
+    }
+
+    function navigateTo(view, opts = {}) {
+      currentView = view;
+      if (opts.roomId) preselectedRoomId = opts.roomId;
+
+      document.querySelectorAll('.nav-link').forEach(el => {
+        const active = el.getAttribute('data-nav') === view;
+        el.classList.toggle('text-gold-dark', active);
+        el.classList.toggle('text-espresso/75', !active);
+      });
+
+      renderView(view);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleMobileDrawer() {
+      document.getElementById('mobileDrawer').classList.toggle('hidden');
+    }
+
+    function initRevealItems() {
+      const obs = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            e.target.classList.add('is-visible');
+            obs.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      document.querySelectorAll('.reveal-item').forEach(el => obs.observe(el));
+    }
+
+    // =========================================================================
+    // 6. PAGE RENDERERS
+    // =========================================================================
+    function renderView(view) {
+      const root = document.getElementById('appRoot');
+      switch (view) {
+        case 'home': root.innerHTML = getHomeHTML(); break;
+        case 'rooms': root.innerHTML = getRoomsHTML(); break;
+        case 'dining': root.innerHTML = getDiningHTML(); break;
+        case 'experiences': root.innerHTML = getExperiencesHTML(); break;
+        case 'about': root.innerHTML = getAboutHTML(); break;
+        case 'contact': root.innerHTML = getContactHTML(); break;
+        case 'booking': root.innerHTML = getBookingHTML(); updateBookingEstimate(); break;
+        case 'admin': root.innerHTML = getAdminHTML(); break;
+        default: root.innerHTML = getHomeHTML();
+      }
+      setTimeout(initRevealItems, 30);
+    }
+
+    // -------------------- HOMEPAGE --------------------
+    function getHomeHTML() {
+      const featuredRooms = roomsData.filter(r => r.featured).slice(0, 3);
+
+      return `
+        <div class="view-panel">
+          <!-- FULL-SCREEN CINEMATIC HERO -->
+          <section class="relative min-h-[88vh] flex items-center overflow-hidden bg-espresso-dark">
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1920&q=85"
+                 alt="The Nerovelle Beirut Luxury Boutique Hotel"
+                 class="absolute inset-0 w-full h-full object-cover brightness-[0.54] scale-105" />
+            <div class="absolute inset-0 bg-gradient-to-t from-espresso-dark/90 via-espresso-dark/35 to-espresso-dark/45"></div>
+
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
+              <div class="max-w-3xl space-y-5">
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-espresso-dark/70 border border-gold/50 text-gold-light text-xs font-bold uppercase tracking-[0.22em]">
+                  ${t('top_loc')}
+                </span>
+                <h1 class="font-serif-lux text-6xl sm:text-7xl lg:text-8xl font-bold text-white leading-[0.98]">
+                  ${t('hotel_name')}
+                  <span class="block text-gold-light italic text-3xl sm:text-5xl mt-3 font-normal">${t('tagline')}</span>
+                </h1>
+                <p class="text-base sm:text-lg text-champagne/90 max-w-2xl leading-relaxed">
+                  ${t('hero_sub')}
+                </p>
+
+                <div class="flex flex-wrap gap-4 pt-3">
+                  <button onclick="navigateTo('booking')" class="btn-gold px-8 py-4 rounded-xl text-xs sm:text-sm font-extrabold uppercase tracking-wider">
+                    ${t('book_now')}
+                  </button>
+                  <button onclick="navigateTo('rooms')" class="px-8 py-4 rounded-xl bg-espresso-dark/75 hover:bg-espresso-soft border border-gold/40 text-champagne text-xs sm:text-sm font-semibold uppercase tracking-wider transition-colors">
+                    ${t('explore_rooms')}
+                  </button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- HOTEL INTRODUCTION -->
+          <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal-item">
+              <div class="lg:col-span-6 space-y-4">
+                <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-gold-dark">${t('intro_eyebrow')}</span>
+                <h2 class="font-serif-lux text-4xl sm:text-5xl font-bold text-espresso-dark leading-tight">${t('intro_title')}</h2>
+                <p class="text-espresso/80 text-base leading-relaxed">${t('intro_body')}</p>
+                <div class="flex flex-wrap gap-3 pt-2">
+                  <button onclick="navigateTo('about')" class="btn-gold px-6 py-3 rounded-xl text-xs font-extrabold uppercase tracking-wider">
+                    ${t('nav_about')}
+                  </button>
+                  <button onclick="navigateTo('experiences')" class="px-6 py-3 rounded-xl bg-champagne hover:bg-champagneDeep border border-gold/30 text-xs font-bold text-espresso-dark">
+                    ${t('nav_experiences')}
+                  </button>
+                </div>
+              </div>
+              <div class="lg:col-span-6">
+                <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1100&q=80"
+                     alt="Suite Interior at The Nerovelle Beirut"
+                     class="rounded-3xl h-96 w-full object-cover border border-gold/30 shadow-xl" />
+              </div>
+            </div>
+          </section>
+
+          <!-- FEATURED ROOMS -->
+          <section class="bg-champagne border-y border-champagneDeep py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 reveal-item">
+                <div>
+                  <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-gold-dark">${t('feat_rooms_eyebrow')}</span>
+                  <h2 class="font-serif-lux text-4xl sm:text-5xl font-bold text-espresso-dark mt-1">${t('feat_rooms_title')}</h2>
+                </div>
+                <button onclick="navigateTo('rooms')" class="text-sm font-bold text-gold-dark hover:underline self-start sm:self-auto">
+                  ${t('view_all_rooms')}
+                </button>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+                ${featuredRooms.map(room => `
+                  <div class="reveal-item bg-ivory border border-gold/25 rounded-3xl overflow-hidden shadow-md flex flex-col justify-between">
+                    <div>
+                      <div class="h-56 overflow-hidden">
+                        <img src="${room.img}" alt="${getRoomTitle(room)}" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+                      </div>
+                      <div class="p-6 space-y-3">
+                        <div class="flex items-baseline justify-between gap-2">
+                          <h3 class="font-serif-lux text-3xl font-bold text-espresso-dark">${getRoomTitle(room)}</h3>
+                          <span class="font-serif-lux text-2xl font-bold text-gold-dark">$${room.price}<span class="text-xs font-sans text-espresso/65"> ${t('per_night')}</span></span>
+                        </div>
+                        <p class="text-xs text-espresso/75 leading-relaxed line-clamp-2">${getRoomDesc(room)}</p>
+                      </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                      <button onclick="navigateTo('booking', { roomId: '${room.id}' })" class="btn-gold w-full py-3 rounded-xl text-xs font-extrabold uppercase tracking-wider">
+                        ${t('reserve_room')}
+                      </button>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </section>
+
+          <!-- SIGNATURE AMENITIES -->
+          <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 reveal-item">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+              <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-gold-dark">${t('amenities_eyebrow')}</span>
+              <h2 class="font-serif-lux text-4xl sm:text-5xl font-bold text-espresso-dark mt-1">${t('amenities_title')}</h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              ${[
+                { icon: '✦', tEn: '24/7 Butler & Concierge', tFr: 'Majordome & Conciergerie 24h', tAr: 'كونسيرج وبتلر على مدار الساعة', dEn: 'Tailored itineraries, private transfers, and effortless arrival.', dFr: 'Itinéraires sur mesure et transferts privés.', dAr: 'تنسيق كامل للرحلات والنقل الخاص.' },
+                { icon: '◈', tEn: 'Mediterranean Spa & Pool', tFr: 'Spa & Piscine Méditerranée', tAr: 'سبا وحوض سباحة فاخر', dEn: 'Restorative cedar treatments and tranquil swimming.', dFr: 'Soins apaisants et bassin élégant.', dAr: 'علاجات استرخاء وحوض سباحة هادئ.' },
+                { icon: '❖', tEn: 'Rooftop & Atelier Dining', tFr: 'Tables sur le Toit & Atelier', tAr: 'مطاعم السطح والضيافة الفاخرة', dEn: 'Levantine and coastal flavors overlooking Beirut.', dFr: 'Saveurs levantines face à Beyrouth.', dAr: 'نكهات متوسطية ولبنانية بإطلالة مميزة.' },
+                { icon: '✧', tEn: 'Private Events & Executive', tFr: 'Réceptions & Espaces Pro', tAr: 'مناسبات خاصة وقاعات أعمال', dEn: 'Refined venues for weddings, galas, and meetings.', dFr: 'Cadres élégants pour mariages et réunions.', dAr: 'مساحات راقية للأعراس والاجتماعات.' }
+              ].map(a => `
+                <div class="bg-champagne/70 border border-gold/25 rounded-2xl p-6 space-y-2.5">
+                  <span class="text-2xl text-gold-dark">${a.icon}</span>
+                  <h3 class="font-serif-lux text-2xl font-bold text-espresso-dark">${currentLang === 'fr' ? a.tFr : (currentLang === 'ar' ? a.tAr : a.tEn)}</h3>
+                  <p class="text-xs text-espresso/75 leading-relaxed">${currentLang === 'fr' ? a.dFr : (currentLang === 'ar' ? a.dAr : a.dEn)}</p>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+
+          <!-- DINING HIGHLIGHTS -->
+          <section class="bg-espresso-dark text-champagne py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 reveal-item">
+                <div>
+                  <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-gold-light">${t('dining_eyebrow')}</span>
+                  <h2 class="font-serif-lux text-4xl sm:text-5xl font-bold text-white mt-1">${t('dining_title')}</h2>
+                </div>
+                <button onclick="navigateTo('dining')" class="text-sm font-bold text-gold-light hover:underline self-start sm:self-auto">
+                  ${t('view_dining')}
+                </button>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-7">
+                ${DINING_VENUES.slice(0, 2).map(d => `
+                  <div class="reveal-item bg-espresso-soft border border-gold/25 rounded-3xl overflow-hidden grid grid-cols-1 sm:grid-cols-12">
+                    <div class="sm:col-span-5 h-56 sm:h-auto">
+                      <img src="${d.img}" alt="${d.nameEn}" class="w-full h-full object-cover" />
+                    </div>
+                    <div class="sm:col-span-7 p-6 flex flex-col justify-between space-y-3">
+                      <div>
+                        <span class="text-[11px] font-bold uppercase text-gold-light">${d.hours}</span>
+                        <h3 class="font-serif-lux text-2xl font-bold text-white mt-1">${currentLang === 'fr' ? d.nameFr : (currentLang === 'ar' ? d.nameAr : d.nameEn)}</h3>
+                        <p class="text-xs text-champagne/80 mt-2 leading-relaxed">${currentLang === 'fr' ? d.descFr : (currentLang === 'ar' ? d.descAr : d.descEn)}</p>
+                      </div>
+                      <button onclick="navigateTo('dining')" class="text-xs font-extrabold uppercase tracking-wider text-gold-light hover:underline self-start">
+                        ${t('view_dining')}
+                      </button>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </section>
+
+          <!-- TESTIMONIALS & SPECIAL OFFERS -->
+          <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 space-y-16">
+            <!-- Guest Testimonials -->
+            <div class="reveal-item">
+              <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-gold-dark">${t('reviews_eyebrow')}</span>
+              <h2 class="font-serif-lux text-4xl sm:text-5xl font-bold text-espresso-dark mt-1 mb-8">${t('reviews_title')}</h2>
+
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                ${[
+                  {
+                    guest: 'Claire Beaumont',
+                    origin: 'Paris • Executive Suite',
+                    quoteEn: 'From the champagne welcome in Ain El Mreisseh to the quiet rooftop evenings, The Nerovelle feels like a private home in Beirut.',
+                    quoteFr: 'De l’accueil chaleureux à Aïn el-Mreïssé aux soirées paisibles sur le toit, The Nerovelle offre une élégance rare à Beyrouth.',
+                    quoteAr: 'من الاستقبال الراقي في عين المريسة إلى أمسيات السطح الهادئة، يشعرك لو نيروفيل وكأنه منزلك الخاص في بيروت.'
+                  },
+                  {
+                    guest: 'Fadi & Nadine Salameh',
+                    origin: 'Beirut & London • Junior Suite',
+                    quoteEn: 'Warm stone, serene lighting, and attentive staff who remember every detail without ever intruding.',
+                    quoteFr: 'Pierres dorées, atmosphère apaisante et équipe attentive à chaque détail avec discrétion.',
+                    quoteAr: 'تصميم راقٍ وأجواء مريحة وفريق ضيافة يهتم بأدق التفاصيل بكل رقي وهدوء.'
+                  },
+                  {
+                    guest: 'Marc Al-Khoury',
+                    origin: 'Dubai • Presidential Suite',
+                    quoteEn: 'Ideal for both executive focus and unwinding by the coast. The culinary craft and calm atmosphere set it apart.',
+                    quoteFr: 'Idéal pour allier rendez-vous d’affaires et détente face à la mer, avec une table remarquable.',
+                    quoteAr: 'مثالي لرحلات العمل والاستجمام قرب البحر مع مستوى ضيافة ومأكولات استثنائي.'
+                  }
+                ].map(item => `
+                  <div class="bg-champagne/65 border border-gold/25 rounded-3xl p-7 space-y-4">
+                    <div class="text-gold-dark text-sm">★★★★★</div>
+                    <p class="font-serif-lux italic text-xl text-espresso-dark leading-relaxed">
+                      “${currentLang === 'fr' ? item.quoteFr : (currentLang === 'ar' ? item.quoteAr : item.quoteEn)}”
+                    </p>
+                    <div class="pt-3 border-t border-gold/20">
+                      <p class="font-bold text-sm text-espresso-dark">${item.guest}</p>
+                      <p class="text-xs text-gold-dark">${item.origin}</p>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+
+            <!-- Seasonal Special Offers -->
+            <div class="reveal-item bg-champagne border border-gold/35 rounded-3xl p-8 sm:p-10">
+              <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+                <div>
+                  <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-gold-dark">${t('offers_eyebrow')}</span>
+                  <h2 class="font-serif-lux text-4xl sm:text-5xl font-bold text-espresso-dark mt-1">${t('offers_title')}</h2>
+                </div>
+                <button onclick="navigateTo('booking')" class="btn-gold px-6 py-3 rounded-xl text-xs font-extrabold uppercase tracking-wider self-start md:self-auto">
+                  ${t('book_now')}
+                </button>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                ${[
+                  {
+                    badgeEn: 'STAY 4 NIGHTS, PAY 3',
+                    badgeFr: '4 NUITS AU PRIX DE 3',
+                    badgeAr: 'أقم 4 ليالٍ وادفع لـ 3',
+                    tEn: 'Beirut Coastal Escape',
+                    tFr: 'Escapade Côtier à Beyrouth',
+                    tAr: 'إقامة بيروت الساحلية',
+                    dEn: 'Includes daily atelier breakfast and priority rooftop table booking.',
+                    dFr: 'Inclut le petit-déjeuner et une table prioritaire sur le toit.',
+                    dAr: 'تشمل إفطاراً يومياً وأولوية حجز في مطعم السطح.'
+                  },
+                  {
+                    badgeEn: 'COUPLES RETREAT',
+                    badgeFr: 'SÉJOUR ROMANTIQUE',
+                    badgeAr: 'إقامة الأزواج الخاصة',
+                    tEn: 'Suites & Cedar Spa Ritual',
+                    tFr: 'Suites & Rituel Spa au Cèdre',
+                    tAr: 'الأجنحة وطقوس السبا',
+                    dEn: 'Junior or Executive Suite with 60-minute couples relaxation ritual.',
+                    dFr: 'Suite Junior ou Executive avec rituel détente de 60 minutes.',
+                    dAr: 'جناح جونيور أو تنفيذي مع جلسة سبا واسترخاء لمدة 60 دقيقة.'
+                  },
+                  {
+                    badgeEn: 'EXECUTIVE PRIVILEGE',
+                    badgeFr: 'OFFRE AFFAIRES',
+                    badgeAr: 'عرض رجال الأعمال',
+                    tEn: 'Flexible Executive Stay',
+                    tFr: 'Séjour Executive Flexible',
+                    tAr: 'إقامة الأعمال المرنة',
+                    dEn: 'Complimentary pressing for two garments and quiet boardroom hours.',
+                    dFr: 'Repassage offert pour deux pièces et accès salon d’affaires.',
+                    dAr: 'كيّ مجاني لقطعتين واستخدام قاعة الأعمال.'
+                  }
+                ].map(o => `
+                  <div class="bg-ivory border border-gold/25 rounded-2xl p-6 space-y-3">
+                    <span class="inline-block px-3 py-1 rounded-full bg-espresso-dark text-gold-light text-[10px] font-extrabold uppercase tracking-wider">
+                      ${currentLang === 'fr' ? o.badgeFr : (currentLang === 'ar' ? o.badgeAr : o.badgeEn)}
+                    </span>
+                    <h3 class="font-serif-lux text-2xl font-bold text-espresso-dark">
+                      ${currentLang === 'fr' ? o.tFr : (currentLang === 'ar' ? o.tAr : o.tEn)}
+                    </h3>
+                    <p class="text-xs text-espresso/75 leading-relaxed">
+                      ${currentLang === 'fr' ? o.dFr : (currentLang === 'ar' ? o.dAr : o.dEn)}
+                    </p>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    // -------------------- ROOMS & SUITES --------------------
+    function getRoomsHTML() {
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-12">
+          <div class="max-w-3xl space-y-3">
+            <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-gold-dark">${t('nav_rooms')}</span>
+            <h1 class="font-serif-lux text-5xl sm:text-6xl font-bold text-espresso-dark leading-none">${t('rooms_page_title')}</h1>
+            <p class="text-espresso/75 text-base">${t('rooms_page_sub')}</p>
+          </div>
+
+          <div class="space-y-8">
+            ${roomsData.map(room => {
+              const amens = getRoomAmenities(room);
+              return `
+                <div class="reveal-item bg-champagne/60 border border-gold/30 rounded-3xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 shadow-md">
+                  <div class="lg:col-span-5 h-72 lg:h-auto">
+                    <img src="${room.img}" alt="${getRoomTitle(room)}" class="w-full h-full object-cover" />
+                  </div>
+                  <div class="lg:col-span-7 p-7 sm:p-9 flex flex-col justify-between space-y-6">
+                    <div class="space-y-3">
+                      <div class="flex flex-wrap items-baseline justify-between gap-2">
+                        <h2 class="font-serif-lux text-3xl sm:text-4xl font-bold text-espresso-dark">${getRoomTitle(room)}</h2>
+                        <span class="font-serif-lux text-3xl font-bold text-gold-dark">$${room.price}<span class="text-xs font-sans text-espresso/65"> ${t('per_night')}</span></span>
+                      </div>
+
+                      <div class="flex flex-wrap gap-3 text-xs font-semibold text-espresso/75">
+                        <span>✦ ${room.capacity} ${t('guests_lbl')}</span>
+                        <span>•</span>
+                        <span>✦ ${room.sizeSqm} m²</span>
+                        <span>•</span>
+                        <span class="text-gold-dark font-bold">${room.availableCount} ${currentLang === 'fr' ? 'disponibles' : (currentLang === 'ar' ? 'غرف متاحة' : 'rooms available')}</span>
+                      </div>
+
+                      <p class="text-sm text-espresso/80 leading-relaxed">${getRoomDesc(room)}</p>
+
+                      <div class="flex flex-wrap gap-2 pt-1">
+                        ${amens.map(a => `<span class="px-3 py-1 rounded-full bg-ivory border border-gold/25 text-xs text-espresso-dark font-medium">${a}</span>`).join('')}
+                      </div>
+                    </div>
+
+                    <div class="flex flex-wrap gap-3 pt-2">
+                      <button onclick="navigateTo('booking', { roomId: '${room.id}' })" class="btn-gold px-7 py-3.5 rounded-xl text-xs font-extrabold uppercase tracking-wider">
+                        ${t('reserve_room')} — $${room.price}${t('per_night')}
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // -------------------- DINING --------------------
+    function getDiningHTML() {
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-12">
+          <div class="max-w-3xl space-y-3">
+            <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-gold-dark">${t('nav_dining')}</span>
+            <h1 class="font-serif-lux text-5xl sm:text-6xl font-bold text-espresso-dark leading-none">${t('dining_page_title')}</h1>
+            <p class="text-espresso/75 text-base">${t('dining_page_sub')}</p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            ${DINING_VENUES.map(d => {
+              const items = currentLang === 'fr' ? d.menuFr : (currentLang === 'ar' ? d.menuAr : d.menuEn);
+              return `
+                <div class="reveal-item bg-champagne/65 border border-gold/30 rounded-3xl overflow-hidden shadow-md flex flex-col justify-between">
+                  <div>
+                    <div class="h-60 overflow-hidden">
+                      <img src="${d.img}" alt="${d.nameEn}" class="w-full h-full object-cover" />
+                    </div>
+                    <div class="p-7 space-y-4">
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="text-xs font-extrabold uppercase tracking-wider text-gold-dark">${d.hours}</span>
+                      </div>
+                      <h2 class="font-serif-lux text-3xl font-bold text-espresso-dark">${currentLang === 'fr' ? d.nameFr : (currentLang === 'ar' ? d.nameAr : d.nameEn)}</h2>
+                      <p class="text-sm text-espresso/80 leading-relaxed">${currentLang === 'fr' ? d.descFr : (currentLang === 'ar' ? d.descAr : d.descEn)}</p>
+                      <div class="border-t border-gold/25 pt-4 space-y-1.5">
+                        <p class="text-xs font-extrabold uppercase tracking-wider text-espresso-dark">
+                          ${currentLang === 'fr' ? 'Sélection de la Carte' : (currentLang === 'ar' ? 'مختارات من القائمة' : 'Signature Menu Highlights')}
+                        </p>
+                        <ul class="text-xs text-espresso/85 space-y-1">
+                          ${items.map(m => `<li>✦ ${m}</li>`).join('')}
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="px-7 pb-7">
+                    <a href="https://wa.me/96170321654?text=${encodeURIComponent('Hello The Nerovelle Beirut! I would like to reserve a dining table at ' + d.nameEn)}" target="_blank" rel="noopener"
+                       class="btn-gold block text-center py-3 rounded-xl text-xs font-extrabold uppercase tracking-wider">
+                      ${currentLang === 'fr' ? 'Réserver une Table' : (currentLang === 'ar' ? 'احجز طاولة' : 'Reserve Dining Table')}
+                    </a>
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // -------------------- EXPERIENCES --------------------
+    function getExperiencesHTML() {
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-12">
+          <div class="max-w-3xl space-y-3">
+            <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-gold-dark">${t('nav_experiences')}</span>
+            <h1 class="font-serif-lux text-5xl sm:text-6xl font-bold text-espresso-dark leading-none">${t('exp_page_title')}</h1>
+            <p class="text-espresso/75 text-base">${t('exp_page_sub')}</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+            ${EXPERIENCES_LIST.map(ex => `
+              <div class="reveal-item bg-champagne/65 border border-gold/30 rounded-3xl overflow-hidden shadow-md flex flex-col justify-between">
+                <div>
+                  <div class="h-56 overflow-hidden">
+                    <img src="${ex.img}" alt="${ex.titleEn}" class="w-full h-full object-cover" />
+                  </div>
+                  <div class="p-6 space-y-2.5">
+                    <h2 class="font-serif-lux text-3xl font-bold text-espresso-dark">
+                      ${currentLang === 'fr' ? ex.titleFr : (currentLang === 'ar' ? ex.titleAr : ex.titleEn)}
+                    </h2>
+                    <p class="text-xs text-espresso/80 leading-relaxed">
+                      ${currentLang === 'fr' ? ex.descFr : (currentLang === 'ar' ? ex.descAr : ex.descEn)}
+                    </p>
+                  </div>
+                </div>
+                <div class="px-6 pb-6">
+                  <button onclick="navigateTo('contact')" class="w-full py-2.5 rounded-xl bg-ivory hover:bg-champagneDeep border border-gold/35 text-xs font-bold text-espresso-dark transition-colors">
+                    ${currentLang === 'fr' ? 'Demander des Détails' : (currentLang === 'ar' ? 'استفسر عن التفاصيل' : 'Inquire With Concierge')}
+                  </button>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // -------------------- ABOUT US (STORY, PHILOSOPHY, 8-MEMBER TEAM, GALLERY) --------------------
+    function getAboutHTML() {
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-16">
+          <div class="max-w-3xl space-y-3">
+            <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-gold-dark">${t('nav_about')}</span>
+            <h1 class="font-serif-lux text-5xl sm:text-6xl font-bold text-espresso-dark leading-none">${t('about_page_title')}</h1>
+          </div>
+
+          <div class="bg-champagne border border-gold/30 rounded-3xl p-8 sm:p-10 space-y-4">
+            <h2 class="font-serif-lux text-3xl sm:text-4xl font-bold text-espresso-dark">${t('about_story_t')}</h2>
+            <p class="text-espresso/85 leading-relaxed max-w-4xl">${t('about_story_b')}</p>
+          </div>
+
+          <!-- Management Directory (All 8 Named Leaders) -->
+          <div class="space-y-6">
+            <h2 class="font-serif-lux text-4xl font-bold text-espresso-dark">${t('team_title')}</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              ${MANAGEMENT_TEAM.map(m => `
+                <div class="reveal-item bg-champagne/65 border border-gold/25 rounded-2xl overflow-hidden shadow-sm">
+                  <img src="${m.img}" alt="${m.name}" class="h-60 w-full object-cover object-top" />
+                  <div class="p-5">
+                    <h3 class="font-serif-lux text-2xl font-bold text-espresso-dark">${m.name}</h3>
+                    <p class="text-xs font-bold text-gold-dark mt-0.5">
+                      ${currentLang === 'fr' ? m.roleFr : (currentLang === 'ar' ? m.roleAr : m.roleEn)}
+                    </p>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <!-- Hotel Gallery with Lightbox -->
+          <div class="space-y-6">
+            <h2 class="font-serif-lux text-4xl font-bold text-espresso-dark">${t('gallery_title')}</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              ${HOTEL_GALLERY.map(g => {
+                const cap = currentLang === 'fr' ? g.capFr : (currentLang === 'ar' ? g.capAr : g.capEn);
+                return `
+                  <div onclick="openLightbox('${g.img}', '${cap.replace(/'/g, "\\'")}')" class="cursor-pointer rounded-2xl overflow-hidden border border-gold/30 shadow-sm group">
+                    <img src="${g.img}" alt="${cap}" class="h-56 w-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                    <div class="p-3.5 bg-champagne text-xs font-bold text-espresso-dark">${cap}</div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // -------------------- CONTACT --------------------
+    function getContactHTML() {
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-10">
+          <div class="max-w-3xl space-y-3">
+            <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-gold-dark">${t('nav_contact')}</span>
+            <h1 class="font-serif-lux text-5xl sm:text-6xl font-bold text-espresso-dark leading-none">${t('contact_page_title')}</h1>
+            <p class="text-espresso/75 text-base">${t('contact_page_sub')}</p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-5 space-y-6">
+              <div class="bg-champagne border border-gold/30 rounded-3xl p-7 space-y-4">
+                <p class="text-xs font-extrabold uppercase text-gold-dark">${t('hotel_name')}</p>
+                <a href="tel:+96170321654" dir="ltr" class="block font-serif-lux text-3xl font-bold text-espresso-dark hover:text-gold-dark">+961 70 321 654</a>
+                <p class="text-sm text-espresso/80">✉️ reservations@nerovelle.example</p>
+                <p class="text-sm text-espresso/80">📍 Ain El Mreisseh, Beirut</p>
+                <p class="text-sm text-espresso/80">📸 <a href="https://instagram.com/nerovellebeirut" target="_blank" rel="noopener" class="text-gold-dark font-bold">@nerovellebeirut</a></p>
+                <p class="text-xs font-semibold text-espresso/70 pt-2 border-t border-gold/20">${t('top_checkin')}</p>
+                <a href="https://wa.me/96170321654" target="_blank" rel="noopener" class="btn-gold block text-center py-3 rounded-xl text-xs font-extrabold uppercase tracking-wider">
+                  WhatsApp Concierge
+                </a>
+              </div>
+
+              <div class="h-60 rounded-3xl overflow-hidden border border-gold/30 shadow-sm">
+                <iframe title="The Nerovelle Beirut Ain El Mreisseh Map"
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=35.4850%2C33.8960%2C35.4980%2C33.9040&layer=mapnik&marker=33.9000%2C35.4915"
+                        class="w-full h-full" loading="lazy"></iframe>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 bg-champagne/70 border border-gold/30 rounded-3xl p-8">
+              <h2 class="font-serif-lux text-3xl font-bold text-espresso-dark mb-6">
+                ${currentLang === 'fr' ? 'Envoyer un Message' : (currentLang === 'ar' ? 'أرسل رسالة' : 'Send an Inquiry')}
+              </h2>
+              <form onsubmit="handleHotelContact(event)" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-bold text-espresso-dark mb-1">Full Name *</label>
+                    <input type="text" required class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/30 text-sm" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold text-espresso-dark mb-1">Email *</label>
+                    <input type="email" required class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/30 text-sm" />
+                  </div>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-espresso-dark mb-1">Message *</label>
+                  <textarea rows="5" required class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/30 text-sm"></textarea>
+                </div>
+                <button type="submit" class="btn-gold px-8 py-4 rounded-xl text-xs font-extrabold uppercase tracking-wider">
+                  ${currentLang === 'fr' ? 'Envoyer' : (currentLang === 'ar' ? 'إرسال الطلب' : 'Submit Inquiry')}
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function handleHotelContact(e) {
+      e.preventDefault();
+      e.target.reset();
+      showToast('Inquiry Received', 'Our team at The Nerovelle Beirut will respond promptly.');
+    }
+
+    // -------------------- LUXURY BOOKING SYSTEM --------------------
+    function getBookingHTML() {
+      const todayStr = new Date().toISOString().split('T')[0];
+      const tomorrowStr = new Date(Date.now() + 86400000).toISOString().split('T')[0];
+
+      return `
+        <div class="view-panel max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-8">
+          <div class="space-y-2">
+            <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-gold-dark">${t('book_now')}</span>
+            <h1 class="font-serif-lux text-5xl sm:text-6xl font-bold text-espresso-dark leading-none">${t('booking_page_title')}</h1>
+            <p class="text-espresso/75 text-base">${t('booking_page_sub')}</p>
+          </div>
+
+          ${lastBookingReceipt ? `
+            <div class="bg-espresso-dark text-champagne border-2 border-gold rounded-3xl p-7 space-y-4 shadow-xl">
+              <div class="flex flex-wrap items-center justify-between gap-2 border-b border-gold/25 pb-4">
+                <div>
+                  <span class="text-xs font-extrabold uppercase text-gold-light">Reservation Confirmed</span>
+                  <h2 class="font-serif-lux text-3xl font-bold text-white">${lastBookingReceipt.guestName} — ${lastBookingReceipt.code}</h2>
+                </div>
+                <span class="bg-gold text-espresso-dark px-3 py-1 rounded-full text-xs font-extrabold">$${lastBookingReceipt.total} (${lastBookingReceipt.nights} ${lastBookingReceipt.nights > 1 ? 'Nights' : 'Night'})</span>
+              </div>
+              <p class="text-xs text-champagne/85">
+                <strong>${lastBookingReceipt.roomName}</strong> • ${lastBookingReceipt.checkIn} → ${lastBookingReceipt.checkOut} • ${lastBookingReceipt.guests} Guests • Sent to <strong>reservations@nerovelle.example</strong>
+              </p>
+              <a href="https://wa.me/96170321654?text=${encodeURIComponent(`Hello The Nerovelle Beirut! Booking ${lastBookingReceipt.code} for ${lastBookingReceipt.guestName}: ${lastBookingReceipt.roomName}, ${lastBookingReceipt.checkIn} to ${lastBookingReceipt.checkOut}.`)}" target="_blank" rel="noopener"
+                 class="btn-gold inline-block px-6 py-3 rounded-xl text-xs font-extrabold uppercase tracking-wider">
+                Confirm via WhatsApp Concierge
+              </a>
+            </div>
+          ` : ''}
+
+          <form onsubmit="handleRoomBooking(event)" class="bg-champagne/70 border border-gold/30 rounded-3xl p-6 sm:p-10 space-y-6 shadow-lg">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-espresso-dark mb-1">Check-In Date *</label>
+                <input type="date" id="bkCheckIn" required value="${todayStr}" onchange="updateBookingEstimate()" class="w-full px-3.5 py-3 rounded-xl bg-ivory border border-gold/30 text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-espresso-dark mb-1">Check-Out Date *</label>
+                <input type="date" id="bkCheckOut" required value="${tomorrowStr}" onchange="updateBookingEstimate()" class="w-full px-3.5 py-3 rounded-xl bg-ivory border border-gold/30 text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-espresso-dark mb-1">Guests *</label>
+                <select id="bkGuests" onchange="updateBookingEstimate()" class="w-full px-3.5 py-3 rounded-xl bg-ivory border border-gold/30 text-sm">
+                  <option value="1">1 Guest</option>
+                  <option value="2" selected>2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-espresso-dark mb-1">Room / Suite Category *</label>
+                <select id="bkRoomSelect" onchange="updateBookingEstimate()" class="w-full px-3.5 py-3 rounded-xl bg-ivory border border-gold/30 text-sm font-semibold">
+                  ${roomsData.map(r => `
+                    <option value="${r.id}" ${r.id === preselectedRoomId ? 'selected' : ''}>
+                      ${r.nameEn} — $${r.price}/night (${r.availableCount} left)
+                    </option>
+                  `).join('')}
+                </select>
+              </div>
+            </div>
+
+            <!-- Live Availability & Total Banner -->
+            <div id="bookingEstimateBox" class="bg-ivory border border-gold/35 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-4 text-sm"></div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-espresso-dark mb-1">Full Name *</label>
+                <input type="text" id="bkName" required placeholder="e.g. Elena Karam" class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/30 text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-espresso-dark mb-1">Phone / WhatsApp *</label>
+                <input type="tel" id="bkPhone" required dir="ltr" placeholder="+961 70 321 654" class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/30 text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-espresso-dark mb-1">Email *</label>
+                <input type="email" id="bkEmail" required placeholder="guest@example.com" class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/30 text-sm" />
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-espresso-dark mb-1">Special Requests (Arrival time, transfer, dietary notes)</label>
+              <textarea id="bkNotes" rows="3" class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/30 text-sm"></textarea>
+            </div>
+
+            <button type="submit" class="btn-gold w-full py-4 rounded-xl text-sm font-extrabold uppercase tracking-wider">
+              Submit Reservation Request
+            </button>
+          </form>
+        </div>
+      `;
+    }
+
+    function updateBookingEstimate() {
+      const box = document.getElementById('bookingEstimateBox');
+      const roomSel = document.getElementById('bkRoomSelect');
+      const inEl = document.getElementById('bkCheckIn');
+      const outEl = document.getElementById('bkCheckOut');
+      if (!box || !roomSel || !inEl || !outEl) return;
+
+      const room = roomsData.find(r => r.id === roomSel.value) || roomsData[0];
+      const d1 = new Date(inEl.value);
+      const d2 = new Date(outEl.value);
+      const diffDays = Math.max(1, Math.round((d2 - d1) / 86400000));
+      const total = diffDays * room.price;
+
+      const availBadge = room.availableCount > 0
+        ? `<span class="text-emerald-800 font-bold">✓ Available (${room.availableCount} rooms remaining)</span>`
+        : `<span class="text-rose-700 font-bold">✕ Sold Out for selected category</span>`;
+
+      box.innerHTML = `
+        <div>${availBadge} • <strong>${diffDays}</strong> ${diffDays > 1 ? 'Nights' : 'Night'} × $${room.price}</div>
+        <div class="font-serif-lux text-2xl font-bold text-espresso-dark">Estimated Total: <span class="text-gold-dark">$${total}</span></div>
+      `;
+    }
+
+    function handleRoomBooking(e) {
+      e.preventDefault();
+      const room = roomsData.find(r => r.id === document.getElementById('bkRoomSelect').value) || roomsData[0];
+      if (room.availableCount <= 0) {
+        showToast('Room Unavailable', 'Please choose another suite or room category.');
+        return;
+      }
+
+      const checkIn = document.getElementById('bkCheckIn').value;
+      const checkOut = document.getElementById('bkCheckOut').value;
+      const nights = Math.max(1, Math.round((new Date(checkOut) - new Date(checkIn)) / 86400000));
+      const guests = Number(document.getElementById('bkGuests').value);
+      const guestName = document.getElementById('bkName').value.trim();
+      const guestPhone = document.getElementById('bkPhone').value.trim();
+      const guestEmail = document.getElementById('bkEmail').value.trim();
+      const notes = document.getElementById('bkNotes').value.trim();
+
+      room.availableCount = Math.max(0, room.availableCount - 1);
+
+      const booking = {
+        code: 'NV-' + Math.floor(1000 + Math.random() * 9000),
+        roomId: room.id,
+        roomName: room.nameEn,
+        checkIn,
+        checkOut,
+        nights,
+        guests,
+        total: nights * room.price,
+        guestName,
+        guestPhone,
+        guestEmail,
+        notes,
+        status: 'Confirmed'
+      };
+
+      reservationsData.unshift(booking);
+      persistHotelState();
+      lastBookingReceipt = booking;
+      renderView('booking');
+      showToast('Booking Confirmed!', `Reference ${booking.code} created for ${guestName}`);
+    }
+
+    // =========================================================================
+    // 7. ADMIN DASHBOARD (MANAGE ROOMS, AVAILABILITY, RESERVATIONS & PRICES)
+    // =========================================================================
+    function getAdminHTML() {
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-10">
+          <div class="bg-espresso-dark text-champagne border border-gold/40 rounded-3xl p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-[0.22em] text-gold-light">The Nerovelle Beirut</span>
+              <h1 class="font-serif-lux text-4xl sm:text-5xl font-bold text-white mt-1">Hotel Admin Dashboard</h1>
+              <p class="text-xs sm:text-sm text-champagne/75 mt-1">Manage room rates, live availability counts, and guest reservations.</p>
+            </div>
+            <button onclick="resetHotelDemo()" class="px-4 py-2.5 rounded-xl bg-espresso-soft hover:bg-gold text-xs font-bold text-champagne hover:text-espresso-dark border border-gold/30">
+              Reset Demo Data
+            </button>
+          </div>
+
+          <!-- Room Prices & Availability -->
+          <div class="space-y-4">
+            <h2 class="font-serif-lux text-3xl font-bold text-espresso-dark">Rooms, Nightly Rates & Availability</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+              ${roomsData.map((r, idx) => `
+                <div class="bg-champagne/70 border border-gold/30 rounded-2xl p-5 space-y-3">
+                  <div class="flex items-center justify-between">
+                    <h3 class="font-serif-lux text-2xl font-bold text-espresso-dark">${r.nameEn}</h3>
+                    <span class="text-xs font-bold px-2.5 py-0.5 rounded-full ${r.availableCount > 0 ? 'bg-emerald-900/15 text-emerald-900' : 'bg-rose-900/15 text-rose-800'}">
+                      ${r.availableCount} Available
+                    </span>
+                  </div>
+                  <div class="grid grid-cols-2 gap-3">
+                    <div>
+                      <label class="text-[11px] font-bold text-espresso/70 block">Nightly Rate ($)</label>
+                      <input type="number" value="${r.price}" onchange="roomsData[${idx}].price=Number(this.value); persistHotelState(); showToast('Rate Updated', '${r.nameEn}: $' + this.value + '/night');"
+                             class="w-full px-3 py-2 rounded-lg bg-ivory border border-gold/30 font-bold text-sm" />
+                    </div>
+                    <div>
+                      <label class="text-[11px] font-bold text-espresso/70 block">Available Rooms</label>
+                      <input type="number" min="0" value="${r.availableCount}" onchange="roomsData[${idx}].availableCount=Math.max(0,Number(this.value)); persistHotelState(); renderView('admin'); showToast('Availability Updated', '${r.nameEn}: ' + this.value + ' rooms');"
+                             class="w-full px-3 py-2 rounded-lg bg-ivory border border-gold/30 font-bold text-sm" />
+                    </div>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <!-- Guest Reservations -->
+          <div class="space-y-4">
+            <h2 class="font-serif-lux text-3xl font-bold text-espresso-dark">Reservations (${reservationsData.length})</h2>
+            <div class="space-y-3">
+              ${reservationsData.map((res, i) => `
+                <div class="bg-champagne/70 border border-gold/30 rounded-2xl p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
+                  <div>
+                    <span class="text-xs font-extrabold text-gold-dark">${res.code} • ${res.roomName} • $${res.total}</span>
+                    <h3 class="font-serif-lux text-2xl font-bold text-espresso-dark">${res.guestName}</h3>
+                    <p class="text-xs text-espresso/75">${res.checkIn} → ${res.checkOut} (${res.nights} nights, ${res.guests} guests) • ${res.guestPhone}</p>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <span class="px-3 py-1 rounded-full text-xs font-bold bg-espresso-dark text-gold-light">${res.status}</span>
+                    <button onclick="reservationsData.splice(${i},1); persistHotelState(); renderView('admin'); showToast('Reservation Removed', '${res.code}');"
+                            class="px-3 py-1.5 rounded-lg bg-rose-900/15 text-rose-800 text-xs font-bold hover:bg-rose-900/25">Cancel</button>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function resetHotelDemo() {
+      roomsData = JSON.parse(JSON.stringify(DEFAULT_ROOMS));
+      persistHotelState();
+      renderView('admin');
+      showToast('Hotel Rates Reset', 'Default room pricing and availability restored.');
+    }
+
+    // =========================================================================
+    // 8. TOAST & LIGHTBOX
+    // =========================================================================
+    function showToast(title, msg) {
+      const box = document.getElementById('toastBox');
+      document.getElementById('toastTitle').textContent = title;
+      document.getElementById('toastMsg').textContent = msg;
+      box.classList.remove('opacity-0', 'translate-y-[-12px]', 'pointer-events-none');
+      clearTimeout(window._nvToast);
+      window._nvToast = setTimeout(() => {
+        box.classList.add('opacity-0', 'translate-y-[-12px]', 'pointer-events-none');
+      }, 3800);
+    }
+
+    function openLightbox(src, caption) {
+      document.getElementById('lightboxImg').src = src;
+      document.getElementById('lightboxCaption').textContent = caption || '';
+      document.getElementById('lightboxModal').classList.remove('hidden');
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightboxModal').classList.add('hidden');
+    }
+
+    // =========================================================================
+    // 9. INITIALIZE
+    // =========================================================================
+    window.addEventListener('DOMContentLoaded', () => {
+      applyLanguage();
+      renderView('home');
+    });
+  </script>
+
+<!-- SiteUp Digital watermark -->
+<div aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2147483646;background-image:url(&quot;data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='360' height='240'><text x='50%' y='50%' text-anchor='middle' dominant-baseline='middle' transform='rotate(-24 180 120)' font-family='Arial,Helvetica,sans-serif' font-size='22' font-weight='700' letter-spacing='3' fill='%23808080' fill-opacity='0.16'>SiteUp Digital</text></svg>&quot;);background-repeat:repeat;"></div>
+<div aria-hidden="true" style="position:fixed;left:12px;bottom:12px;pointer-events:none;z-index:2147483647;padding:6px 12px;border-radius:999px;background:rgba(17,17,17,.72);color:#fff;font:600 11px/1 Arial,Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase;">Template by SiteUp Digital</div>
+</body>
+</html>

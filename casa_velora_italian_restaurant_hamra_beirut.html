@@ -1,0 +1,1688 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Meta Tags -->
+  <title>Casa Velora | A Taste of Italy, Close to Home — Italian Restaurant in Hamra, Beirut</title>
+  <meta name="title" content="Casa Velora | A Taste of Italy, Close to Home — Italian Restaurant in Hamra, Beirut" />
+  <meta name="description" content="Casa Velora brings authentic Italian cuisine, handmade pasta, wood-fired pizza, and warm hospitality to Hamra, Beirut. Reserve a table or explore our menu." />
+  <meta name="keywords" content="Casa Velora, Italian restaurant Beirut, Hamra Beirut dining, pasta pizza tiramisu Beirut, كازا فيلورا مطعم إيطالي الحمرا بيروت" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#183529" />
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:title" content="Casa Velora | A Taste of Italy, Close to Home" />
+  <meta property="og:description" content="Elegant yet welcoming Italian dining in Hamra, Beirut. Handcrafted pasta, classic pizza, and timeless desserts." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1920&q=85" />
+
+  <!-- Schema.org JSON-LD for Restaurant SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Casa Velora",
+    "alternateName": "كازا فيلورا",
+    "servesCuisine": "Italian",
+    "priceRange": "$$",
+    "telephone": "+961-70-123-456",
+    "email": "info@casavelora.example",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Makdissi Street, Hamra",
+      "addressLocality": "Beirut",
+      "addressCountry": "LB"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+        "opens": "12:00",
+        "closes": "23:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Friday", "Saturday", "Sunday"],
+        "opens": "12:00",
+        "closes": "23:59"
+      }
+    ],
+    "sameAs": [
+      "https://instagram.com/casavelora"
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans (EN) + Amiri & Cairo (AR) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FBF7F0',
+            parchment: '#F2ECE1',
+            sand: '#E4DAC8',
+            pine: {
+              DEFAULT: '#183529',
+              light: '#234A3A',
+              deep: '#10241C'
+            },
+            terracotta: {
+              DEFAULT: '#C25934',
+              hover: '#A64624',
+              soft: '#E8B6A3'
+            },
+            ink: '#1B1D1B',
+            charcoal: '#5A5F5A'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FBF7F0;
+      color: #1B1D1B;
+      overflow-x: hidden;
+    }
+
+    html[lang="en"] body {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    }
+    html[lang="en"] .font-serif-display {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    html[lang="ar"] body {
+      font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+    }
+    html[lang="ar"] .font-serif-display {
+      font-family: 'Amiri', Georgia, serif;
+    }
+
+    /* Subtle Ken Burns Motion on Hero Photography */
+    @keyframes veloraKenBurns {
+      0% { transform: scale(1.02) translate3d(0, 0, 0); }
+      50% { transform: scale(1.08) translate3d(-1%, -1%, 0); }
+      100% { transform: scale(1.02) translate3d(0, 0, 0); }
+    }
+    .animate-velora-hero {
+      animation: veloraKenBurns 24s ease-in-out infinite;
+    }
+
+    /* Smooth Section & View Entrance */
+    .velora-reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .velora-reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .section-fade-in {
+      animation: veloraFadeIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes veloraFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F2ECE1;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #B8AE9E;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #183529;
+    }
+  </style>
+</head>
+<body class="bg-cream text-ink antialiased selection:bg-pine selection:text-cream">
+
+  <!-- TOP UTILITY BAR: SITEUP PORTFOLIO BADGE + LANGUAGE SWITCHER + MENU MANAGER -->
+  <div class="bg-pine text-cream text-xs border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5">
+        <span class="px-2.5 py-0.5 rounded-full bg-terracotta text-cream text-[10px] font-bold uppercase tracking-widest">
+          SiteUp Demo
+        </span>
+        <span class="text-cream/80 hidden sm:inline" data-i18n="top_bar_sub">
+          Hamra, Beirut • Mon–Thu 12 PM – 11 PM • Fri–Sun 12 PM – 12 AM
+        </span>
+      </div>
+
+      <div class="flex items-center gap-2.5">
+        <!-- Menu & Price Manager Modal Trigger -->
+        <button onclick="openMenuManager()" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 hover:bg-terracotta text-cream text-[11px] font-semibold transition-colors">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/>
+          </svg>
+          <span data-i18n="menu_manager_btn">Menu Manager</span>
+        </button>
+
+        <!-- EN / AR RTL Language Switcher -->
+        <div class="inline-flex items-center rounded-full bg-pine-deep p-0.5 border border-white/15" role="group" aria-label="Language Switcher">
+          <button onclick="setLanguage('en')" data-lang-btn="en" class="lang-btn px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-cream text-pine transition-all">
+            EN
+          </button>
+          <button onclick="setLanguage('ar')" data-lang-btn="ar" class="lang-btn px-2.5 py-0.5 rounded-full text-[11px] font-semibold text-cream/80 hover:text-cream transition-all">
+            العربية
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY NAVIGATION BAR -->
+  <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-sand/80 shadow-2xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo -->
+        <a href="#home" onclick="navigateTo('home'); return false;" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-full bg-pine text-cream flex items-center justify-center font-serif-display text-xl font-bold tracking-wider group-hover:bg-terracotta transition-colors">
+            CV
+          </div>
+          <div>
+            <span class="font-serif-display text-2xl sm:text-3xl font-bold tracking-wide text-pine block leading-none" data-i18n="brand_name">
+              Casa Velora
+            </span>
+            <span class="text-[10px] uppercase tracking-[0.22em] text-terracotta font-semibold block mt-0.5" data-i18n="brand_sub">
+              Hamra • Beirut
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-medium">
+          <button onclick="navigateTo('home')" data-nav="home" class="nav-link text-pine font-bold border-b-2 border-terracotta pb-1 transition-colors" data-i18n="nav_home">Home</button>
+          <button onclick="navigateTo('story')" data-nav="story" class="nav-link text-charcoal hover:text-pine pb-1 transition-colors" data-i18n="nav_story">Our Story</button>
+          <button onclick="navigateTo('menu')" data-nav="menu" class="nav-link text-charcoal hover:text-pine pb-1 transition-colors" data-i18n="nav_menu">Menu</button>
+          <button onclick="navigateTo('reservations')" data-nav="reservations" class="nav-link text-charcoal hover:text-pine pb-1 transition-colors" data-i18n="nav_reservations">Reservations</button>
+          <button onclick="navigateTo('gallery')" data-nav="gallery" class="nav-link text-charcoal hover:text-pine pb-1 transition-colors" data-i18n="nav_gallery">Gallery</button>
+          <button onclick="navigateTo('contact')" data-nav="contact" class="nav-link text-charcoal hover:text-pine pb-1 transition-colors" data-i18n="nav_contact">Contact</button>
+        </nav>
+
+        <!-- Right CTA Group: WhatsApp Quick Action + Reserve a Table CTA -->
+        <div class="hidden sm:flex items-center gap-2.5">
+          <a href="https://wa.me/96170123456?text=Hello%20Casa%20Velora!%20I%20would%20like%20to%20place%20an%20order%20or%20inquire%20about%20a%20table."
+             target="_blank" rel="noopener"
+             class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-full border border-pine/25 hover:border-pine text-pine text-xs font-semibold transition-colors">
+            <svg class="w-4 h-4 fill-current text-terracotta" viewBox="0 0 24 24">
+              <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+            </svg>
+            <span data-i18n="whatsapp_btn">WhatsApp</span>
+          </a>
+
+          <button onclick="navigateTo('reservations')" class="px-5 py-2.5 rounded-full bg-terracotta hover:bg-terracotta-hover text-cream text-xs font-bold uppercase tracking-wider shadow-sm transition-all">
+            <span data-i18n="reserve_cta">Reserve a Table</span>
+          </button>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button onclick="toggleMobileMenu()" aria-label="Toggle Navigation Menu" class="lg:hidden p-2.5 rounded-xl bg-parchment hover:bg-sand text-pine transition-colors">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-cream border-t border-sand px-4 pt-3 pb-6 space-y-2">
+      <button onclick="navigateTo('home'); toggleMobileMenu();" class="block w-full text-start px-4 py-3 rounded-xl bg-parchment font-bold text-pine" data-i18n="nav_home">Home</button>
+      <button onclick="navigateTo('story'); toggleMobileMenu();" class="block w-full text-start px-4 py-3 rounded-xl text-charcoal hover:bg-parchment" data-i18n="nav_story">Our Story</button>
+      <button onclick="navigateTo('menu'); toggleMobileMenu();" class="block w-full text-start px-4 py-3 rounded-xl text-charcoal hover:bg-parchment" data-i18n="nav_menu">Menu</button>
+      <button onclick="navigateTo('reservations'); toggleMobileMenu();" class="block w-full text-start px-4 py-3 rounded-xl text-charcoal hover:bg-parchment" data-i18n="nav_reservations">Reservations</button>
+      <button onclick="navigateTo('gallery'); toggleMobileMenu();" class="block w-full text-start px-4 py-3 rounded-xl text-charcoal hover:bg-parchment" data-i18n="nav_gallery">Gallery</button>
+      <button onclick="navigateTo('contact'); toggleMobileMenu();" class="block w-full text-start px-4 py-3 rounded-xl text-charcoal hover:bg-parchment" data-i18n="nav_contact">Contact</button>
+      <div class="pt-2 flex gap-2">
+        <a href="https://wa.me/96170123456" target="_blank" rel="noopener" class="flex-1 text-center py-3 rounded-xl border border-pine text-pine text-xs font-bold">WhatsApp</a>
+        <button onclick="navigateTo('reservations'); toggleMobileMenu();" class="flex-1 py-3 rounded-xl bg-terracotta text-cream text-xs font-bold" data-i18n="reserve_cta">Reserve a Table</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN DYNAMIC VIEW CONTAINER -->
+  <main id="veloraAppRoot" class="min-h-[75vh]"></main>
+
+  <!-- FLOATING WHATSAPP CONCIERGE BUTTON -->
+  <div class="fixed bottom-5 end-5 z-40">
+    <a href="https://wa.me/96170123456?text=Hello%20Casa%20Velora%20Hamra!%20I%20would%20like%20to%20order%20or%20book%20a%20table."
+       target="_blank" rel="noopener" aria-label="Order or Inquire on WhatsApp"
+       class="flex items-center gap-2 px-4 py-3 rounded-full bg-pine hover:bg-pine-light text-cream shadow-xl border border-white/15 transition-all hover:-translate-y-0.5">
+      <svg class="w-5 h-5 fill-current text-terracotta-soft" viewBox="0 0 24 24">
+        <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+      </svg>
+      <span class="text-xs font-bold tracking-wide hidden sm:inline" data-i18n="whatsapp_order">WhatsApp Order</span>
+    </a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-pine-deep text-cream/85 border-t border-white/10 mt-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div class="space-y-3">
+          <span class="font-serif-display text-3xl font-bold text-cream block" data-i18n="brand_name">Casa Velora</span>
+          <p class="text-xs uppercase tracking-[0.2em] text-terracotta-soft font-semibold" data-i18n="tagline">A Taste of Italy, Close to Home</p>
+          <p class="text-sm text-cream/70 leading-relaxed" data-i18n="footer_about">
+            An inviting Italian dining room in Hamra, Beirut blending classic regional recipes with warm Mediterranean hospitality.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta-soft mb-4" data-i18n="footer_nav_title">Explore</h4>
+          <ul class="space-y-2 text-sm text-cream/75">
+            <li><button onclick="navigateTo('home')" class="hover:text-cream transition-colors" data-i18n="nav_home">Home</button></li>
+            <li><button onclick="navigateTo('story')" class="hover:text-cream transition-colors" data-i18n="nav_story">Our Story</button></li>
+            <li><button onclick="navigateTo('menu')" class="hover:text-cream transition-colors" data-i18n="nav_menu">Menu</button></li>
+            <li><button onclick="navigateTo('reservations')" class="hover:text-cream transition-colors" data-i18n="nav_reservations">Reservations</button></li>
+            <li><button onclick="navigateTo('gallery')" class="hover:text-cream transition-colors" data-i18n="nav_gallery">Gallery</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta-soft mb-4" data-i18n="hours_title">Opening Hours</h4>
+          <ul class="space-y-2 text-sm text-cream/75">
+            <li data-i18n="hours_mon_thu">Mon–Thu: 12 PM – 11 PM</li>
+            <li data-i18n="hours_fri_sun">Fri–Sun: 12 PM – 12 AM</li>
+            <li class="pt-1 text-cream font-medium" data-i18n="address_full">Hamra, Beirut, Lebanon</li>
+          </ul>
+        </div>
+
+        <div class="space-y-2.5 text-sm text-cream/75">
+          <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta-soft mb-4" data-i18n="nav_contact">Contact</h4>
+          <p><a href="tel:+96170123456" dir="ltr" class="hover:text-cream font-medium">+961 70 123 456</a></p>
+          <p><a href="mailto:info@casavelora.example" class="hover:text-cream">info@casavelora.example</a></p>
+          <p><a href="https://instagram.com/casavelora" target="_blank" rel="noopener" class="hover:text-cream">@casavelora</a></p>
+          <button onclick="openMenuManager()" class="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-terracotta-soft hover:underline">
+            <span data-i18n="menu_manager_btn">Menu Manager</span> →
+          </button>
+        </div>
+      </div>
+
+      <div class="border-t border-white/10 mt-12 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-cream/55">
+        <p>© 2026 Casa Velora Beirut. <span data-i18n="rights">All rights reserved.</span></p>
+        <p>Showcase Template Built for <strong class="text-cream/85">SiteUp</strong></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MENU & PRICE EDITOR MODAL -->
+  <div id="menuManagerModal" class="fixed inset-0 z-50 hidden bg-pine-deep/70 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto" onclick="closeMenuManager()">
+    <div class="bg-cream border border-sand rounded-3xl max-w-4xl w-full my-8 p-6 sm:p-8 shadow-2xl space-y-6" onclick="event.stopPropagation()">
+      <div class="flex items-start justify-between gap-4 border-b border-sand pb-4">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-terracotta">Live Catalog Editor</span>
+          <h2 class="font-serif-display text-3xl font-bold text-pine mt-0.5" data-i18n="menu_manager_title">Menu & Price Manager</h2>
+          <p class="text-xs text-charcoal mt-1" data-i18n="menu_manager_desc">Edit dish prices in USD, update descriptions/dietary tags, add new dishes, or remove items immediately.</p>
+        </div>
+        <button onclick="closeMenuManager()" aria-label="Close Menu Manager" class="w-9 h-9 rounded-full bg-parchment hover:bg-sand flex items-center justify-center text-pine font-bold">✕</button>
+      </div>
+
+      <!-- Add New Dish Form -->
+      <form onsubmit="handleAddDish(event)" class="bg-parchment/80 border border-sand rounded-2xl p-4 sm:p-5 space-y-4">
+        <h3 class="text-sm font-bold uppercase tracking-wider text-pine" data-i18n="add_dish_heading">+ Add New Dish to Menu</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+          <div>
+            <label class="font-bold block mb-1">Dish Name (EN) *</label>
+            <input type="text" id="newDishNameEn" required placeholder="e.g. Gnocchi al Tartufo" class="w-full px-3 py-2 rounded-xl bg-cream border border-sand" />
+          </div>
+          <div>
+            <label class="font-bold block mb-1">Dish Name (AR)</label>
+            <input type="text" id="newDishNameAr" placeholder="نيوكي بالكمأة" class="w-full px-3 py-2 rounded-xl bg-cream border border-sand" />
+          </div>
+          <div>
+            <label class="font-bold block mb-1">Category *</label>
+            <select id="newDishCat" class="w-full px-3 py-2 rounded-xl bg-cream border border-sand">
+              <option value="Starters">Starters</option>
+              <option value="Pasta">Pasta</option>
+              <option value="Pizza">Pizza</option>
+              <option value="Main Courses">Main Courses</option>
+              <option value="Desserts">Desserts</option>
+              <option value="Drinks">Drinks</option>
+            </select>
+          </div>
+          <div>
+            <label class="font-bold block mb-1">Price (USD $) *</label>
+            <input type="number" id="newDishPrice" required min="1" step="0.5" value="16" class="w-full px-3 py-2 rounded-xl bg-cream border border-sand" />
+          </div>
+          <div class="sm:col-span-2">
+            <label class="font-bold block mb-1">Description (EN) *</label>
+            <input type="text" id="newDishDescEn" required placeholder="Potato gnocchi tossed in black truffle butter and aged Parmigiano." class="w-full px-3 py-2 rounded-xl bg-cream border border-sand" />
+          </div>
+          <div>
+            <label class="font-bold block mb-1">Dietary Tag</label>
+            <select id="newDishDietary" class="w-full px-3 py-2 rounded-xl bg-cream border border-sand">
+              <option value="Signature">Signature</option>
+              <option value="Vegetarian">Vegetarian</option>
+              <option value="Spicy">Spicy</option>
+              <option value="Gluten-Free Option">Gluten-Free Option</option>
+            </select>
+          </div>
+          <div>
+            <label class="font-bold block mb-1">Photo URL</label>
+            <input type="url" id="newDishImg" value="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=85" class="w-full px-3 py-2 rounded-xl bg-cream border border-sand" />
+          </div>
+        </div>
+        <div class="flex items-center justify-between pt-1">
+          <button type="button" onclick="resetMenuToDefault()" class="text-xs font-semibold text-charcoal hover:text-terracotta underline">
+            Restore Default Menu
+          </button>
+          <button type="submit" class="px-5 py-2.5 rounded-full bg-pine hover:bg-pine-light text-cream text-xs font-bold uppercase tracking-wider transition-colors">
+            Add Dish
+          </button>
+        </div>
+      </form>
+
+      <!-- Existing Dishes Live Price & Edit List -->
+      <div id="menuManagerList" class="space-y-3 max-h-96 overflow-y-auto pe-1"></div>
+    </div>
+  </div>
+
+  <!-- GALLERY LIGHTBOX MODAL -->
+  <div id="lightboxModal" class="fixed inset-0 z-50 hidden bg-pine-deep/90 backdrop-blur-xs flex items-center justify-center p-4" onclick="closeLightbox()">
+    <div class="max-w-4xl w-full bg-cream rounded-3xl overflow-hidden shadow-2xl border border-sand" onclick="event.stopPropagation()">
+      <div class="relative bg-pine-deep">
+        <img id="lightboxImg" src="" alt="" class="w-full max-h-[70vh] object-cover" />
+        <button onclick="closeLightbox()" aria-label="Close Lightbox" class="absolute top-4 end-4 w-10 h-10 rounded-full bg-cream text-pine font-bold flex items-center justify-center shadow-lg hover:bg-terracotta hover:text-cream transition-colors">
+          ✕
+        </button>
+      </div>
+      <div class="p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-cream">
+        <div>
+          <span id="lightboxCat" class="text-[11px] font-bold uppercase tracking-widest text-terracotta"></span>
+          <h3 id="lightboxCaption" class="font-serif-display text-2xl font-bold text-pine mt-0.5"></h3>
+        </div>
+        <button onclick="closeLightbox(); navigateTo('reservations')" class="px-5 py-2.5 rounded-full bg-terracotta hover:bg-terracotta-hover text-cream text-xs font-bold uppercase tracking-wider self-start sm:self-auto">
+          <span data-i18n="reserve_cta">Reserve a Table</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION BANNER -->
+  <div id="veloraToast" class="fixed top-24 end-5 z-50 max-w-sm w-full pointer-events-none opacity-0 translate-y-[-10px] transition-all duration-300">
+    <div class="bg-pine text-cream border border-white/15 rounded-2xl p-4 shadow-2xl flex items-start gap-3">
+      <span class="w-6 h-6 rounded-full bg-terracotta text-cream text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">✓</span>
+      <div>
+        <p id="veloraToastTitle" class="text-xs font-bold uppercase tracking-wider text-cream"></p>
+        <p id="veloraToastMsg" class="text-xs text-cream/80 mt-0.5"></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. BILINGUAL TRANSLATIONS (ENGLISH LTR & ARABIC RTL)
+    // =========================================================================
+    const TRANSLATIONS = {
+      en: {
+        brand_name: "Casa Velora",
+        brand_sub: "Hamra • Beirut",
+        tagline: "A Taste of Italy, Close to Home",
+        top_bar_sub: "Hamra, Beirut • Mon–Thu 12 PM – 11 PM • Fri–Sun 12 PM – 12 AM",
+        menu_manager_btn: "Menu Manager",
+        menu_manager_title: "Menu & Price Manager",
+        menu_manager_desc: "Edit dish prices in USD, update descriptions/dietary tags, add new dishes, or remove items immediately.",
+        add_dish_heading: "+ Add New Dish to Menu",
+        whatsapp_btn: "WhatsApp",
+        whatsapp_order: "Order on WhatsApp",
+        reserve_cta: "Reserve a Table",
+        view_menu_cta: "View Menu",
+        nav_home: "Home",
+        nav_story: "Our Story",
+        nav_menu: "Menu",
+        nav_reservations: "Reservations",
+        nav_gallery: "Gallery",
+        nav_contact: "Contact",
+        hero_eyebrow: "ITALIAN DINING ROOM • HAMRA, BEIRUT",
+        hero_desc: "Handmade pasta, crisp wood-fired pizzas, and timeless Italian warmth crafted for family gatherings, romantic evenings, and relaxed lunches in the heart of Beirut.",
+        featured_eyebrow: "CHEF'S SELECTION",
+        featured_title: "Signature Dishes",
+        featured_sub: "Prepared daily using imported Italian ingredients and fresh market produce.",
+        explore_full_menu: "Explore Full Menu →",
+        reviews_eyebrow: "GUEST IMPRESSIONS",
+        reviews_title: "Loved in Hamra",
+        hours_title: "Opening Hours",
+        hours_mon_thu: "Monday–Thursday: 12 PM – 11 PM",
+        hours_fri_sun: "Friday–Sunday: 12 PM – 12 AM",
+        address_full: "Makdissi Street, Hamra, Beirut",
+        footer_about: "An inviting Italian dining room in Hamra, Beirut blending classic regional recipes with warm Mediterranean hospitality.",
+        footer_nav_title: "Explore",
+        rights: "All rights reserved.",
+        order_dish_wa: "Order via WhatsApp"
+      },
+      ar: {
+        brand_name: "كازا فيلورا",
+        brand_sub: "الحمرا • بيروت",
+        tagline: "نكهة إيطاليا، قريبة من منزلك",
+        top_bar_sub: "الحمرا، بيروت • الإثنين–الخميس 12 ظ – 11 م • الجمعة–الأحد 12 ظ – 12 ص",
+        menu_manager_btn: "إدارة القائمة والأسعار",
+        menu_manager_title: "إدارة القائمة والأسعار",
+        menu_manager_desc: "عدّل أسعار الأطباق بالدولار، حدّث الأوصاف أو أضف أطباقاً جديدة واحفظ التغييرات فوراً.",
+        add_dish_heading: "+ إضافة طبق جديد إلى القائمة",
+        whatsapp_btn: "واتساب",
+        whatsapp_order: "اطلب عبر واتساب",
+        reserve_cta: "احجز طاولة",
+        view_menu_cta: "استعرض القائمة",
+        nav_home: "الرئيسية",
+        nav_story: "قصتنا",
+        nav_menu: "القائمة",
+        nav_reservations: "الحجوزات",
+        nav_gallery: "المعرض",
+        nav_contact: "تواصل معنا",
+        hero_eyebrow: "مطبخ إيطالي أصيل • الحمرا، بيروت",
+        hero_desc: "باستا محضّرة يدوياً، بيتزا مقرمشة، وأجواء إيطالية دافئة تجمع العائلات والأصدقاء والأزواج في قلب الحمرا ببيروت.",
+        featured_eyebrow: "اختيارات الشيف",
+        featured_title: "أطباقنا المميزة",
+        featured_sub: "تُحضّر يومياً بمكونات إيطالية مختارة وخضار طازجة.",
+        explore_full_menu: "تصفّح القائمة الكاملة ←",
+        reviews_eyebrow: "آراء ضيوفنا",
+        reviews_title: "محبوب في الحمرا",
+        hours_title: "ساعات العمل",
+        hours_mon_thu: "الإثنين–الخميس: 12 ظهراً – 11 مساءً",
+        hours_fri_sun: "الجمعة–الأحد: 12 ظهراً – 12 منتصف الليل",
+        address_full: "شارع مقدسي، الحمرا، بيروت",
+        footer_about: "مطعم إيطالي أنيق ومريح في الحمرا، بيروت يجمع بين الوصفات الكلاسيكية وكرم الضيافة المتوسطية.",
+        footer_nav_title: "تصفّح",
+        rights: "جميع الحقوق محفوظة.",
+        order_dish_wa: "اطلب عبر واتساب"
+      }
+    };
+
+    // =========================================================================
+    // 2. SEEDED MENU DATA ACROSS ALL 6 CATEGORIES
+    // =========================================================================
+    const FALLBACK_DISH_IMG = "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=85";
+
+    const DEFAULT_DISHES = [
+      // Starters
+      {
+        id: 'st-bruschetta',
+        category: 'Starters',
+        nameEn: 'Bruschetta al Pomodoro',
+        nameAr: 'بروشيتا بالطماطم والريحان',
+        descEn: 'Toasted country sourdough rubbed with garlic, topped with vine-ripened tomatoes, sweet basil, and extra-virgin olive oil.',
+        descAr: 'خبز محمص مع الثوم وطماطم طازجة وحبق عطري وزيت زيتون بكر.',
+        price: 8,
+        dietary: 'Vegetarian',
+        featured: true,
+        img: 'https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?auto=format&fit=crop&w=900&q=85'
+      },
+      {
+        id: 'st-garlic-focaccia',
+        category: 'Starters',
+        nameEn: 'Garlic Herb Focaccia',
+        nameAr: 'فوكاتشيا بالثوم والأعشاب',
+        descEn: 'Warm oven-baked focaccia brushed with roasted garlic butter, sea salt flakes, and fresh rosemary.',
+        descAr: 'خبز فوكاتشيا دافئ مخبوز بالفرن مع زبدة الثوم المحمص وملح البحر وإكليل الجبل.',
+        price: 7,
+        dietary: 'Vegetarian',
+        featured: false,
+        img: 'https://images.unsplash.com/photo-1586444248902-2f64eddc13df?auto=format&fit=crop&w=900&q=85'
+      },
+      // Pasta
+      {
+        id: 'pa-carbonara',
+        category: 'Pasta',
+        nameEn: 'Rigatoni alla Carbonara',
+        nameAr: 'ريغاتوني كاربونارا الكلاسيكية',
+        descEn: 'Bronze-die rigatoni tossed in a silky Pecorino Romano and egg yolk emulsion with crispy guanciale and cracked black pepper.',
+        descAr: 'باستا ريغاتوني بصلصة جبن البيكورينو وصفار البيض الغني مع لحم مقدد مقرمش وفلفل أسود.',
+        price: 15,
+        dietary: 'Signature',
+        featured: true,
+        img: 'https://images.unsplash.com/photo-1612874742237-6526221588e3?auto=format&fit=crop&w=900&q=85'
+      },
+      {
+        id: 'pa-alfredo',
+        category: 'Pasta',
+        nameEn: 'Fettuccine Alfredo',
+        nameAr: 'فيتوتشيني ألفريدو بالبارميزان',
+        descEn: 'Ribbon fettuccine folded into a rich, velvety Parmigiano-Reggiano cream sauce finished with nutmeg and cracked pepper.',
+        descAr: 'فيتوتشيني بصلصة كريمة البارميزان الغنية والمخملية مع لمسة جوزة الطيب.',
+        price: 14,
+        dietary: 'Vegetarian',
+        featured: false,
+        img: 'https://images.unsplash.com/photo-1645112411341-6c4fd023714a?auto=format&fit=crop&w=900&q=85'
+      },
+      {
+        id: 'pa-pesto',
+        category: 'Pasta',
+        nameEn: 'Trofie al Pesto Genovese',
+        nameAr: 'تروفي بصلصة البيستو الجينوفية',
+        descEn: 'Twisted Ligurian trofie pasta coated in vibrant fresh basil pesto, toasted pine nuts, garlic, and aged parmesan.',
+        descAr: 'باستا تروفي بصلصة البيستو الطازجة بالريحان والصنوبر المحمص وجبن البارميزان.',
+        price: 14,
+        dietary: 'Vegetarian',
+        featured: false,
+        img: 'https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=85'
+      },
+      // Pizza
+      {
+        id: 'pz-margherita',
+        category: 'Pizza',
+        nameEn: 'Margherita DOP',
+        nameAr: 'بيتزا مارغريتا أصلية',
+        descEn: 'San Marzano tomato sauce, fior di latte mozzarella, fresh sweet basil, and cold-pressed olive oil on a blistered crust.',
+        descAr: 'صلصة طماطم سان مارزانو وجبنة موزاريلا طازجة وأوراق ريحان وزيت زيتون.',
+        price: 13,
+        dietary: 'Vegetarian',
+        featured: true,
+        img: 'https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=85'
+      },
+      {
+        id: 'pz-diavola',
+        category: 'Pizza',
+        nameEn: 'Diavola Piccante',
+        nameAr: 'بيتزا ديافولا الحارة بالبيبروني',
+        descEn: 'Crisp-edged pizza layered with crushed tomato sauce, melted mozzarella, spicy pepperoni slices, and chili oil.',
+        descAr: 'بيتزا بصلصة الطماطم والموزاريلا مع شرائح بيبروني حارة ولمسة زيت الفلفل الحار.',
+        price: 15,
+        dietary: 'Spicy',
+        featured: false,
+        img: 'https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=900&q=85'
+      },
+      // Main Courses
+      {
+        id: 'mc-lasagna',
+        category: 'Main Courses',
+        nameEn: 'Lasagna alla Bolognese',
+        nameAr: 'لازانيا بولونيز بالفرن',
+        descEn: 'Tender layered pasta sheets baked with slow-simmered beef ragù, creamy béchamel, and golden gratinated parmesan.',
+        descAr: 'طبقات معكرونة مخبوزة مع صلصة اللحم البولونيز والبيشاميل الكريمي وجبن البارميزان.',
+        price: 17,
+        dietary: 'Signature',
+        featured: true,
+        img: 'https://images.unsplash.com/photo-1574894709920-11b28e7367e3?auto=format&fit=crop&w=900&q=85'
+      },
+      {
+        id: 'mc-parmigiana',
+        category: 'Main Courses',
+        nameEn: 'Pollo alla Parmigiana',
+        nameAr: 'دجاج بالبارميجانا',
+        descEn: 'Golden pan-seared chicken cutlet topped with herb tomato sauce, melted mozzarella, and crisp garden greens.',
+        descAr: 'شريحة دجاج مقرمشة مغطاة بصلصة الطماطم بالأعشاب وموزاريلا ذائبة مع سلطة خضراء.',
+        price: 16,
+        dietary: 'Gluten-Free Option',
+        featured: false,
+        img: 'https://images.unsplash.com/photo-1632778149955-e80f8ceca2e8?auto=format&fit=crop&w=900&q=85'
+      },
+      // Desserts
+      {
+        id: 'de-tiramisu',
+        category: 'Desserts',
+        nameEn: 'Tiramisu Classico',
+        nameAr: 'تيراميسو إيطالي كلاسيكي',
+        descEn: 'Espresso-soaked savoiardi biscuits layered with whipped mascarpone cream and dusted with bitter cocoa powder.',
+        descAr: 'بسكويت مغموس بالإسبريسو مع طبقات كريمة الماسكاربوني والكاكاو الفاخر.',
+        price: 8,
+        dietary: 'Vegetarian',
+        featured: true,
+        img: 'https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=900&q=85'
+      },
+      {
+        id: 'de-pannacotta',
+        category: 'Desserts',
+        nameEn: 'Vanilla Bean Panna Cotta',
+        nameAr: 'بانا كوتا بالفانيليا والتوت',
+        descEn: 'Delicate chilled cream infused with Madagascar vanilla bean, served with a bright seasonal berry compote.',
+        descAr: 'حلوى كريمة باردة منكهة بالفانيليا الطبيعية مع صوص التوت الطازج.',
+        price: 7,
+        dietary: 'Gluten-Free Option',
+        featured: false,
+        img: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=85'
+      },
+      // Drinks
+      {
+        id: 'dr-espresso',
+        category: 'Drinks',
+        nameEn: 'Italian Espresso & Cappuccino',
+        nameAr: 'إسبريسو وكابتشينو إيطالي',
+        descEn: 'Rich, aromatic medium-dark roast espresso pulled to order, served straight or topped with velvety micro-foam milk.',
+        descAr: 'إسبريسو غني محضّر عند الطلب يقدم سادة أو مع رغوة حليب ناعمة.',
+        price: 4,
+        dietary: 'Vegetarian',
+        featured: false,
+        img: 'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=900&q=85'
+      },
+      {
+        id: 'dr-citrus-juice',
+        category: 'Drinks',
+        nameEn: 'Fresh Citrus & Blood Orange Juice',
+        nameAr: 'عصير حمضيات وبرتقال أحمر طازج',
+        descEn: 'Cold-pressed Lebanese oranges, lemons, and blood citrus served chilled over ice with a sprig of mint.',
+        descAr: 'عصير برتقال وليمون وحمضيات طازج معصور بعناية ومقدم بارداً مع النعناع.',
+        price: 5,
+        dietary: 'Vegetarian',
+        featured: false,
+        img: 'https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?auto=format&fit=crop&w=900&q=85'
+      }
+    ];
+
+    // =========================================================================
+    // 3. GALLERY ITEMS (FOOD, INTERIOR, EXTERIOR, EVENTS)
+    // =========================================================================
+    const GALLERY_ITEMS = [
+      {
+        id: 'gal-1',
+        category: 'Food',
+        captionEn: 'Hand-rolled pasta & rich seasonal sauces',
+        captionAr: 'باستا محضّرة يدوياً وصلصات موسمية غنية',
+        img: 'https://images.unsplash.com/photo-1612874742237-6526221588e3?auto=format&fit=crop&w=1000&q=85'
+      },
+      {
+        id: 'gal-2',
+        category: 'Food',
+        captionEn: 'Classic Margherita DOP straight from the oven',
+        captionAr: 'بيتزا مارغريتا أصلية ساخنة من الفرن',
+        img: 'https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=1000&q=85'
+      },
+      {
+        id: 'gal-3',
+        category: 'Interior',
+        captionEn: 'Warm timber tables & inviting dining room in Hamra',
+        captionAr: 'طاولات خشبية دافئة وأجواء مريحة في الحمرا',
+        img: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=85'
+      },
+      {
+        id: 'gal-4',
+        category: 'Interior',
+        captionEn: 'Intimate evening lighting for couples and families',
+        captionAr: 'إضاءة مسائية هادئة مثالية للعائلات والأزواج',
+        img: 'https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1000&q=85'
+      },
+      {
+        id: 'gal-5',
+        category: 'Exterior',
+        captionEn: 'Street-side welcome on Makdissi Street, Beirut',
+        captionAr: 'واجهة المطعم الترحيبية في شارع مقدسي، بيروت',
+        img: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1000&q=85'
+      },
+      {
+        id: 'gal-6',
+        category: 'Events',
+        captionEn: 'Private family dinners & celebratory Italian tables',
+        captionAr: 'مناسبات عائلية خاصة وعشاء احتفالي بإطلالة إيطالية',
+        img: 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=85'
+      }
+    ];
+
+    // =========================================================================
+    // 4. STATE MANAGEMENT & LOCAL STORAGE
+    // =========================================================================
+    let currentLang = localStorage.getItem('velora_lang') || 'en';
+    let currentRoute = 'home';
+    let activeMenuCategory = 'All';
+    let activeDietaryFilter = 'All';
+    let activeGalleryCategory = 'All';
+
+    let dishesData = JSON.parse(localStorage.getItem('velora_dishes')) || JSON.parse(JSON.stringify(DEFAULT_DISHES));
+    let reservationsData = JSON.parse(localStorage.getItem('velora_reservations')) || [];
+    let lastReservation = null;
+
+    function saveDishes() {
+      localStorage.setItem('velora_dishes', JSON.stringify(dishesData));
+    }
+
+    function saveReservations() {
+      localStorage.setItem('velora_reservations', JSON.stringify(reservationsData));
+    }
+
+    // =========================================================================
+    // 5. LANGUAGE & ROUTING FUNCTIONS
+    // =========================================================================
+    function t(key) {
+      return (TRANSLATIONS[currentLang] && TRANSLATIONS[currentLang][key]) || TRANSLATIONS.en[key] || key;
+    }
+
+    function applyLanguage() {
+      const html = document.documentElement;
+      html.setAttribute('lang', currentLang);
+      html.setAttribute('dir', currentLang === 'ar' ? 'rtl' : 'ltr');
+
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        const isActive = btn.getAttribute('data-lang-btn') === currentLang;
+        btn.classList.toggle('bg-cream', isActive);
+        btn.classList.toggle('text-pine', isActive);
+        btn.classList.toggle('font-bold', isActive);
+        btn.classList.toggle('text-cream/80', !isActive);
+      });
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (TRANSLATIONS[currentLang] && TRANSLATIONS[currentLang][key]) {
+          el.textContent = TRANSLATIONS[currentLang][key];
+        }
+      });
+    }
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      localStorage.setItem('velora_lang', lang);
+      applyLanguage();
+      renderRoute(currentRoute);
+      showToast(
+        lang === 'ar' ? 'تم تغيير اللغة' : 'Language Updated',
+        lang === 'ar' ? 'تم التفعيل إلى العربية (من اليمين إلى اليسار)' : 'Switched to English (Left-to-Right)'
+      );
+    }
+
+    function navigateTo(route) {
+      currentRoute = route;
+      document.querySelectorAll('.nav-link').forEach(btn => {
+        const active = btn.getAttribute('data-nav') === route;
+        btn.classList.toggle('text-pine', active);
+        btn.classList.toggle('font-bold', active);
+        btn.classList.toggle('border-b-2', active);
+        btn.classList.toggle('border-terracotta', active);
+        btn.classList.toggle('text-charcoal', !active);
+        btn.classList.toggle('font-medium', !active);
+      });
+      renderRoute(route);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    }
+
+    function initScrollReveal() {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+
+      document.querySelectorAll('.velora-reveal').forEach(el => observer.observe(el));
+    }
+
+    // =========================================================================
+    // 6. WHATSAPP ORDER HELPER & DISH CARD RENDERER
+    // =========================================================================
+    function getWhatsAppOrderUrl(dish) {
+      const name = currentLang === 'ar' ? (dish.nameAr || dish.nameEn) : dish.nameEn;
+      const msg = `Hello Casa Velora (Hamra, Beirut)! I would like to order: ${name} ($${Number(dish.price).toFixed(2)}).`;
+      return `https://wa.me/96170123456?text=${encodeURIComponent(msg)}`;
+    }
+
+    function renderDishCard(dish) {
+      const title = currentLang === 'ar' ? (dish.nameAr || dish.nameEn) : dish.nameEn;
+      const desc = currentLang === 'ar' ? (dish.descAr || dish.descEn) : dish.descEn;
+      const priceStr = `$${Number(dish.price).toFixed(0)}`;
+
+      return `
+        <article class="velora-reveal bg-cream border border-sand/90 rounded-3xl overflow-hidden shadow-xs hover:shadow-lg transition-all duration-300 flex flex-col justify-between group">
+          <div>
+            <div class="relative h-56 bg-parchment overflow-hidden">
+              <img src="${dish.img || FALLBACK_DISH_IMG}"
+                   onerror="this.onerror=null;this.src='${FALLBACK_DISH_IMG}';"
+                   alt="${title}"
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                   loading="lazy" />
+              <span class="absolute top-3 start-3 px-3 py-1 rounded-full bg-pine/90 text-cream text-[10px] font-bold uppercase tracking-wider">
+                ${dish.category}
+              </span>
+              <span class="absolute top-3 end-3 px-2.5 py-1 rounded-full bg-parchment/95 text-pine text-[10px] font-bold border border-sand">
+                ${dish.dietary}
+              </span>
+            </div>
+
+            <div class="p-5 sm:p-6 space-y-2">
+              <div class="flex items-start justify-between gap-3">
+                <h3 class="font-serif-display text-2xl font-bold text-pine leading-snug">${title}</h3>
+                <span class="px-3 py-1 rounded-full bg-terracotta/12 text-terracotta font-bold text-sm shrink-0">${priceStr}</span>
+              </div>
+              <p class="text-xs sm:text-sm text-charcoal leading-relaxed">${desc}</p>
+            </div>
+          </div>
+
+          <div class="px-5 sm:px-6 pb-5 sm:pb-6 pt-2 flex flex-wrap items-center gap-2">
+            <a href="${getWhatsAppOrderUrl(dish)}" target="_blank" rel="noopener"
+               class="flex-1 text-center py-2.5 px-3 rounded-xl bg-pine hover:bg-pine-light text-cream text-xs font-bold transition-colors">
+              ${t('order_dish_wa')}
+            </a>
+            <button onclick="navigateTo('reservations')"
+                    class="py-2.5 px-3.5 rounded-xl bg-parchment hover:bg-sand text-pine text-xs font-bold transition-colors">
+              ${t('reserve_cta')}
+            </button>
+          </div>
+        </article>
+      `;
+    }
+
+    // =========================================================================
+    // 7. ROUTE TEMPLATES (HOME, OUR STORY, MENU, RESERVATIONS, GALLERY, CONTACT)
+    // =========================================================================
+    function renderRoute(route) {
+      const root = document.getElementById('veloraAppRoot');
+      switch (route) {
+        case 'home':
+          root.innerHTML = getHomeTemplate();
+          break;
+        case 'story':
+          root.innerHTML = getStoryTemplate();
+          break;
+        case 'menu':
+          root.innerHTML = getMenuTemplate();
+          applyMenuFilters();
+          break;
+        case 'reservations':
+          root.innerHTML = getReservationsTemplate();
+          setMinReservationDate();
+          break;
+        case 'gallery':
+          root.innerHTML = getGalleryTemplate();
+          break;
+        case 'contact':
+          root.innerHTML = getContactTemplate();
+          break;
+        default:
+          root.innerHTML = getHomeTemplate();
+      }
+      setTimeout(initScrollReveal, 40);
+    }
+
+    // -------------------- HOMEPAGE --------------------
+    function getHomeTemplate() {
+      const featured = dishesData.filter(d => d.featured).slice(0, 4);
+
+      const reviews = [
+        {
+          name: "Rami & Nadine Abi Khalil",
+          roleEn: "Hamra Regulars",
+          roleAr: "ضيوف دائمون في الحمرا",
+          quoteEn: "The rigatoni carbonara and wood-fired Margherita feel genuinely Roman. Warm service that makes you linger without ever feeling rushed.",
+          quoteAr: "الريغاتوني كاربونارا والبيتزا مارغريتا بطعم إيطالي أصيل، والخدمة دافئة تجعلك تستمتع بكل لحظة."
+        },
+        {
+          name: "Tariq Mansour",
+          roleEn: "Family Dinner Guest",
+          roleAr: "زيارة عائلية",
+          quoteEn: "We brought our parents and kids on Sunday evening—something for every palate, generous portions, and classic tiramisu to finish.",
+          quoteAr: "زرنا المطعم يوم الأحد مع العائلة؛ خيارات متنوعة تناسب الجميع وتيراميسو لا يُفوّت."
+        },
+        {
+          name: "Clara Haddad",
+          roleEn: "Beirut Food Lover",
+          roleAr: "محبّة للمطبخ الإيطالي",
+          quoteEn: "Casa Velora balances refined presentation with a relaxed neighborhood spirit. Easily one of my favorite spots in Hamra.",
+          quoteAr: "يجمع كازا فيلورا بين الأناقة والبساطة المريحة في قلب الحمرا؛ من أروع الوجهات الإيطالية في بيروت."
+        }
+      ];
+
+      return `
+        <div class="section-fade-in">
+          <!-- HERO SECTION -->
+          <section class="relative min-h-[82vh] flex items-center overflow-hidden bg-pine-deep">
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1920&q=85"
+                 onerror="this.onerror=null;this.src='${FALLBACK_DISH_IMG}';"
+                 alt="Casa Velora Italian dining room in Hamra, Beirut"
+                 class="animate-velora-hero absolute inset-0 w-full h-full object-cover brightness-[0.58]" />
+            <div class="absolute inset-0 bg-gradient-to-r from-pine-deep/90 via-pine-deep/60 to-transparent"></div>
+
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
+              <div class="max-w-2xl space-y-5 text-cream">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-terracotta text-cream text-[11px] font-bold uppercase tracking-[0.2em]">
+                  ${t('hero_eyebrow')}
+                </span>
+                <h1 class="font-serif-display text-5xl sm:text-7xl font-bold leading-[1.03] tracking-tight">
+                  ${t('brand_name')}
+                </h1>
+                <p class="font-serif-display italic text-2xl sm:text-4xl text-terracotta-soft font-semibold">
+                  ${t('tagline')}
+                </p>
+                <p class="text-sm sm:text-base text-cream/85 leading-relaxed max-w-xl">
+                  ${t('hero_desc')}
+                </p>
+
+                <div class="flex flex-wrap gap-3.5 pt-2">
+                  <button onclick="navigateTo('reservations')" class="px-7 py-3.5 rounded-full bg-terracotta hover:bg-terracotta-hover text-cream text-xs sm:text-sm font-bold uppercase tracking-wider shadow-lg transition-all">
+                    ${t('reserve_cta')}
+                  </button>
+                  <button onclick="navigateTo('menu')" class="px-7 py-3.5 rounded-full bg-cream/15 hover:bg-cream hover:text-pine text-cream border border-cream/35 text-xs sm:text-sm font-bold uppercase tracking-wider backdrop-blur-xs transition-all">
+                    ${t('view_menu_cta')}
+                  </button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- SHORT INTRODUCTION -->
+          <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="bg-parchment border border-sand rounded-3xl p-7 sm:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center velora-reveal">
+              <div class="lg:col-span-7 space-y-4">
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta">
+                  ${currentLang === 'ar' ? 'مرحباً بكم في كازا فيلورا' : 'WELCOME TO CASA VELORA'}
+                </span>
+                <h2 class="font-serif-display text-3xl sm:text-5xl font-bold text-pine leading-tight">
+                  ${currentLang === 'ar' ? 'أجواء إيطالية دافئة في قلب الحمرا' : 'Elegant Yet Welcoming Italian Dining in Beirut'}
+                </h2>
+                <p class="text-sm sm:text-base text-charcoal leading-relaxed">
+                  ${currentLang === 'ar'
+                    ? 'في كازا فيلورا، نحتفي بالبساطة الصادقة للمطبخ الإيطالي: عجائن يومية، صلصات طازجة، وضيافة تمنح العائلات والأزواج والأصدقاء شعوراً فورياً بالراحة.'
+                    : 'At Casa Velora, every table is set for connection—whether you are stopping by Hamra for a quick espresso and focaccia, sharing wood-fired pizza with friends, or celebrating over classic lasagna and tiramisu.'}
+                </p>
+                <button onclick="navigateTo('story')" class="text-sm font-bold text-pine hover:text-terracotta transition-colors">
+                  ${currentLang === 'ar' ? 'اقرأ قصتنا ←' : 'Discover Our Story →'}
+                </button>
+              </div>
+              <div class="lg:col-span-5 grid grid-cols-2 gap-3">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=85"
+                     onerror="this.onerror=null;this.src='${FALLBACK_DISH_IMG}';"
+                     alt="Casa Velora dining interior" class="rounded-2xl h-48 w-full object-cover shadow-xs" loading="lazy" />
+                <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=800&q=85"
+                     onerror="this.onerror=null;this.src='${FALLBACK_DISH_IMG}';"
+                     alt="Classic Italian tiramisu" class="rounded-2xl h-48 w-full object-cover shadow-xs mt-4" loading="lazy" />
+              </div>
+            </div>
+          </section>
+
+          <!-- FEATURED DISHES -->
+          <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16 space-y-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 velora-reveal">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta">${t('featured_eyebrow')}</span>
+                <h2 class="font-serif-display text-4xl sm:text-5xl font-bold text-pine mt-1">${t('featured_title')}</h2>
+                <p class="text-sm text-charcoal mt-1">${t('featured_sub')}</p>
+              </div>
+              <button onclick="navigateTo('menu')" class="text-sm font-bold text-terracotta hover:text-terracotta-hover transition-colors self-start sm:self-auto">
+                ${t('explore_full_menu')}
+              </button>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              ${featured.map(renderDishCard).join('')}
+            </div>
+          </section>
+
+          <!-- CUSTOMER REVIEWS -->
+          <section class="bg-parchment border-y border-sand py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+              <div class="text-center max-w-xl mx-auto velora-reveal">
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta">${t('reviews_eyebrow')}</span>
+                <h2 class="font-serif-display text-4xl sm:text-5xl font-bold text-pine mt-1">${t('reviews_title')}</h2>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                ${reviews.map(r => `
+                  <div class="velora-reveal bg-cream border border-sand rounded-3xl p-6 sm:p-7 space-y-4 shadow-2xs">
+                    <div class="text-terracotta text-sm tracking-widest">★★★★★</div>
+                    <p class="font-serif-display italic text-xl text-pine leading-relaxed">
+                      “${currentLang === 'ar' ? r.quoteAr : r.quoteEn}”
+                    </p>
+                    <div class="pt-2 border-t border-sand/80">
+                      <p class="text-sm font-bold text-ink">${r.name}</p>
+                      <p class="text-xs text-charcoal">${currentLang === 'ar' ? r.roleAr : r.roleEn}</p>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </section>
+
+          <!-- LOCATION & OPENING HOURS PREVIEW -->
+          <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16">
+            <div class="velora-reveal bg-pine text-cream rounded-3xl p-8 sm:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              <div class="lg:col-span-7 space-y-3">
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta-soft">${t('address_full')}</span>
+                <h2 class="font-serif-display text-3xl sm:text-5xl font-bold">
+                  ${currentLang === 'ar' ? 'زورونا في الحمرا، بيروت' : 'Join Us in Hamra, Beirut'}
+                </h2>
+                <p class="text-sm text-cream/80 max-w-lg leading-relaxed">
+                  ${currentLang === 'ar'
+                    ? 'نستقبلكم يومياً للغداء والعشاء. احجز طاولتك مسبقاً أو تواصل معنا مباشرة عبر واتساب.'
+                    : 'Open daily for lunch and dinner. Book your table online in seconds or reach out directly via WhatsApp.'}
+                </p>
+                <div class="flex flex-wrap gap-3 pt-2 text-xs">
+                  <span class="px-3.5 py-2 rounded-xl bg-white/10" data-i18n="hours_mon_thu">Monday–Thursday: 12 PM – 11 PM</span>
+                  <span class="px-3.5 py-2 rounded-xl bg-white/10" data-i18n="hours_fri_sun">Friday–Sunday: 12 PM – 12 AM</span>
+                </div>
+              </div>
+              <div class="lg:col-span-5 flex flex-wrap lg:justify-end gap-3">
+                <button onclick="navigateTo('reservations')" class="px-6 py-3.5 rounded-full bg-terracotta hover:bg-terracotta-hover text-cream text-xs font-bold uppercase tracking-wider transition-colors">
+                  ${t('reserve_cta')}
+                </button>
+                <button onclick="navigateTo('contact')" class="px-6 py-3.5 rounded-full bg-cream text-pine hover:bg-parchment text-xs font-bold uppercase tracking-wider transition-colors">
+                  ${t('nav_contact')}
+                </button>
+              </div>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    // -------------------- OUR STORY --------------------
+    function getStoryTemplate() {
+      return `
+        <div class="section-fade-in max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-16">
+          <div class="max-w-3xl space-y-3">
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta">${t('nav_story')}</span>
+            <h1 class="font-serif-display text-5xl sm:text-6xl font-bold text-pine leading-tight">
+              ${currentLang === 'ar' ? 'حكاية كازا فيلورا في قلب بيروت' : 'Rooted in Tradition. Crafted for Beirut.'}
+            </h1>
+            <p class="text-sm sm:text-base text-charcoal leading-relaxed">
+              ${currentLang === 'ar'
+                ? 'تأسس كازا فيلورا في حي الحمرا ليكون مساحة دافئة تجمع بين النكهات الإيطالية الأصيلة والروح الاجتماعية المميزة لبيروت.'
+                : 'Founded in Hamra, Casa Velora was created around a simple belief: great Italian food should feel generous, unpretentious, and memorable—whether you are sharing a weekday lunch with colleagues or celebrating a milestone dinner.'}
+            </p>
+          </div>
+
+          <!-- Philosophy & Interior -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-parchment border border-sand rounded-3xl p-6 sm:p-10 velora-reveal">
+            <div class="lg:col-span-6 space-y-4">
+              <span class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta">
+                ${currentLang === 'ar' ? 'فلسفتنا وأجواؤنا' : 'OUR PHILOSOPHY & ATMOSPHERE'}
+              </span>
+              <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-pine">
+                ${currentLang === 'ar' ? 'مكونات نقية وطهي متقن' : 'Honest Ingredients, Warm Hospitality'}
+              </h2>
+              <p class="text-sm text-charcoal leading-relaxed">
+                ${currentLang === 'ar'
+                  ? 'نركز على جودة المكونات اليومية، من صلصات الطماطم الغنية إلى العجائن والحلويات الكلاسيكية، في أجواء مريحة تجمع بين الأناقة والدفء.'
+                  : 'We pair authentic Italian culinary craft with a welcoming neighborhood ambiance—warm timber accents, soft lighting, and attentive service suited to couples, families, and travelers alike.'}
+              </p>
+              <div class="grid grid-cols-2 gap-3 pt-2 text-xs">
+                <div class="bg-cream rounded-2xl p-4 border border-sand">
+                  <p class="font-bold text-pine text-sm">Daily Fresh Prep</p>
+                  <p class="text-charcoal mt-1">Sauces, doughs, and desserts crafted in-house every day.</p>
+                </div>
+                <div class="bg-cream rounded-2xl p-4 border border-sand">
+                  <p class="font-bold text-pine text-sm">Welcoming Space</p>
+                  <p class="text-charcoal mt-1">Comfortable seating for intimate tables and family gatherings.</p>
+                </div>
+              </div>
+            </div>
+            <div class="lg:col-span-6">
+              <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1100&q=85"
+                   onerror="this.onerror=null;this.src='${FALLBACK_DISH_IMG}';"
+                   alt="Casa Velora interior dining room" class="rounded-2xl h-80 w-full object-cover shadow-md" loading="lazy" />
+            </div>
+          </div>
+
+          <!-- Chef & Culinary Team -->
+          <div class="space-y-6 velora-reveal">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta">CULINARY LEADERSHIP</span>
+              <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-pine mt-1">Meet Chef Lorenzo Conti & Team</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <div class="bg-cream border border-sand rounded-3xl p-6 space-y-3">
+                <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=800&q=85"
+                     onerror="this.onerror=null;this.src='${FALLBACK_DISH_IMG}';"
+                     alt="Chef Lorenzo Conti" class="w-full h-56 rounded-2xl object-cover" loading="lazy" />
+                <h3 class="font-serif-display text-2xl font-bold text-pine">Chef Lorenzo Conti</h3>
+                <p class="text-xs font-bold uppercase tracking-wider text-terracotta">Executive Chef</p>
+                <p class="text-xs text-charcoal leading-relaxed">
+                  Trained across Northern and Central Italy, Chef Lorenzo leads the Casa Velora kitchen in Hamra with a focus on classic regional balance and seasonal freshness.
+                </p>
+              </div>
+
+              <div class="bg-cream border border-sand rounded-3xl p-6 space-y-3">
+                <img src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?auto=format&fit=crop&w=800&q=85"
+                     onerror="this.onerror=null;this.src='${FALLBACK_DISH_IMG}';"
+                     alt="Pasta & Oven Lead" class="w-full h-56 rounded-2xl object-cover" loading="lazy" />
+                <h3 class="font-serif-display text-2xl font-bold text-pine">Paolo Ferraro</h3>
+                <p class="text-xs font-bold uppercase tracking-wider text-terracotta">Pasta & Pizza Chef</p>
+                <p class="text-xs text-charcoal leading-relaxed">
+                  Oversees daily dough fermentation, crisp pizza crusts, and signature pasta emulsions from carbonara to pesto.
+                </p>
+              </div>
+
+              <div class="bg-cream border border-sand rounded-3xl p-6 space-y-3">
+                <img src="https://images.unsplash.com/photo-1595273670150-bd0c3c392e46?auto=format&fit=crop&w=800&q=85"
+                     onerror="this.onerror=null;this.src='${FALLBACK_DISH_IMG}';"
+                     alt="Pastry & Hospitality Lead" class="w-full h-56 rounded-2xl object-cover" loading="lazy" />
+                <h3 class="font-serif-display text-2xl font-bold text-pine">Salma Khoury</h3>
+                <p class="text-xs font-bold uppercase tracking-wider text-terracotta">Pastry & Guest Host</p>
+                <p class="text-xs text-charcoal leading-relaxed">
+                  Crafts classic tiramisu and vanilla panna cotta while ensuring every guest feels right at home from arrival to farewell.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // -------------------- MENU PAGE WITH CATEGORY & DIETARY FILTERS --------------------
+    function getMenuTemplate() {
+      const categories = ['All', 'Starters', 'Pasta', 'Pizza', 'Main Courses', 'Desserts', 'Drinks'];
+      const dietaryOptions = ['All', 'Vegetarian', 'Signature', 'Spicy', 'Gluten-Free Option'];
+
+      return `
+        <div class="section-fade-in max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-8">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta">CASA VELORA KITCHEN</span>
+              <h1 class="font-serif-display text-5xl sm:text-6xl font-bold text-pine mt-1">${t('nav_menu')}</h1>
+              <p class="text-sm text-charcoal mt-1">
+                ${currentLang === 'ar'
+                  ? 'جميع الأسعار بالدولار الأمريكي. اطلب مباشرة عبر واتساب أو احجز طاولتك.'
+                  : 'All prices in USD. Order directly via WhatsApp or reserve a table for dine-in.'}
+              </p>
+            </div>
+            <button onclick="openMenuManager()" class="px-5 py-2.5 rounded-full bg-pine hover:bg-pine-light text-cream text-xs font-bold uppercase tracking-wider self-start sm:self-auto transition-colors">
+              ✎ ${t('menu_manager_btn')}
+            </button>
+          </div>
+
+          <!-- Category Tabs -->
+          <div class="flex flex-wrap gap-2">
+            ${categories.map(cat => `
+              <button onclick="activeMenuCategory='${cat}'; applyMenuFilters();"
+                      data-cat-pill="${cat}"
+                      class="menu-cat-btn px-4 py-2 rounded-full text-xs font-bold transition-colors ${activeMenuCategory === cat ? 'bg-pine text-cream' : 'bg-parchment text-charcoal hover:bg-sand'}">
+                ${cat}
+              </button>
+            `).join('')}
+          </div>
+
+          <!-- Dietary Filter Bar -->
+          <div class="flex flex-wrap items-center gap-2 bg-parchment/70 border border-sand rounded-2xl px-4 py-3 text-xs">
+            <span class="font-bold uppercase tracking-wider text-pine me-1">Dietary:</span>
+            ${dietaryOptions.map(diet => `
+              <button onclick="activeDietaryFilter='${diet}'; applyMenuFilters();"
+                      data-diet-pill="${diet}"
+                      class="menu-diet-btn px-3 py-1 rounded-full font-semibold transition-colors ${activeDietaryFilter === diet ? 'bg-terracotta text-cream' : 'bg-cream text-charcoal border border-sand hover:bg-sand'}">
+                ${diet}
+              </button>
+            `).join('')}
+          </div>
+
+          <!-- Dishes Grid -->
+          <div id="veloraMenuGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        </div>
+      `;
+    }
+
+    function applyMenuFilters() {
+      const grid = document.getElementById('veloraMenuGrid');
+      if (!grid) return;
+
+      document.querySelectorAll('.menu-cat-btn').forEach(btn => {
+        const active = btn.getAttribute('data-cat-pill') === activeMenuCategory;
+        btn.classList.toggle('bg-pine', active);
+        btn.classList.toggle('text-cream', active);
+        btn.classList.toggle('bg-parchment', !active);
+        btn.classList.toggle('text-charcoal', !active);
+      });
+
+      document.querySelectorAll('.menu-diet-btn').forEach(btn => {
+        const active = btn.getAttribute('data-diet-pill') === activeDietaryFilter;
+        btn.classList.toggle('bg-terracotta', active);
+        btn.classList.toggle('text-cream', active);
+        btn.classList.toggle('bg-cream', !active);
+        btn.classList.toggle('text-charcoal', !active);
+      });
+
+      const filtered = dishesData.filter(d => {
+        const matchCat = activeMenuCategory === 'All' || d.category === activeMenuCategory;
+        const matchDiet = activeDietaryFilter === 'All' || d.dietary === activeDietaryFilter;
+        return matchCat && matchDiet;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full bg-parchment border border-sand rounded-3xl p-10 text-center space-y-3">
+            <p class="font-serif-display text-2xl font-bold text-pine">No dishes match this filter combination.</p>
+            <button onclick="activeMenuCategory='All'; activeDietaryFilter='All'; applyMenuFilters();" class="px-5 py-2 rounded-full bg-pine text-cream text-xs font-bold">
+              Show All Dishes
+            </button>
+          </div>
+        `;
+      } else {
+        grid.innerHTML = filtered.map(renderDishCard).join('');
+      }
+
+      setTimeout(initScrollReveal, 20);
+    }
+
+    // -------------------- RESERVATIONS PAGE --------------------
+    function getReservationsTemplate() {
+      const timeSlots = [
+        '12:30 PM', '1:30 PM', '2:30 PM', '4:00 PM', '6:00 PM',
+        '7:00 PM', '8:00 PM', '9:00 PM', '10:00 PM', '10:45 PM', '11:30 PM (Fri–Sun)'
+      ];
+
+      return `
+        <div class="section-fade-in max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-10">
+          <div class="space-y-2">
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta">${t('nav_reservations')}</span>
+            <h1 class="font-serif-display text-5xl sm:text-6xl font-bold text-pine">${t('reserve_cta')}</h1>
+            <p class="text-sm text-charcoal">
+              ${currentLang === 'ar'
+                ? 'ساعات العمل: الإثنين–الخميس 12 ظ – 11 م | الجمعة–الأحد 12 ظ – 12 ص'
+                : 'Opening Hours: Mon–Thu 12 PM – 11 PM • Fri–Sun 12 PM – 12 AM'}
+            </p>
+          </div>
+
+          <div id="reservationConfirmationBox"></div>
+
+          <form onsubmit="handleReservationSubmit(event)" class="bg-cream border border-sand rounded-3xl p-6 sm:p-10 shadow-sm space-y-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-pine mb-1.5">Customer Name *</label>
+                <input type="text" id="resName" required placeholder="e.g. Karim Nasr" class="w-full px-4 py-3 rounded-xl bg-parchment/70 border border-sand text-sm focus:outline-none focus:border-pine" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-pine mb-1.5">Phone Number *</label>
+                <input type="tel" id="resPhone" required dir="ltr" placeholder="+961 70 123 456" class="w-full px-4 py-3 rounded-xl bg-parchment/70 border border-sand text-sm focus:outline-none focus:border-pine" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-pine mb-1.5">Email Address *</label>
+                <input type="email" id="resEmail" required placeholder="guest@example.com" class="w-full px-4 py-3 rounded-xl bg-parchment/70 border border-sand text-sm focus:outline-none focus:border-pine" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-pine mb-1.5">Number of Guests *</label>
+                <select id="resGuests" class="w-full px-4 py-3 rounded-xl bg-parchment/70 border border-sand text-sm focus:outline-none focus:border-pine">
+                  <option value="2 Guests">2 Guests</option>
+                  <option value="3 Guests">3 Guests</option>
+                  <option value="4 Guests" selected>4 Guests</option>
+                  <option value="5 Guests">5 Guests</option>
+                  <option value="6 Guests">6 Guests</option>
+                  <option value="8+ Guests (Family Table)">8+ Guests (Family Table)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-pine mb-1.5">Date *</label>
+                <input type="date" id="resDate" required class="w-full px-4 py-3 rounded-xl bg-parchment/70 border border-sand text-sm focus:outline-none focus:border-pine" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-pine mb-1.5">Time *</label>
+                <select id="resTime" required class="w-full px-4 py-3 rounded-xl bg-parchment/70 border border-sand text-sm focus:outline-none focus:border-pine">
+                  ${timeSlots.map(slot => `<option value="${slot}">${slot}</option>`).join('')}
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-pine mb-1.5">Special Requests</label>
+              <textarea id="resNotes" rows="3" placeholder="High chair, window seating, anniversary note, or dietary preferences..." class="w-full px-4 py-3 rounded-xl bg-parchment/70 border border-sand text-sm focus:outline-none focus:border-pine"></textarea>
+            </div>
+
+            <button type="submit" class="w-full sm:w-auto px-8 py-4 rounded-full bg-terracotta hover:bg-terracotta-hover text-cream text-xs font-bold uppercase tracking-wider shadow-md transition-all">
+              Confirm Reservation Request
+            </button>
+          </form>
+        </div>
+      `;
+    }
+
+    function setMinReservationDate() {
+      const dateInput = document.getElementById('resDate');
+      if (!dateInput) return;
+      const today = new Date().toISOString().split('T')[0];
+      dateInput.min = today;
+      dateInput.value = today;
+    }
+
+    function handleReservationSubmit(e) {
+      e.preventDefault();
+      const refCode = 'CV-' + Math.floor(1000 + Math.random() * 9000);
+      const record = {
+        ref: refCode,
+        name: document.getElementById('resName').value.trim(),
+        phone: document.getElementById('resPhone').value.trim(),
+        email: document.getElementById('resEmail').value.trim(),
+        guests: document.getElementById('resGuests').value,
+        date: document.getElementById('resDate').value,
+        time: document.getElementById('resTime').value,
+        notes: document.getElementById('resNotes').value.trim() || 'None'
+      };
+
+      lastReservation = record;
+      reservationsData.unshift(record);
+      saveReservations();
+
+      const waMsg = encodeURIComponent(
+        `Hello Casa Velora! Reservation ${record.ref} for ${record.name} (${record.guests}) on ${record.date} at ${record.time}. Phone: ${record.phone}`
+      );
+
+      document.getElementById('reservationConfirmationBox').innerHTML = `
+        <div class="bg-pine text-cream rounded-3xl p-6 sm:p-8 shadow-lg space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/15 pb-3">
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-widest text-terracotta-soft">Reservation Confirmed</span>
+              <h2 class="font-serif-display text-3xl font-bold mt-0.5">Grazie, ${record.name}!</h2>
+            </div>
+            <span class="px-4 py-1.5 rounded-full bg-terracotta text-cream text-xs font-bold">${record.ref}</span>
+          </div>
+          <p class="text-xs sm:text-sm text-cream/85">
+            Your table request has been confirmed and logged for <strong>info@casavelora.example</strong>.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 bg-pine-deep/70 rounded-2xl p-4 text-xs">
+            <div><span class="text-cream/60 block">Date & Time</span><strong class="text-cream">${record.date} • ${record.time}</strong></div>
+            <div><span class="text-cream/60 block">Party Size</span><strong class="text-cream">${record.guests}</strong></div>
+            <div><span class="text-cream/60 block">Contact</span><strong class="text-cream">${record.phone}</strong></div>
+          </div>
+          <div class="flex flex-wrap gap-3 pt-1">
+            <a href="https://wa.me/96170123456?text=${waMsg}" target="_blank" rel="noopener"
+               class="px-5 py-2.5 rounded-full bg-terracotta hover:bg-terracotta-hover text-cream text-xs font-bold uppercase tracking-wider transition-colors">
+              Confirm via WhatsApp
+            </a>
+          </div>
+        </div>
+      `;
+
+      showToast('Reservation Confirmed', `Reference ${record.ref} sent to info@casavelora.example.`);
+    }
+
+    // -------------------- GALLERY PAGE --------------------
+    function getGalleryTemplate() {
+      const cats = ['All', 'Food', 'Interior', 'Exterior', 'Events'];
+      const filtered = activeGalleryCategory === 'All'
+        ? GALLERY_ITEMS
+        : GALLERY_ITEMS.filter(item => item.category === activeGalleryCategory);
+
+      return `
+        <div class="section-fade-in max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-8">
+          <div class="space-y-2">
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta">${t('nav_gallery')}</span>
+            <h1 class="font-serif-display text-5xl sm:text-6xl font-bold text-pine">
+              ${currentLang === 'ar' ? 'صور الأطباق والأجواء والمناسبات' : 'Food, Interior, Exterior & Events'}
+            </h1>
+          </div>
+
+          <div class="flex flex-wrap gap-2">
+            ${cats.map(cat => `
+              <button onclick="activeGalleryCategory='${cat}'; renderRoute('gallery');"
+                      class="px-4 py-2 rounded-full text-xs font-bold transition-colors ${activeGalleryCategory === cat ? 'bg-pine text-cream' : 'bg-parchment text-charcoal hover:bg-sand'}">
+                ${cat}
+              </button>
+            `).join('')}
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            ${filtered.map(item => {
+              const cap = currentLang === 'ar' ? item.captionAr : item.captionEn;
+              return `
+                <figure onclick="openLightbox('${item.img}', '${item.category}', '${cap.replace(/'/g, "\\'")}')"
+                        class="velora-reveal group relative h-72 rounded-3xl overflow-hidden bg-parchment border border-sand cursor-pointer shadow-xs">
+                  <img src="${item.img}"
+                       onerror="this.onerror=null;this.src='${FALLBACK_DISH_IMG}';"
+                       alt="${cap}"
+                       class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                       loading="lazy" />
+                  <div class="absolute inset-0 bg-gradient-to-t from-pine-deep/80 via-transparent to-transparent"></div>
+                  <figcaption class="absolute bottom-4 start-4 end-4 text-cream">
+                    <span class="text-[10px] font-bold uppercase tracking-widest text-terracotta-soft block">${item.category}</span>
+                    <span class="font-serif-display text-xl font-bold">${cap}</span>
+                  </figcaption>
+                </figure>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function openLightbox(img, category, caption) {
+      document.getElementById('lightboxImg').src = img;
+      document.getElementById('lightboxCat').textContent = category;
+      document.getElementById('lightboxCaption').textContent = caption;
+      document.getElementById('lightboxModal').classList.remove('hidden');
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightboxModal').classList.add('hidden');
+    }
+
+    // -------------------- CONTACT & HAMRA BEIRUT LOCATION PAGE --------------------
+    function getContactTemplate() {
+      return `
+        <div class="section-fade-in max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-10">
+          <div class="space-y-2">
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta">${t('nav_contact')}</span>
+            <h1 class="font-serif-display text-5xl sm:text-6xl font-bold text-pine">
+              ${currentLang === 'ar' ? 'تواصل معنا في الحمرا، بيروت' : 'Visit Casa Velora in Hamra'}
+            </h1>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <!-- Details & Map -->
+            <div class="lg:col-span-5 space-y-6">
+              <div class="bg-cream border border-sand rounded-3xl p-6 sm:p-7 space-y-3 text-sm">
+                <h2 class="font-serif-display text-3xl font-bold text-pine">${t('brand_name')}</h2>
+                <p class="text-charcoal"><strong>Address:</strong> ${t('address_full')}</p>
+                <p class="text-charcoal"><strong>Phone:</strong> <a href="tel:+96170123456" dir="ltr" class="font-bold text-pine hover:underline">+961 70 123 456</a></p>
+                <p class="text-charcoal"><strong>Email:</strong> <a href="mailto:info@casavelora.example" class="font-semibold text-terracotta hover:underline">info@casavelora.example</a></p>
+                <p class="text-charcoal"><strong>Instagram:</strong> <a href="https://instagram.com/casavelora" target="_blank" rel="noopener" class="font-semibold text-pine hover:underline">@casavelora</a></p>
+                <div class="pt-2 border-t border-sand text-xs text-charcoal space-y-1">
+                  <p class="font-bold text-pine uppercase tracking-wider">${t('hours_title')}</p>
+                  <p data-i18n="hours_mon_thu">Monday–Thursday: 12 PM – 11 PM</p>
+                  <p data-i18n="hours_fri_sun">Friday–Sunday: 12 PM – 12 AM</p>
+                </div>
+                <div class="flex flex-wrap gap-2.5 pt-2">
+                  <a href="https://wa.me/96170123456" target="_blank" rel="noopener" class="flex-1 text-center py-3 rounded-xl bg-pine hover:bg-pine-light text-cream text-xs font-bold">
+                    WhatsApp
+                  </a>
+                  <a href="https://www.google.com/maps/search/?api=1&query=Hamra+Beirut+Lebanon" target="_blank" rel="noopener" class="flex-1 text-center py-3 rounded-xl bg-parchment hover:bg-sand text-pine text-xs font-bold">
+                    Google Maps ↗
+                  </a>
+                </div>
+              </div>
+
+              <div class="h-64 rounded-3xl overflow-hidden border border-sand shadow-xs">
+                <iframe title="Hamra Beirut Location Map"
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=35.4760%2C33.8920%2C35.4950%2C33.9030&layer=mapnik&marker=33.8975%2C35.4855"
+                        class="w-full h-full" loading="lazy"></iframe>
+              </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="lg:col-span-7 bg-cream border border-sand rounded-3xl p-6 sm:p-10 shadow-sm">
+              <h2 class="font-serif-display text-3xl font-bold text-pine mb-5">Send Us a Message</h2>
+              <form onsubmit="handleContactSubmit(event)" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-pine mb-1.5">Your Name *</label>
+                    <input type="text" required placeholder="Full name" class="w-full px-4 py-3 rounded-xl bg-parchment/70 border border-sand text-sm" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-pine mb-1.5">Phone or Email *</label>
+                    <input type="text" required placeholder="+961 70 123 456 / email" class="w-full px-4 py-3 rounded-xl bg-parchment/70 border border-sand text-sm" />
+                  </div>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold uppercase tracking-wider text-pine mb-1.5">Subject</label>
+                  <input type="text" value="Table / Catering / General Inquiry" class="w-full px-4 py-3 rounded-xl bg-parchment/70 border border-sand text-sm" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold uppercase tracking-wider text-pine mb-1.5">Message *</label>
+                  <textarea rows="4" required placeholder="How can our team in Hamra help you?" class="w-full px-4 py-3 rounded-xl bg-parchment/70 border border-sand text-sm"></textarea>
+                </div>
+                <button type="submit" class="px-8 py-3.5 rounded-full bg-terracotta hover:bg-terracotta-hover text-cream text-xs font-bold uppercase tracking-wider transition-colors">
+                  Send Message
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      e.target.reset();
+      showToast('Message Received', 'Our Hamra team has received your inquiry for info@casavelora.example.');
+    }
+
+    // =========================================================================
+    // 8. MENU MANAGER MODAL LOGIC (PRICE UPDATES, ADD, DELETE, RESET)
+    // =========================================================================
+    function openMenuManager() {
+      renderMenuManagerList();
+      document.getElementById('menuManagerModal').classList.remove('hidden');
+    }
+
+    function closeMenuManager() {
+      document.getElementById('menuManagerModal').classList.add('hidden');
+    }
+
+    function renderMenuManagerList() {
+      const container = document.getElementById('menuManagerList');
+      if (!container) return;
+
+      container.innerHTML = dishesData.map((dish, idx) => `
+        <div class="bg-cream border border-sand rounded-2xl p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs">
+          <div class="flex items-center gap-3">
+            <img src="${dish.img || FALLBACK_DISH_IMG}"
+                 onerror="this.onerror=null;this.src='${FALLBACK_DISH_IMG}';"
+                 alt="${dish.nameEn}" class="w-12 h-12 rounded-xl object-cover shrink-0" />
+            <div>
+              <p class="font-bold text-pine text-sm">${dish.nameEn} <span class="text-terracotta font-normal">(${dish.category})</span></p>
+              <p class="text-charcoal">${dish.dietary} • ${dish.nameAr || ''}</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <label class="flex items-center gap-1 font-bold text-pine">
+              USD $
+              <input type="number" min="1" step="0.5" value="${dish.price}"
+                     onchange="updateDishPrice(${idx}, this.value)"
+                     class="w-20 px-2.5 py-1.5 rounded-lg bg-parchment border border-sand font-bold text-ink" />
+            </label>
+            <button onclick="toggleDishFeatured(${idx})"
+                    class="px-3 py-1.5 rounded-full font-bold ${dish.featured ? 'bg-terracotta text-cream' : 'bg-parchment text-charcoal'}">
+              ${dish.featured ? '★ Featured' : '☆ Feature'}
+            </button>
+            <button onclick="deleteDish(${idx})"
+                    class="px-3 py-1.5 rounded-full bg-rose-100 hover:bg-rose-200 text-rose-900 font-bold">
+              Delete
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function updateDishPrice(idx, val) {
+      const num = Number(val);
+      if (Number.isNaN(num) || num <= 0) return;
+      dishesData[idx].price = num;
+      saveDishes();
+      if (currentRoute === 'menu') applyMenuFilters();
+      if (currentRoute === 'home') renderRoute('home');
+      showToast('Price Updated', `${dishesData[idx].nameEn} is now $${num}.`);
+    }
+
+    function toggleDishFeatured(idx) {
+      dishesData[idx].featured = !dishesData[idx].featured;
+      saveDishes();
+      renderMenuManagerList();
+      if (currentRoute === 'home') renderRoute('home');
+      showToast('Featured Updated', `${dishesData[idx].nameEn} featured status saved.`);
+    }
+
+    function deleteDish(idx) {
+      const removed = dishesData[idx].nameEn;
+      dishesData.splice(idx, 1);
+      saveDishes();
+      renderMenuManagerList();
+      if (currentRoute === 'menu') applyMenuFilters();
+      if (currentRoute === 'home') renderRoute('home');
+      showToast('Dish Removed', `${removed} removed from menu.`);
+    }
+
+    function handleAddDish(e) {
+      e.preventDefault();
+      const nameEn = document.getElementById('newDishNameEn').value.trim();
+      const nameAr = document.getElementById('newDishNameAr').value.trim() || nameEn;
+      const category = document.getElementById('newDishCat').value;
+      const price = Number(document.getElementById('newDishPrice').value);
+      const descEn = document.getElementById('newDishDescEn').value.trim();
+      const dietary = document.getElementById('newDishDietary').value;
+      const img = document.getElementById('newDishImg').value.trim() || FALLBACK_DISH_IMG;
+
+      dishesData.unshift({
+        id: 'dish-' + Date.now(),
+        category,
+        nameEn,
+        nameAr,
+        descEn,
+        descAr: descEn,
+        price,
+        dietary,
+        featured: true,
+        img
+      });
+
+      saveDishes();
+      e.target.reset();
+      document.getElementById('newDishPrice').value = '16';
+      document.getElementById('newDishImg').value = FALLBACK_DISH_IMG;
+      renderMenuManagerList();
+      if (currentRoute === 'menu') applyMenuFilters();
+      if (currentRoute === 'home') renderRoute('home');
+      showToast('Dish Added', `${nameEn} ($${price}) added to ${category}.`);
+    }
+
+    function resetMenuToDefault() {
+      dishesData = JSON.parse(JSON.stringify(DEFAULT_DISHES));
+      saveDishes();
+      renderMenuManagerList();
+      if (currentRoute === 'menu') applyMenuFilters();
+      if (currentRoute === 'home') renderRoute('home');
+      showToast('Menu Restored', 'Default Casa Velora menu restored.');
+    }
+
+    // =========================================================================
+    // 9. TOAST NOTIFICATION & INITIALIZATION
+    // =========================================================================
+    function showToast(title, message) {
+      const box = document.getElementById('veloraToast');
+      document.getElementById('veloraToastTitle').textContent = title;
+      document.getElementById('veloraToastMsg').textContent = message;
+      box.classList.remove('opacity-0', 'translate-y-[-10px]', 'pointer-events-none');
+      clearTimeout(window._veloraToastTimer);
+      window._veloraToastTimer = setTimeout(() => {
+        box.classList.add('opacity-0', 'translate-y-[-10px]', 'pointer-events-none');
+      }, 3400);
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      applyLanguage();
+      renderRoute('home');
+    });
+  </script>
+
+<!-- SiteUp Digital watermark -->
+<div aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2147483646;background-image:url(&quot;data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='360' height='240'><text x='50%' y='50%' text-anchor='middle' dominant-baseline='middle' transform='rotate(-24 180 120)' font-family='Arial,Helvetica,sans-serif' font-size='22' font-weight='700' letter-spacing='3' fill='%23808080' fill-opacity='0.16'>SiteUp Digital</text></svg>&quot;);background-repeat:repeat;"></div>
+<div aria-hidden="true" style="position:fixed;left:12px;bottom:12px;pointer-events:none;z-index:2147483647;padding:6px 12px;border-radius:999px;background:rgba(17,17,17,.72);color:#fff;font:600 11px/1 Arial,Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase;">Template by SiteUp Digital</div>
+</body>
+</html>

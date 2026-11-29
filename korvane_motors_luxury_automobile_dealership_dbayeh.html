@@ -1,0 +1,1916 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Meta Tags -->
+  <title>Korvane Motors | Driven By Excellence. — Luxury Automobile Dealership in Dbayeh, Lebanon</title>
+  <meta name="title" content="Korvane Motors | Driven By Excellence. — Luxury Automobile Dealership in Dbayeh, Lebanon" />
+  <meta name="description" content="Korvane Motors is a premier new and pre-owned luxury automobile dealership in Dbayeh, Lebanon. Browse performance coupes, grand tourers, and SUVs, compare specifications, and book a test drive online." />
+  <meta name="keywords" content="Korvane Motors, Dbayeh cars Lebanon, luxury car dealership Beirut, BMW M4, Mercedes S500, Porsche 911 Carrera, Range Rover Sport, Audi RS6 Avant, BMW X5, كورفان موتورز ضبية لبنان" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#09090B" />
+
+  <!-- Open Graph Meta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Korvane Motors | Driven By Excellence." />
+  <meta property="og:description" content="Curated new and pre-owned luxury vehicles in Dbayeh, Lebanon with transparent specifications and instant test drive scheduling." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1600&q=85" />
+
+  <!-- JSON-LD Structured Data (AutoDealer) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoDealer",
+    "name": "Korvane Motors",
+    "alternateName": "كورفان موتورز",
+    "description": "Driven By Excellence. New and pre-owned luxury automobile dealership in Dbayeh, Lebanon.",
+    "image": "https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1600&q=85",
+    "telephone": "+961-70-555-842",
+    "email": "sales@korvanemotors.example",
+    "priceRange": "$$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Dbayeh Coastal Highway",
+      "addressLocality": "Dbayeh",
+      "addressCountry": "LB"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "09:00",
+        "closes": "19:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    ],
+    "sameAs": [
+      "https://instagram.com/korvanemotors"
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts: Rajdhani & Plus Jakarta Sans (EN) + Cairo & Tajawal (AR) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Rajdhani:wght@600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#09090B',
+            carbon: '#111216',
+            graphite: '#191B20',
+            silver: {
+              DEFAULT: '#CBD5E1',
+              light: '#E2E8F0',
+              muted: '#94A3B8'
+            },
+            snow: '#FFFFFF',
+            alabaster: '#F8FAFC'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #09090B;
+      color: #F8FAFC;
+      overflow-x: hidden;
+    }
+
+    html[lang="en"] body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+    html[lang="en"] .font-display-auto {
+      font-family: 'Rajdhani', system-ui, sans-serif;
+    }
+
+    html[lang="ar"] body {
+      font-family: 'Cairo', 'Tajawal', system-ui, sans-serif;
+    }
+    html[lang="ar"] .font-display-auto {
+      font-family: 'Cairo', system-ui, sans-serif;
+    }
+
+    /* Metallic Silver Gradient Accent */
+    .btn-silver {
+      background: linear-gradient(135deg, #FFFFFF 0%, #E2E8F0 50%, #CBD5E1 100%);
+      color: #09090B;
+      transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-silver:hover {
+      background: linear-gradient(135deg, #FFFFFF 0%, #F8FAFC 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px -6px rgba(226, 232, 240, 0.35);
+    }
+    .btn-silver:active {
+      transform: translateY(0);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #111216;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #475569;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94A3B8;
+    }
+
+    /* Smooth View Transition */
+    .view-panel {
+      animation: autoFadeIn 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes autoFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Scroll Reveal */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-item.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-obsidian text-alabaster antialiased selection:bg-silver-light selection:text-obsidian">
+
+  <!-- TOP SHOWROOM BAR & LANGUAGE TOGGLE -->
+  <div class="bg-carbon border-b border-white/10 text-xs text-silver">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5">
+        <span class="w-2 h-2 rounded-full bg-silver-light animate-pulse"></span>
+        <span data-i18n="top_showroom">Dbayeh Showroom • Lebanon</span>
+        <span class="hidden md:inline text-white/20">|</span>
+        <span class="hidden md:inline text-silver-muted" data-i18n="top_hours">Mon–Fri 9 AM – 7 PM • Sat 9 AM – 5 PM • Sun Closed</span>
+      </div>
+
+      <div class="flex items-center gap-2 sm:gap-3">
+        <a href="tel:+96170555842" dir="ltr" class="hidden sm:inline text-white hover:text-silver font-semibold">+961 70 555 842</a>
+        <span class="hidden sm:inline text-white/20">|</span>
+
+        <!-- Admin Dashboard Trigger -->
+        <button onclick="navigateTo('admin')" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-graphite hover:bg-white text-silver-light hover:text-obsidian border border-white/15 font-semibold transition-all">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>
+          <span data-i18n="nav_admin">Admin Dashboard</span>
+        </button>
+
+        <!-- EN / AR RTL Switcher -->
+        <div class="inline-flex items-center rounded-full bg-graphite border border-white/15 p-0.5" role="group" aria-label="Language Switcher">
+          <button onclick="setLanguage('en')" data-lang-btn="en" class="lang-btn px-2.5 py-0.5 rounded-full text-[11px] font-extrabold bg-white text-obsidian transition-all">EN</button>
+          <button onclick="setLanguage('ar')" data-lang-btn="ar" class="lang-btn px-2.5 py-0.5 rounded-full text-[11px] font-bold text-silver hover:text-white transition-all">العربية</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY NAVIGATION HEADER -->
+  <header class="sticky top-0 z-40 bg-obsidian/95 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo -->
+        <a href="#home" onclick="navigateTo('home'); return false;" class="flex items-center gap-3 group">
+          <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-white via-silver to-silver-muted text-obsidian flex items-center justify-center font-display-auto text-2xl font-bold tracking-tight shadow-md group-hover:scale-105 transition-transform">
+            KM
+          </div>
+          <div>
+            <span class="font-display-auto text-2xl sm:text-3xl font-bold uppercase tracking-wider text-white block leading-none" data-i18n="brand_name">Korvane Motors</span>
+            <span class="text-[10px] uppercase tracking-[0.26em] text-silver-muted font-bold mt-1 block" data-i18n="tagline">Driven By Excellence.</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold">
+          <button onclick="navigateTo('home')" data-nav="home" class="nav-btn text-white transition-colors py-2" data-i18n="nav_home">Home</button>
+          <button onclick="navigateTo('inventory')" data-nav="inventory" class="nav-btn text-silver-muted hover:text-white transition-colors py-2" data-i18n="nav_inventory">Our Inventory</button>
+          <button onclick="navigateTo('services')" data-nav="services" class="nav-btn text-silver-muted hover:text-white transition-colors py-2" data-i18n="nav_services">Our Services</button>
+          <button onclick="navigateTo('about')" data-nav="about" class="nav-btn text-silver-muted hover:text-white transition-colors py-2" data-i18n="nav_about">About Us</button>
+          <button onclick="navigateTo('contact')" data-nav="contact" class="nav-btn text-silver-muted hover:text-white transition-colors py-2" data-i18n="nav_contact">Contact Us</button>
+        </nav>
+
+        <!-- Action Buttons: Compare, Test Drive & Mobile Drawer -->
+        <div class="flex items-center gap-2.5">
+          <button onclick="openCompareModal()" class="relative inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-graphite hover:bg-white/15 border border-white/15 text-xs font-bold text-silver-light transition-colors">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+            <span class="hidden sm:inline" data-i18n="compare_btn">Compare</span>
+            <span id="compareBadge" class="px-1.5 py-0.5 rounded-full bg-white text-obsidian text-[10px] font-extrabold">0</span>
+          </button>
+
+          <button onclick="navigateTo('test-drive')" class="btn-silver px-4 py-2.5 rounded-xl text-xs font-extrabold uppercase tracking-wider">
+            <span data-i18n="book_test_drive">Book a Test Drive</span>
+          </button>
+
+          <button onclick="toggleMobileMenu()" aria-label="Open Menu" class="lg:hidden p-2.5 rounded-xl bg-graphite border border-white/15 text-white hover:bg-white/10">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-carbon border-t border-white/10 px-4 pt-3 pb-6 space-y-1.5">
+      <button onclick="navigateTo('home'); toggleMobileMenu();" class="block w-full text-start px-4 py-3 rounded-xl bg-graphite text-white font-bold" data-i18n="nav_home">Home</button>
+      <button onclick="navigateTo('inventory'); toggleMobileMenu();" class="block w-full text-start px-4 py-3 rounded-xl text-silver hover:bg-graphite" data-i18n="nav_inventory">Our Inventory</button>
+      <button onclick="navigateTo('services'); toggleMobileMenu();" class="block w-full text-start px-4 py-3 rounded-xl text-silver hover:bg-graphite" data-i18n="nav_services">Our Services</button>
+      <button onclick="navigateTo('about'); toggleMobileMenu();" class="block w-full text-start px-4 py-3 rounded-xl text-silver hover:bg-graphite" data-i18n="nav_about">About Us</button>
+      <button onclick="navigateTo('contact'); toggleMobileMenu();" class="block w-full text-start px-4 py-3 rounded-xl text-silver hover:bg-graphite" data-i18n="nav_contact">Contact Us</button>
+      <button onclick="navigateTo('test-drive'); toggleMobileMenu();" class="block w-full text-start px-4 py-3 rounded-xl bg-white text-obsidian font-extrabold" data-i18n="book_test_drive">Book a Test Drive</button>
+      <button onclick="navigateTo('admin'); toggleMobileMenu();" class="block w-full text-start px-4 py-3 rounded-xl bg-graphite border border-white/15 text-silver-light font-bold" data-i18n="nav_admin">Admin Dashboard</button>
+    </div>
+  </header>
+
+  <!-- MAIN DYNAMIC VIEW CONTAINER -->
+  <main id="appRoot" class="min-h-[75vh]"></main>
+
+  <!-- FLOATING COMPARE DOCK (WHEN 1 OR MORE VEHICLES SELECTED) -->
+  <div id="compareDock" class="hidden fixed bottom-20 start-1/2 -translate-x-1/2 z-40 bg-carbon/95 backdrop-blur-md border border-silver/40 rounded-2xl px-5 py-3 shadow-2xl flex items-center gap-4 max-w-xl w-[92%]">
+    <div class="text-xs">
+      <span class="font-extrabold text-white" data-i18n="compare_dock_title">Vehicle Comparison</span>
+      <span id="compareDockCount" class="block text-silver-muted"></span>
+    </div>
+    <div class="flex items-center gap-2 ms-auto">
+      <button onclick="clearCompare()" class="px-3 py-1.5 rounded-lg bg-graphite hover:bg-white/10 text-xs font-semibold text-silver">
+        <span data-i18n="clear_btn">Clear</span>
+      </button>
+      <button onclick="openCompareModal()" class="btn-silver px-4 py-2 rounded-xl text-xs font-extrabold uppercase tracking-wider">
+        <span data-i18n="compare_now">Compare Specs</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- FLOATING WHATSAPP CONCIERGE BUTTON -->
+  <div class="fixed bottom-5 end-5 z-40">
+    <a href="https://wa.me/96170555842?text=Hello%20Korvane%20Motors!%20I%20would%20like%20assistance%20with%20a%20vehicle%20or%20test%20drive%20in%20Dbayeh." target="_blank" rel="noopener" aria-label="WhatsApp Korvane Motors"
+       class="btn-silver flex items-center gap-2 px-4 py-3.5 rounded-full shadow-2xl border border-white/30">
+      <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+      <span class="text-xs font-extrabold uppercase tracking-wider hidden sm:inline">WhatsApp</span>
+    </a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-carbon border-t border-white/10 text-silver mt-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-white text-obsidian flex items-center justify-center font-display-auto text-xl font-bold">KM</div>
+            <span class="font-display-auto text-2xl font-bold uppercase text-white" data-i18n="brand_name">Korvane Motors</span>
+          </div>
+          <p class="text-sm text-silver-muted leading-relaxed" data-i18n="footer_desc">
+            Driven By Excellence. Curated new and pre-owned luxury automobiles in Dbayeh, Lebanon with full inspection and transparent service.
+          </p>
+          <div class="flex items-center gap-3 pt-1">
+            <a href="https://instagram.com/korvanemotors" target="_blank" rel="noopener" aria-label="Instagram" class="w-10 h-10 rounded-xl bg-graphite hover:bg-white text-silver-light hover:text-obsidian border border-white/10 flex items-center justify-center transition-colors">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="https://wa.me/96170555842" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-10 h-10 rounded-xl bg-graphite hover:bg-white text-silver-light hover:text-obsidian border border-white/10 flex items-center justify-center transition-colors">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="font-display-auto text-xl font-bold uppercase text-white mb-4" data-i18n="footer_nav">Navigation</h4>
+          <ul class="space-y-2 text-sm text-silver-muted">
+            <li><button onclick="navigateTo('inventory')" class="hover:text-white transition-colors" data-i18n="nav_inventory">Our Inventory</button></li>
+            <li><button onclick="navigateTo('services')" class="hover:text-white transition-colors" data-i18n="nav_services">Our Services</button></li>
+            <li><button onclick="navigateTo('about')" class="hover:text-white transition-colors" data-i18n="nav_about">About Us</button></li>
+            <li><button onclick="navigateTo('test-drive')" class="hover:text-white transition-colors" data-i18n="book_test_drive">Book a Test Drive</button></li>
+            <li><button onclick="navigateTo('contact')" class="hover:text-white transition-colors" data-i18n="nav_contact">Contact Us</button></li>
+            <li><button onclick="navigateTo('admin')" class="text-silver-light font-semibold hover:underline" data-i18n="nav_admin">Admin Dashboard</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-display-auto text-xl font-bold uppercase text-white mb-4" data-i18n="footer_showroom">Dbayeh Showroom</h4>
+          <ul class="space-y-2.5 text-sm text-silver-muted">
+            <li>📍 <span data-i18n="top_showroom">Dbayeh Showroom • Lebanon</span></li>
+            <li>🕒 <span data-i18n="top_hours">Mon–Fri 9 AM – 7 PM • Sat 9 AM – 5 PM • Sun Closed</span></li>
+            <li>📞 <a href="tel:+96170555842" dir="ltr" class="text-white hover:text-silver font-semibold">+961 70 555 842</a></li>
+            <li>✉️ <a href="mailto:sales@korvanemotors.example" class="hover:text-white">sales@korvanemotors.example</a></li>
+            <li>📸 <a href="https://instagram.com/korvanemotors" target="_blank" rel="noopener" class="hover:text-white">@korvanemotors</a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-4">
+          <h4 class="font-display-auto text-xl font-bold uppercase text-white" data-i18n="footer_drive">Schedule a Drive</h4>
+          <p class="text-sm text-silver-muted leading-relaxed" data-i18n="footer_drive_desc">
+            Reserve a private test drive at our Dbayeh showroom and experience performance firsthand.
+          </p>
+          <button onclick="navigateTo('test-drive')" class="btn-silver w-full py-3 rounded-xl text-xs font-extrabold uppercase tracking-wider">
+            <span data-i18n="book_test_drive">Book a Test Drive</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="border-t border-white/10 mt-12 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-silver-muted">
+        <p>© 2026 <span data-i18n="brand_name">Korvane Motors</span>. <span data-i18n="rights">All rights reserved.</span></p>
+        <p class="uppercase tracking-widest text-silver-light font-semibold" data-i18n="tagline">Driven By Excellence.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- VEHICLE DETAIL MODAL -->
+  <div id="vehicleModal" class="fixed inset-0 z-50 hidden bg-obsidian/90 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto" onclick="closeVehicleModal()">
+    <div id="vehicleModalContent" class="bg-carbon border border-silver/30 rounded-3xl max-w-4xl w-full my-8 overflow-hidden shadow-2xl" onclick="event.stopPropagation()"></div>
+  </div>
+
+  <!-- VEHICLE COMPARISON MODAL -->
+  <div id="compareModal" class="fixed inset-0 z-50 hidden bg-obsidian/90 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto" onclick="closeCompareModal()">
+    <div id="compareModalContent" class="bg-carbon border border-silver/30 rounded-3xl max-w-6xl w-full my-8 p-6 sm:p-8 shadow-2xl" onclick="event.stopPropagation()"></div>
+  </div>
+
+  <!-- TOAST NOTIFICATION (Zero alert() calls) -->
+  <div id="toastBox" class="fixed top-24 end-5 z-50 max-w-sm w-full pointer-events-none opacity-0 translate-y-[-12px] transition-all duration-300">
+    <div class="bg-graphite text-white border border-silver/50 rounded-2xl p-4 shadow-2xl flex items-start gap-3">
+      <div class="w-8 h-8 rounded-xl bg-white text-obsidian flex items-center justify-center font-extrabold shrink-0">✓</div>
+      <div>
+        <p id="toastTitle" class="text-sm font-bold text-white"></p>
+        <p id="toastMsg" class="text-xs text-silver mt-0.5"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- COMPLETE APPLICATION SCRIPT -->
+  <script>
+    // =========================================================================
+    // 1. BILINGUAL DICTIONARY (ENGLISH LTR & ARABIC RTL)
+    // =========================================================================
+    const I18N = {
+      en: {
+        brand_name: "Korvane Motors",
+        tagline: "Driven By Excellence.",
+        top_showroom: "Dbayeh Showroom • Lebanon",
+        top_hours: "Mon–Fri 9 AM – 7 PM • Sat 9 AM – 5 PM • Sun Closed",
+        nav_admin: "Admin Dashboard",
+        nav_home: "Home",
+        nav_inventory: "Our Inventory",
+        nav_services: "Our Services",
+        nav_about: "About Us",
+        nav_contact: "Contact Us",
+        compare_btn: "Compare",
+        compare_dock_title: "Vehicle Comparison",
+        compare_now: "Compare Specs",
+        clear_btn: "Clear",
+        book_test_drive: "Book a Test Drive",
+        explore_inventory: "Explore Inventory",
+        hero_desc: "Curated new and pre-owned performance coupes, executive sedans, and luxury SUVs in Dbayeh, Lebanon. Inspected, documented, and ready to drive.",
+        feat_eyebrow: "CURATED SHOWROOM",
+        feat_title: "Featured Vehicles",
+        recent_eyebrow: "FRESH ARRIVALS",
+        recent_title: "Recently Added Vehicles",
+        view_all: "View Full Inventory →",
+        why_eyebrow: "THE KORVANE STANDARD",
+        why_title: "Why Choose Korvane Motors",
+        reviews_eyebrow: "CLIENT EXPERIENCES",
+        reviews_title: "Customer Testimonials",
+        inv_title: "Our Vehicle Inventory",
+        inv_sub: "Filter by brand, model, year, price, mileage, fuel type, transmission, body style, or condition.",
+        view_details: "View Details",
+        test_drive_short: "Test Drive",
+        add_compare: "Compare",
+        in_compare: "Comparing",
+        available_badge: "Available",
+        sold_badge: "Sold",
+        new_cond: "New",
+        used_cond: "Pre-Owned",
+        services_title: "Our Automotive Services",
+        services_sub: "End-to-end acquisition, trade-in evaluation, financing support, vehicle sourcing, technical inspection, and after-sales care.",
+        about_title: "About Korvane Motors",
+        about_sub: "Born in Dbayeh, Lebanon with a commitment to precision, transparency, and white-glove automotive service.",
+        contact_title: "Contact Korvane Motors",
+        contact_sub: "Dbayeh Showroom • +961 70 555 842 • sales@korvanemotors.example",
+        td_title: "Book a Test Drive",
+        td_sub: "Select your preferred vehicle, date, and time slot for an immediate reservation confirmation.",
+        footer_desc: "Driven By Excellence. Curated new and pre-owned luxury automobiles in Dbayeh, Lebanon with full inspection and transparent service.",
+        footer_nav: "Navigation",
+        footer_showroom: "Dbayeh Showroom",
+        footer_drive: "Schedule a Drive",
+        footer_drive_desc: "Reserve a private test drive at our Dbayeh showroom and experience performance firsthand.",
+        rights: "All rights reserved."
+      },
+      ar: {
+        brand_name: "كورفان موتورز",
+        tagline: "يقودنا التميّز.",
+        top_showroom: "معرض ضبية • لبنان",
+        top_hours: "الإثنين–الجمعة 9 ص – 7 م • السبت 9 ص – 5 م • الأحد مغلق",
+        nav_admin: "لوحة الإدارة",
+        nav_home: "الرئيسية",
+        nav_inventory: "السيارات المتوفرة",
+        nav_services: "خدماتنا",
+        nav_about: "عن الشركة",
+        nav_contact: "تواصل معنا",
+        compare_btn: "مقارنة",
+        compare_dock_title: "مقارنة السيارات",
+        compare_now: "عرض المقارنة",
+        clear_btn: "مسح",
+        book_test_drive: "احجز تجربة قيادة",
+        explore_inventory: "استكشف السيارات",
+        hero_desc: "مجموعة مختارة من السيارات الفاخرة الجديدة والمستعملة في ضبية، لبنان. مفحوصة بدقة وجاهزة لتجربة قيادة فورية.",
+        feat_eyebrow: "مختارات المعرض",
+        feat_title: "السيارات المميزة",
+        recent_eyebrow: "وصل حديثاً",
+        recent_title: "السيارات المضافة مؤخراً",
+        view_all: "عرض جميع السيارات ←",
+        why_eyebrow: "معيار كورفان",
+        why_title: "لماذا تختار كورفان موتورز",
+        reviews_eyebrow: "آراء العملاء",
+        reviews_title: "تجارب عملائنا",
+        inv_title: "معرض السيارات والمخزون",
+        inv_sub: "فلترة السيارات حسب العلامة التجارية، الطراز، السنة، السعر، المسافة المقطوعة، الوقود، ناقل الحركة، الهيكل أو الحالة.",
+        view_details: "التفاصيل",
+        test_drive_short: "تجربة قيادة",
+        add_compare: "مقارنة",
+        in_compare: "ضمن المقارنة",
+        available_badge: "متوفرة",
+        sold_badge: "مباعة",
+        new_cond: "جديدة",
+        used_cond: "مستعملة بحالة ممتازة",
+        services_title: "خدماتنا المتكاملة",
+        services_sub: "بيع السيارات، الاستبدال، تسهيلات التمويل، البحث الخاص، الفحص الفني الدقيق، وخدمات ما بعد البيع.",
+        about_title: "عن كورفان موتورز",
+        about_sub: "انطلقنا من ضبية في لبنان برؤية ترتكز على الشفافية والدقة والخدمة الراقية لعشاق السيارات.",
+        contact_title: "تواصل مع كورفان موتورز",
+        contact_sub: "معرض ضبية • 555 842 70 961+ • sales@korvanemotors.example",
+        td_title: "احجز تجربة قيادة",
+        td_sub: "اختر السيارة واليوم والوقت المناسب لتأكيد طلب تجربة القيادة فوراً.",
+        footer_desc: "يقودنا التميّز. سيارات فاخرة جديدة ومستعملة في ضبية، لبنان مع فحص كامل وخدمة شفافة.",
+        footer_nav: "التنقل",
+        footer_showroom: "معرض ضبية",
+        footer_drive: "احجز تجربة قيادة",
+        footer_drive_desc: "احجز تجربة قيادة خاصة في معرضنا في ضبية واكتشف الأداء بنفسك.",
+        rights: "جميع الحقوق محفوظة."
+      }
+    };
+
+    // =========================================================================
+    // 2. SEEDED VEHICLE INVENTORY (INCLUDES ALL 6 REQUIRED VEHICLES + 2 MORE)
+    // =========================================================================
+    const DEFAULT_VEHICLES = [
+      {
+        id: 'vm-m4-2024',
+        brand: 'BMW',
+        model: 'M4 Competition',
+        modelAr: 'إم 4 كومبيتيشن',
+        year: 2024,
+        price: 89000,
+        mileage: 4200,
+        fuel: 'Petrol',
+        transmission: 'Automatic',
+        bodyType: 'Coupe',
+        condition: 'Pre-Owned',
+        status: 'Available',
+        featured: true,
+        recentOrder: 1,
+        engine: '3.0L Twin-Turbo Inline-6 (503 HP)',
+        extColor: 'Brooklyn Grey Metallic',
+        intColor: 'Kyalami Orange / Black Merino Leather',
+        gallery: [
+          'https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1200&q=80',
+          'https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1200&q=80'
+        ],
+        descEn: 'Razor-sharp 2024 BMW M4 Competition Coupe in Brooklyn Grey with carbon bucket trim, M Drive Professional, and full documented service history.',
+        descAr: 'بي إم دبليو M4 كومبيتيشن موديل 2024 باللون الرمادي بروكلين مع تجهيزات رياضية متكاملة وسجل صيانة موثق.',
+        features: ['M Carbon Exterior Package', 'Harman Kardon Surround Sound', 'Laser Adaptive LED Headlights', 'M Drive Telemetry']
+      },
+      {
+        id: 'vm-s500-2023',
+        brand: 'Mercedes-Benz',
+        model: 'S500',
+        modelAr: 'إس 500 الفئة S',
+        year: 2023,
+        price: 105000,
+        mileage: 9800,
+        fuel: 'Hybrid',
+        transmission: 'Automatic',
+        bodyType: 'Sedan',
+        condition: 'Pre-Owned',
+        status: 'Available',
+        featured: true,
+        recentOrder: 2,
+        engine: '3.0L Inline-6 Mild Hybrid (429 HP)',
+        extColor: 'Obsidian Black Metallic',
+        intColor: 'Macchiato Beige Nappa Leather',
+        gallery: [
+          'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1200&q=80',
+          'https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=1200&q=80'
+        ],
+        descEn: 'Flagship 2023 Mercedes-Benz S500 finished in Obsidian Black over Macchiato Beige leather, offering whisper-quiet air suspension and executive rear comfort.',
+        descAr: 'مرسيدس بنز S500 موديل 2023 باللون الأسود أوبسيديان مع جلد بيج ماكياتو ونظام تعليق هوائي فائق النعومة.',
+        features: ['Executive Rear Lounge Seating', 'MBUX Augmented HUD', 'Burmester 3D Sound System', 'AIRMATIC Air Suspension']
+      },
+      {
+        id: 'vm-911-2022',
+        brand: 'Porsche',
+        model: '911 Carrera',
+        modelAr: '911 كاريرا',
+        year: 2022,
+        price: 125000,
+        mileage: 7600,
+        fuel: 'Petrol',
+        transmission: 'Automatic',
+        bodyType: 'Coupe',
+        condition: 'Pre-Owned',
+        status: 'Available',
+        featured: true,
+        recentOrder: 3,
+        engine: '3.0L Twin-Turbo Flat-6 (379 HP)',
+        extColor: 'GT Silver Metallic',
+        intColor: 'Slate Grey / Chalk Leather',
+        gallery: [
+          'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80',
+          'https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&w=1200&q=80'
+        ],
+        descEn: 'Iconic 2022 Porsche 911 Carrera in GT Silver Metallic with Sport Chrono package, 8-speed PDK transmission, and timeless silhouette.',
+        descAr: 'بورشه 911 كاريرا موديل 2022 باللون الفضي GT مع حزمة سبورت كرونو وناقل حركة PDK من 8 سرعات.',
+        features: ['Sport Chrono Package', '8-Speed Porsche Doppelkupplung (PDK)', '20"/21" Carrera S Wheels', 'BOSE Surround Sound']
+      },
+      {
+        id: 'vm-rrs-2024',
+        brand: 'Land Rover',
+        model: 'Range Rover Sport',
+        modelAr: 'رينج روفر سبورت',
+        year: 2024,
+        price: 98000,
+        mileage: 2900,
+        fuel: 'Petrol',
+        transmission: 'Automatic',
+        bodyType: 'SUV',
+        condition: 'Pre-Owned',
+        status: 'Available',
+        featured: true,
+        recentOrder: 4,
+        engine: '3.0L Turbocharged Inline-6 (395 HP)',
+        extColor: 'Santorini Black',
+        intColor: 'Caraway Semi-Aniline Leather',
+        gallery: [
+          'https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1200&q=80',
+          'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1200&q=80'
+        ],
+        descEn: 'Commanding 2024 Range Rover Sport combining athletic handling, panoramic glass roof, and refined cabin craftsmanship.',
+        descAr: 'رينج روفر سبورت موديل 2024 بتصميم رياضي مهيب وسقف بانورامي ومقصورة فاخرة.',
+        features: ['Dynamic Air Suspension', 'Panoramic Sliding Roof', 'Meridian Sound System', 'All-Wheel Steering']
+      },
+      {
+        id: 'vm-rs6-2023',
+        brand: 'Audi',
+        model: 'RS6 Avant',
+        modelAr: 'آر إس 6 أفانت',
+        year: 2023,
+        price: 95000,
+        mileage: 8100,
+        fuel: 'Petrol',
+        transmission: 'Automatic',
+        bodyType: 'Wagon',
+        condition: 'Pre-Owned',
+        status: 'Available',
+        featured: true,
+        recentOrder: 5,
+        engine: '4.0L Twin-Turbo V8 (591 HP)',
+        extColor: 'Nardo Grey',
+        intColor: 'Black Valcona Leather / Red Stitching',
+        gallery: [
+          'https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?auto=format&fit=crop&w=1200&q=80',
+          'https://images.unsplash.com/photo-1542362567-891d3e2466b5?auto=format&fit=crop&w=1200&q=80'
+        ],
+        descEn: 'High-output 2023 Audi RS6 Avant in Nardo Grey delivering supercar V8 velocity with everyday grand-touring versatility and quattro all-wheel drive.',
+        descAr: 'أودي RS6 أفانت موديل 2023 باللون الرمادي ناردو بمحرك V8 جبار ونظام كواترو للدفع الرباعي.',
+        features: ['quattro Sport Differential', 'RS Sport Exhaust System', 'Bang & Olufsen 3D Audio', 'Matrix LED Laser Headlights']
+      },
+      {
+        id: 'vm-x5-2022',
+        brand: 'BMW',
+        model: 'X5',
+        modelAr: 'إكس 5',
+        year: 2022,
+        price: 62000,
+        mileage: 16400,
+        fuel: 'Petrol',
+        transmission: 'Automatic',
+        bodyType: 'SUV',
+        condition: 'Pre-Owned',
+        status: 'Available',
+        featured: false,
+        recentOrder: 6,
+        engine: '3.0L Turbocharged Inline-6 (335 HP)',
+        extColor: 'Mineral White Metallic',
+        intColor: 'Cognac Vernasca Leather',
+        gallery: [
+          'https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1200&q=80',
+          'https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1200&q=80'
+        ],
+        descEn: 'Versatile 2022 BMW X5 finished in Mineral White with Cognac leather upholstery, digital cockpit, and smooth daily driving comfort.',
+        descAr: 'بي إم دبليو X5 موديل 2022 باللون الأبيض المعدني مع جلد كونياك وقمرة قيادة رقمية متكاملة.',
+        features: ['Panoramic Sky Lounge', 'Live Cockpit Professional', 'Parking Assistant Plus', 'Heated Front Seats']
+      },
+      {
+        id: 'vm-cayenne-2025',
+        brand: 'Porsche',
+        model: 'Cayenne Coupe',
+        modelAr: 'كايين كوبيه',
+        year: 2025,
+        price: 112000,
+        mileage: 0,
+        fuel: 'Hybrid',
+        transmission: 'Automatic',
+        bodyType: 'SUV',
+        condition: 'New',
+        status: 'Available',
+        featured: true,
+        recentOrder: 7,
+        engine: '3.0L Turbo E-Hybrid (463 HP)',
+        extColor: 'Chalk / Silver Trim',
+        intColor: 'Black Smooth Finish Leather',
+        gallery: [
+          'https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&w=1200&q=80',
+          'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80'
+        ],
+        descEn: 'Brand-new 2025 Porsche Cayenne Coupe E-Hybrid with zero delivery mileage, adaptive air suspension, and sculpted coupe roofline.',
+        descAr: 'بورشه كايين كوبيه هايبرد موديل 2025 جديدة بالكامل بسقف كوبيه انسيابي ونظام تعليق متطور.',
+        features: ['Zero Delivery Mileage', 'Adaptive Air Suspension', 'Passenger Display Screen', 'Surround View Camera']
+      },
+      {
+        id: 'vm-amggt-2023',
+        brand: 'Mercedes-Benz',
+        model: 'AMG GT 53',
+        modelAr: 'إيه إم جي GT 53',
+        year: 2023,
+        price: 92000,
+        mileage: 6300,
+        fuel: 'Hybrid',
+        transmission: 'Automatic',
+        bodyType: 'Coupe',
+        condition: 'Pre-Owned',
+        status: 'Available',
+        featured: false,
+        recentOrder: 8,
+        engine: '3.0L AMG Inline-6 EQ Boost (429 HP)',
+        extColor: 'High-Tech Silver Metallic',
+        intColor: 'Black Nappa Leather',
+        gallery: [
+          'https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=1200&q=80',
+          'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1200&q=80'
+        ],
+        descEn: 'Sleek 2023 Mercedes-AMG GT 53 in High-Tech Silver blending four-door practicality with AMG performance acoustics.',
+        descAr: 'مرسيدس AMG GT 53 موديل 2023 باللون الفضي هاي-تك بأداء رياضي استثنائي وتصميم أنيق.',
+        features: ['AMG RIDE CONTROL+', 'AMG Performance Exhaust', 'Active Rear Spoiler', 'Burmester Surround Sound']
+      }
+    ];
+
+    // =========================================================================
+    // 3. APPLICATION STATE & PERSISTENCE
+    // =========================================================================
+    let currentLang = localStorage.getItem('vm_lang') || 'en';
+    let currentView = 'home';
+    let preselectedTestDriveCarId = '';
+    let compareIds = JSON.parse(localStorage.getItem('vm_compare')) || [];
+
+    let vehiclesData = JSON.parse(localStorage.getItem('vm_vehicles')) || JSON.parse(JSON.stringify(DEFAULT_VEHICLES));
+    let testDrivesData = JSON.parse(localStorage.getItem('vm_test_drives')) || [
+      {
+        ref: 'TD-3091',
+        vehicleId: 'vm-m4-2024',
+        vehicleTitle: '2024 BMW M4 Competition',
+        date: '2026-12-03',
+        time: '11:30 AM',
+        name: 'Karim Abi Saab',
+        phone: '+961 71 440 812',
+        email: 'karim.abisabb@example.com',
+        notes: 'Interested in highway feel around Dbayeh.',
+        status: 'Confirmed'
+      }
+    ];
+    let inquiriesData = JSON.parse(localStorage.getItem('vm_inquiries')) || [
+      {
+        ref: 'INQ-882',
+        name: 'Rami Haddad',
+        email: 'rami.haddad@example.com',
+        phone: '+961 70 901 223',
+        subject: 'Trade-In Evaluation',
+        message: 'Looking to trade in my 2021 sedan toward a 2024 Range Rover Sport.',
+        date: '2026-11-28'
+      }
+    ];
+
+    let lastTestDriveReceipt = null;
+
+    function persistAll() {
+      localStorage.setItem('vm_vehicles', JSON.stringify(vehiclesData));
+      localStorage.setItem('vm_test_drives', JSON.stringify(testDrivesData));
+      localStorage.setItem('vm_inquiries', JSON.stringify(inquiriesData));
+      localStorage.setItem('vm_compare', JSON.stringify(compareIds));
+    }
+
+    // =========================================================================
+    // 4. LANGUAGE, NAVIGATION & HELPERS
+    // =========================================================================
+    function t(key) {
+      return (I18N[currentLang] && I18N[currentLang][key]) || I18N.en[key] || key;
+    }
+
+    function getVehicleDisplayName(v) {
+      const m = currentLang === 'ar' && v.modelAr ? v.modelAr : v.model;
+      return `${v.year} ${v.brand} ${m}`;
+    }
+
+    function applyLanguage() {
+      const html = document.documentElement;
+      html.setAttribute('lang', currentLang);
+      html.setAttribute('dir', currentLang === 'ar' ? 'rtl' : 'ltr');
+
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        const isAct = btn.getAttribute('data-lang-btn') === currentLang;
+        btn.classList.toggle('bg-white', isAct);
+        btn.classList.toggle('text-obsidian', isAct);
+        btn.classList.toggle('font-extrabold', isAct);
+        btn.classList.toggle('text-silver', !isAct);
+      });
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (I18N[currentLang] && I18N[currentLang][key]) {
+          el.textContent = I18N[currentLang][key];
+        }
+      });
+
+      updateCompareUI();
+    }
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      localStorage.setItem('vm_lang', lang);
+      applyLanguage();
+      renderView(currentView);
+    }
+
+    function navigateTo(view, opts = {}) {
+      currentView = view;
+      if (opts.vehicleId) preselectedTestDriveCarId = opts.vehicleId;
+
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        const active = btn.getAttribute('data-nav') === view;
+        btn.classList.toggle('text-white', active);
+        btn.classList.toggle('text-silver-muted', !active);
+      });
+
+      renderView(view);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    }
+
+    function initRevealObserver() {
+      const obs = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            e.target.classList.add('is-visible');
+            obs.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      document.querySelectorAll('.reveal-item').forEach(el => obs.observe(el));
+    }
+
+    // =========================================================================
+    // 5. VEHICLE CARD & COMPARE LOGIC
+    // =========================================================================
+    function toggleCompare(id) {
+      const idx = compareIds.indexOf(id);
+      if (idx > -1) {
+        compareIds.splice(idx, 1);
+      } else {
+        if (compareIds.length >= 3) {
+          showToast('Comparison Limit (3)', 'Remove one vehicle before adding another.');
+          return;
+        }
+        compareIds.push(id);
+      }
+      persistAll();
+      updateCompareUI();
+      if (currentView === 'inventory' || currentView === 'home') {
+        renderView(currentView);
+      }
+    }
+
+    function clearCompare() {
+      compareIds = [];
+      persistAll();
+      updateCompareUI();
+      if (currentView === 'inventory' || currentView === 'home') {
+        renderView(currentView);
+      }
+    }
+
+    function updateCompareUI() {
+      const badge = document.getElementById('compareBadge');
+      const dock = document.getElementById('compareDock');
+      const countEl = document.getElementById('compareDockCount');
+      if (badge) badge.textContent = compareIds.length;
+      if (dock && countEl) {
+        if (compareIds.length > 0) {
+          dock.classList.remove('hidden');
+          countEl.textContent = `${compareIds.length} / 3 ${currentLang === 'ar' ? 'سيارات محددة' : 'vehicles selected'}`;
+        } else {
+          dock.classList.add('hidden');
+        }
+      }
+    }
+
+    function openCompareModal() {
+      if (compareIds.length === 0) {
+        showToast('No Vehicles Selected', 'Click Compare on any vehicle card to compare specifications.');
+        return;
+      }
+      const selected = vehiclesData.filter(v => compareIds.includes(v.id));
+      const modal = document.getElementById('compareModal');
+      const content = document.getElementById('compareModalContent');
+
+      const rows = [
+        { label: currentLang === 'ar' ? 'السعر' : 'Price', fn: v => `$${Number(v.price).toLocaleString()}` },
+        { label: currentLang === 'ar' ? 'السنة' : 'Year', fn: v => v.year },
+        { label: currentLang === 'ar' ? 'الحالة' : 'Condition', fn: v => v.condition === 'New' ? t('new_cond') : t('used_cond') },
+        { label: currentLang === 'ar' ? 'المسافة' : 'Mileage', fn: v => `${Number(v.mileage).toLocaleString()} km` },
+        { label: currentLang === 'ar' ? 'المحرك' : 'Engine', fn: v => v.engine },
+        { label: currentLang === 'ar' ? 'ناقل الحركة' : 'Transmission', fn: v => v.transmission },
+        { label: currentLang === 'ar' ? 'الوقود' : 'Fuel Type', fn: v => v.fuel },
+        { label: currentLang === 'ar' ? 'الهيكل' : 'Body Type', fn: v => v.bodyType },
+        { label: currentLang === 'ar' ? 'اللون الخارجي' : 'Exterior Color', fn: v => v.extColor },
+        { label: currentLang === 'ar' ? 'اللون الداخلي' : 'Interior Color', fn: v => v.intColor }
+      ];
+
+      content.innerHTML = `
+        <div class="flex items-center justify-between gap-4 border-b border-white/10 pb-4 mb-6">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-widest text-silver-muted">${t('brand_name')}</span>
+            <h2 class="font-display-auto text-3xl font-bold uppercase text-white">${t('compare_dock_title')}</h2>
+          </div>
+          <button onclick="closeCompareModal()" class="w-10 h-10 rounded-xl bg-graphite hover:bg-white text-silver hover:text-obsidian font-bold flex items-center justify-center">✕</button>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-start border-collapse text-sm">
+            <thead>
+              <tr>
+                <th class="p-3 text-start text-xs uppercase text-silver-muted border-b border-white/10 w-40">${currentLang === 'ar' ? 'المواصفة' : 'Specification'}</th>
+                ${selected.map(v => `
+                  <th class="p-3 text-start border-b border-white/10 min-w-[200px]">
+                    <img src="${v.gallery[0]}" alt="${getVehicleDisplayName(v)}" class="h-32 w-full object-cover rounded-xl mb-2 border border-white/10" />
+                    <div class="font-display-auto text-xl font-bold text-white">${getVehicleDisplayName(v)}</div>
+                  </th>
+                `).join('')}
+              </tr>
+            </thead>
+            <tbody>
+              ${rows.map(r => `
+                <tr class="border-b border-white/5 hover:bg-white/[0.02]">
+                  <td class="p-3 text-xs font-bold text-silver-muted">${r.label}</td>
+                  ${selected.map(v => `<td class="p-3 font-semibold text-white">${r.fn(v)}</td>`).join('')}
+                </tr>
+              `).join('')}
+              <tr>
+                <td class="p-3"></td>
+                ${selected.map(v => `
+                  <td class="p-3">
+                    <button onclick="closeCompareModal(); navigateTo('test-drive', { vehicleId: '${v.id}' })" class="btn-silver w-full py-2.5 rounded-xl text-xs font-extrabold uppercase tracking-wider">
+                      ${t('book_test_drive')}
+                    </button>
+                  </td>
+                `).join('')}
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      `;
+
+      modal.classList.remove('hidden');
+    }
+
+    function closeCompareModal() {
+      document.getElementById('compareModal').classList.add('hidden');
+    }
+
+    function getVehicleCardHTML(v) {
+      const isSold = v.status === 'Sold';
+      const isCompared = compareIds.includes(v.id);
+      const desc = currentLang === 'ar' && v.descAr ? v.descAr : v.descEn;
+
+      return `
+        <div class="reveal-item bg-carbon border border-white/10 hover:border-silver/40 rounded-3xl overflow-hidden shadow-lg flex flex-col justify-between transition-all">
+          <div>
+            <div class="relative h-56 overflow-hidden bg-graphite">
+              <img src="${v.gallery[0]}" alt="${getVehicleDisplayName(v)}" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700 ${isSold ? 'opacity-60 grayscale' : ''}" />
+              <div class="absolute top-3 start-3 flex gap-1.5">
+                <span class="px-2.5 py-1 rounded-full text-[10px] font-extrabold uppercase ${isSold ? 'bg-rose-600 text-white' : 'bg-white text-obsidian'}">
+                  ${isSold ? t('sold_badge') : t('available_badge')}
+                </span>
+                <span class="px-2.5 py-1 rounded-full text-[10px] font-bold uppercase bg-obsidian/85 text-silver border border-white/15">
+                  ${v.condition === 'New' ? t('new_cond') : t('used_cond')}
+                </span>
+              </div>
+              <div class="absolute bottom-3 end-3 bg-obsidian/90 border border-white/15 px-3 py-1 rounded-xl font-display-auto text-2xl font-bold text-white">
+                $${Number(v.price).toLocaleString()}
+              </div>
+            </div>
+
+            <div class="p-6 space-y-3">
+              <div class="flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-silver-muted">
+                <span>${v.brand} • ${v.bodyType}</span>
+                <span>${v.year}</span>
+              </div>
+
+              <h3 class="font-display-auto text-2xl font-bold text-white leading-tight">${getVehicleDisplayName(v)}</h3>
+
+              <div class="grid grid-cols-3 gap-2 text-center bg-graphite/90 border border-white/5 rounded-xl p-2.5 text-xs">
+                <div>
+                  <span class="block text-[10px] text-silver-muted">${currentLang === 'ar' ? 'المسافة' : 'Mileage'}</span>
+                  <span class="font-bold text-white">${Number(v.mileage).toLocaleString()} km</span>
+                </div>
+                <div class="border-x border-white/10">
+                  <span class="block text-[10px] text-silver-muted">${currentLang === 'ar' ? 'الجير' : 'Trans.'}</span>
+                  <span class="font-bold text-white">${v.transmission}</span>
+                </div>
+                <div>
+                  <span class="block text-[10px] text-silver-muted">${currentLang === 'ar' ? 'الوقود' : 'Fuel'}</span>
+                  <span class="font-bold text-white">${v.fuel}</span>
+                </div>
+              </div>
+
+              <p class="text-xs text-silver-muted line-clamp-2 leading-relaxed">${desc}</p>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 pt-1 space-y-2">
+            <div class="grid grid-cols-2 gap-2">
+              <button onclick="openVehicleModal('${v.id}')" class="py-2.5 px-3 rounded-xl bg-graphite hover:bg-white/15 border border-white/15 text-xs font-bold text-white transition-colors">
+                ${t('view_details')}
+              </button>
+              <button onclick="navigateTo('test-drive', { vehicleId: '${v.id}' })" ${isSold ? 'disabled' : ''}
+                      class="btn-silver py-2.5 px-3 rounded-xl text-xs font-extrabold uppercase tracking-wider disabled:opacity-40 disabled:pointer-events-none">
+                ${t('test_drive_short')}
+              </button>
+            </div>
+
+            <button onclick="toggleCompare('${v.id}')" class="w-full py-2 rounded-xl border text-xs font-bold transition-colors ${isCompared ? 'bg-white text-obsidian border-white' : 'bg-transparent text-silver border-white/10 hover:border-silver/40'}">
+              ${isCompared ? '✓ ' + t('in_compare') : '+ ' + t('add_compare')}
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 6. INDIVIDUAL VEHICLE DETAIL MODAL
+    // =========================================================================
+    function openVehicleModal(id) {
+      const v = vehiclesData.find(x => x.id === id);
+      if (!v) return;
+
+      const modal = document.getElementById('vehicleModal');
+      const content = document.getElementById('vehicleModalContent');
+      const desc = currentLang === 'ar' && v.descAr ? v.descAr : v.descEn;
+      const similar = vehiclesData.filter(x => x.id !== v.id && (x.brand === v.brand || x.bodyType === v.bodyType)).slice(0, 2);
+
+      content.innerHTML = `
+        <div class="relative">
+          <button onclick="closeVehicleModal()" class="absolute top-4 end-4 z-20 w-10 h-10 rounded-full bg-obsidian/85 hover:bg-white text-white hover:text-obsidian font-bold flex items-center justify-center border border-white/20">✕</button>
+          <div class="h-72 sm:h-96 bg-graphite overflow-hidden">
+            <img id="modalMainImg" src="${v.gallery[0]}" alt="${getVehicleDisplayName(v)}" class="w-full h-full object-cover" />
+          </div>
+          ${v.gallery.length > 1 ? `
+            <div class="flex gap-2 p-4 bg-graphite border-b border-white/10">
+              ${v.gallery.map((img, i) => `
+                <button onclick="document.getElementById('modalMainImg').src='${img}'" class="w-20 h-14 rounded-lg overflow-hidden border border-white/20 hover:border-white">
+                  <img src="${img}" alt="Angle ${i + 1}" class="w-full h-full object-cover" />
+                </button>
+              `).join('')}
+            </div>
+          ` : ''}
+        </div>
+
+        <div class="p-6 sm:p-8 space-y-6">
+          <div class="flex flex-wrap items-baseline justify-between gap-3 border-b border-white/10 pb-5">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-widest text-silver-muted">${v.brand} • ${v.bodyType} • ${v.condition === 'New' ? t('new_cond') : t('used_cond')}</span>
+              <h2 class="font-display-auto text-3xl sm:text-4xl font-bold text-white mt-1">${getVehicleDisplayName(v)}</h2>
+            </div>
+            <div class="font-display-auto text-3xl sm:text-4xl font-bold text-white">$${Number(v.price).toLocaleString()}</div>
+          </div>
+
+          <p class="text-sm text-silver leading-relaxed">${desc}</p>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
+            <div class="bg-graphite border border-white/10 rounded-xl p-3.5">
+              <span class="text-silver-muted block">Mileage</span>
+              <span class="font-bold text-white text-sm">${Number(v.mileage).toLocaleString()} km</span>
+            </div>
+            <div class="bg-graphite border border-white/10 rounded-xl p-3.5">
+              <span class="text-silver-muted block">Transmission</span>
+              <span class="font-bold text-white text-sm">${v.transmission}</span>
+            </div>
+            <div class="bg-graphite border border-white/10 rounded-xl p-3.5">
+              <span class="text-silver-muted block">Fuel Type</span>
+              <span class="font-bold text-white text-sm">${v.fuel}</span>
+            </div>
+            <div class="bg-graphite border border-white/10 rounded-xl p-3.5">
+              <span class="text-silver-muted block">Engine</span>
+              <span class="font-bold text-white text-sm">${v.engine}</span>
+            </div>
+            <div class="bg-graphite border border-white/10 rounded-xl p-3.5 sm:col-span-2">
+              <span class="text-silver-muted block">Exterior Color</span>
+              <span class="font-bold text-white text-sm">${v.extColor}</span>
+            </div>
+            <div class="bg-graphite border border-white/10 rounded-xl p-3.5 sm:col-span-2">
+              <span class="text-silver-muted block">Interior Color</span>
+              <span class="font-bold text-white text-sm">${v.intColor}</span>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-xs font-extrabold uppercase tracking-wider text-silver-muted mb-2.5">Key Vehicle Features</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-white">
+              ${(v.features || []).map(f => `<div class="bg-graphite/70 border border-white/10 rounded-xl px-3.5 py-2.5">✦ ${f}</div>`).join('')}
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-3 pt-2">
+            <button onclick="closeVehicleModal(); navigateTo('test-drive', { vehicleId: '${v.id}' })" class="btn-silver px-6 py-3.5 rounded-xl text-xs font-extrabold uppercase tracking-wider">
+              ${t('book_test_drive')}
+            </button>
+            <a href="https://wa.me/96170555842?text=${encodeURIComponent(`Hello Korvane Motors! I am interested in the ${getVehicleDisplayName(v)} ($${Number(v.price).toLocaleString()}).`)}" target="_blank" rel="noopener"
+               class="px-6 py-3.5 rounded-xl bg-graphite hover:bg-white/15 border border-white/20 text-xs font-bold text-white">
+              WhatsApp Salesperson
+            </a>
+            <button onclick="closeVehicleModal(); navigateTo('contact')" class="px-6 py-3.5 rounded-xl bg-graphite hover:bg-white/15 border border-white/15 text-xs font-bold text-silver">
+              Contact Salesperson
+            </button>
+          </div>
+
+          ${similar.length > 0 ? `
+            <div class="border-t border-white/10 pt-5">
+              <h4 class="text-xs font-extrabold uppercase tracking-wider text-silver-muted mb-3">Similar Vehicles</h4>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                ${similar.map(s => `
+                  <div onclick="openVehicleModal('${s.id}')" class="cursor-pointer flex items-center gap-3 bg-graphite hover:bg-white/10 border border-white/10 rounded-2xl p-3 transition-colors">
+                    <img src="${s.gallery[0]}" alt="${getVehicleDisplayName(s)}" class="w-20 h-14 rounded-xl object-cover shrink-0" />
+                    <div>
+                      <p class="font-display-auto text-lg font-bold text-white leading-tight">${getVehicleDisplayName(s)}</p>
+                      <p class="text-xs text-silver font-semibold">$${Number(s.price).toLocaleString()}</p>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          ` : ''}
+        </div>
+      `;
+
+      modal.classList.remove('hidden');
+    }
+
+    function closeVehicleModal() {
+      document.getElementById('vehicleModal').classList.add('hidden');
+    }
+
+    // =========================================================================
+    // 7. PAGE RENDERERS
+    // =========================================================================
+    function renderView(view) {
+      const root = document.getElementById('appRoot');
+      switch (view) {
+        case 'home': root.innerHTML = getHomeHTML(); break;
+        case 'inventory': root.innerHTML = getInventoryHTML(); applyInventoryFilters(); break;
+        case 'services': root.innerHTML = getServicesHTML(); break;
+        case 'about': root.innerHTML = getAboutHTML(); break;
+        case 'contact': root.innerHTML = getContactHTML(); break;
+        case 'test-drive': root.innerHTML = getTestDriveHTML(); break;
+        case 'admin': root.innerHTML = getAdminHTML(); break;
+        default: root.innerHTML = getHomeHTML();
+      }
+      setTimeout(initRevealObserver, 30);
+    }
+
+    // -------------------- HOMEPAGE --------------------
+    function getHomeHTML() {
+      const featured = vehiclesData.filter(v => v.featured).slice(0, 3);
+      const recent = [...vehiclesData].sort((a, b) => (b.recentOrder || 0) - (a.recentOrder || 0)).slice(0, 3);
+
+      return `
+        <div class="view-panel">
+          <!-- FULL-SCREEN LUXURY VEHICLE HERO -->
+          <section class="relative min-h-[88vh] flex items-center overflow-hidden bg-obsidian">
+            <img src="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1920&q=85"
+                 alt="Korvane Motors Luxury Performance Vehicle"
+                 class="absolute inset-0 w-full h-full object-cover brightness-[0.48] scale-105" />
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/45 to-obsidian/60"></div>
+
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
+              <div class="max-w-3xl space-y-5">
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-carbon/85 border border-silver/30 text-silver-light text-xs font-bold uppercase tracking-[0.22em]">
+                  ${t('top_showroom')}
+                </span>
+                <h1 class="font-display-auto text-6xl sm:text-7xl lg:text-8xl font-bold uppercase text-white leading-[0.95] tracking-tight">
+                  ${t('brand_name')}
+                  <span class="block text-silver text-3xl sm:text-5xl mt-2 font-semibold">${t('tagline')}</span>
+                </h1>
+                <p class="text-base sm:text-lg text-silver/90 max-w-2xl leading-relaxed">
+                  ${t('hero_desc')}
+                </p>
+
+                <div class="flex flex-wrap gap-4 pt-3">
+                  <button onclick="navigateTo('inventory')" class="btn-silver px-8 py-4 rounded-xl text-xs sm:text-sm font-extrabold uppercase tracking-wider">
+                    ${t('explore_inventory')}
+                  </button>
+                  <button onclick="navigateTo('test-drive')" class="px-8 py-4 rounded-xl bg-carbon/85 hover:bg-graphite border border-silver/30 text-white text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors">
+                    ${t('book_test_drive')}
+                  </button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- FEATURED VEHICLES -->
+          <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 reveal-item">
+              <div>
+                <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-silver-muted">${t('feat_eyebrow')}</span>
+                <h2 class="font-display-auto text-4xl sm:text-5xl font-bold uppercase text-white mt-1">${t('feat_title')}</h2>
+              </div>
+              <button onclick="navigateTo('inventory')" class="text-sm font-bold text-silver-light hover:underline self-start sm:self-auto">
+                ${t('view_all')}
+              </button>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+              ${featured.map(getVehicleCardHTML).join('')}
+            </div>
+          </section>
+
+          <!-- RECENTLY ADDED VEHICLES -->
+          <section class="bg-carbon border-y border-white/10 py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 reveal-item">
+                <div>
+                  <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-silver-muted">${t('recent_eyebrow')}</span>
+                  <h2 class="font-display-auto text-4xl sm:text-5xl font-bold uppercase text-white mt-1">${t('recent_title')}</h2>
+                </div>
+                <button onclick="navigateTo('inventory')" class="text-sm font-bold text-silver-light hover:underline self-start sm:self-auto">
+                  ${t('view_all')}
+                </button>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+                ${recent.map(getVehicleCardHTML).join('')}
+              </div>
+            </div>
+          </section>
+
+          <!-- WHY CHOOSE US (6 PILLARS) -->
+          <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 reveal-item">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+              <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-silver-muted">${t('why_eyebrow')}</span>
+              <h2 class="font-display-auto text-4xl sm:text-5xl font-bold uppercase text-white mt-1">${t('why_title')}</h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              ${[
+                { n: '01', tEn: 'Multi-Point Inspection', tAr: 'فحص فني شامل متعدد النقاط', dEn: 'Every vehicle undergoes mechanical, diagnostic, and bodywork inspection before entering the showroom.', dAr: 'تخضع كل سيارة لفحص ميكانيكي وتشخيصي وهيكلي دقيق قبل عرضها.' },
+                { n: '02', tEn: 'Verified History & Specs', tAr: 'سجل موثق ومواصفات واضحة', dEn: 'Transparent mileage, specification sheets, and documented service history on every listing.', dAr: 'شفافية كاملة في المسافة المقطوعة والمواصفات وسجل الصيانة.' },
+                { n: '03', tEn: 'Bespoke Vehicle Sourcing', tAr: 'تأمين سيارات حسب الطلب', dEn: 'Looking for a specific trim or color? We source rare and luxury models on request.', dAr: 'نبحث ونؤمّن طرازات ومواصفات محددة بناءً على طلبك الخاص.' },
+                { n: '04', tEn: 'Fair Trade-In Valuation', tAr: 'تقييم عادل لاستبدال السيارات', dEn: 'Structured trade-in appraisals so you can upgrade seamlessly at Korvane Motors.', dAr: 'تقييم واضح وعادل لسيارتك الحالية لتسهيل عملية الترقية.' },
+                { n: '05', tEn: 'Flexible Financing Guidance', tAr: 'تسهيلات ومساعدة في التمويل', dEn: 'Clear guidance on purchase options and structured payment arrangements.', dAr: 'توجيه واضح حول خيارات الشراء والترتيبات المالية المناسبة.' },
+                { n: '06', tEn: 'After-Sales & Test Drives', tAr: 'متابعة ما بعد البيع وتجارب القيادة', dEn: 'Direct test drive booking online and continued support after delivery in Dbayeh.', dAr: 'حجز فوري لتجربة القيادة عبر الموقع ودعم مستمر بعد التسليم في ضبية.' }
+              ].map(p => `
+                <div class="bg-carbon border border-white/10 rounded-2xl p-6 space-y-2.5">
+                  <span class="font-display-auto text-2xl font-bold text-silver-muted">${p.n}</span>
+                  <h3 class="font-display-auto text-2xl font-bold text-white">${currentLang === 'ar' ? p.tAr : p.tEn}</h3>
+                  <p class="text-xs text-silver-muted leading-relaxed">${currentLang === 'ar' ? p.dAr : p.dEn}</p>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+
+          <!-- TESTIMONIALS & SHOWROOM CONTACT SNAPSHOT -->
+          <section class="bg-carbon border-t border-white/10 py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+              <div class="reveal-item">
+                <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-silver-muted">${t('reviews_eyebrow')}</span>
+                <h2 class="font-display-auto text-4xl sm:text-5xl font-bold uppercase text-white mt-1 mb-8">${t('reviews_title')}</h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                  ${[
+                    { name: 'Jad Mansour', car: '2024 BMW M4 Competition', qEn: 'Booked my test drive online in under a minute, inspected the car in Dbayeh, and drove away confident.', qAr: 'حجزت تجربة القيادة أونلاين بسهولة وعاينت السيارة في ضبية بكل شفافية.' },
+                    { name: 'Nour El-Khazen', car: '2023 Mercedes-Benz S500', qEn: 'Clean showroom, accurate specifications, and zero pressure from the Korvane Motors team.', qAr: 'معرض راقٍ ومواصفات مطابقة للواقع وتعامل احترافي من فريق كورفان موتورز.' },
+                    { name: 'Samir Daher', car: '2022 Porsche 911 Carrera', qEn: 'True enthusiasts who know performance cars inside out. Highly recommended in Lebanon.', qAr: 'فريق يفهم السيارات الرياضية بدقة ومصداقية عالية في لبنان.' }
+                  ].map(item => `
+                    <div class="bg-graphite border border-white/10 rounded-3xl p-7 space-y-4">
+                      <div class="text-white text-xs tracking-widest">★★★★★</div>
+                      <p class="text-sm text-silver leading-relaxed">“${currentLang === 'ar' ? item.qAr : item.qEn}”</p>
+                      <div class="pt-3 border-t border-white/10">
+                        <p class="font-bold text-sm text-white">${item.name}</p>
+                        <p class="text-xs text-silver-muted">${item.car}</p>
+                      </div>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+
+              <!-- Dbayeh Contact Banner -->
+              <div class="reveal-item bg-graphite border border-silver/25 rounded-3xl p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                <div class="space-y-2">
+                  <span class="text-xs font-extrabold uppercase tracking-widest text-silver-muted">${t('top_showroom')}</span>
+                  <h3 class="font-display-auto text-3xl sm:text-4xl font-bold uppercase text-white">${t('brand_name')} — ${t('tagline')}</h3>
+                  <p class="text-xs sm:text-sm text-silver">${t('top_hours')} • <span dir="ltr">+961 70 555 842</span> • sales@korvanemotors.example • @korvanemotors</p>
+                </div>
+                <div class="flex flex-wrap gap-3">
+                  <button onclick="navigateTo('test-drive')" class="btn-silver px-6 py-3.5 rounded-xl text-xs font-extrabold uppercase tracking-wider">${t('book_test_drive')}</button>
+                  <button onclick="navigateTo('contact')" class="px-6 py-3.5 rounded-xl bg-carbon hover:bg-white/10 border border-white/20 text-xs font-bold text-white">${t('nav_contact')}</button>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    // -------------------- OUR INVENTORY + MULTI-CRITERIA FILTERS --------------------
+    function getInventoryHTML() {
+      const brands = [...new Set(vehiclesData.map(v => v.brand))];
+      const years = [...new Set(vehiclesData.map(v => v.year))].sort((a, b) => b - a);
+      const bodies = [...new Set(vehiclesData.map(v => v.bodyType))];
+
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-8">
+          <div class="space-y-2">
+            <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-silver-muted">${t('nav_inventory')}</span>
+            <h1 class="font-display-auto text-5xl sm:text-6xl font-bold uppercase text-white leading-none">${t('inv_title')}</h1>
+            <p class="text-silver-muted text-sm sm:text-base">${t('inv_sub')}</p>
+          </div>
+
+          <!-- Filter Bar -->
+          <div class="bg-carbon border border-white/10 rounded-3xl p-6 space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+              <input type="text" id="fltQuery" oninput="applyInventoryFilters()" placeholder="${currentLang === 'ar' ? 'بحث بالاسم أو الطراز...' : 'Search brand, model, trim...'}"
+                     class="px-3.5 py-2.5 rounded-xl bg-graphite border border-white/15 text-xs text-white placeholder-silver-muted" />
+
+              <select id="fltBrand" onchange="applyInventoryFilters()" class="px-3.5 py-2.5 rounded-xl bg-graphite border border-white/15 text-xs text-white">
+                <option value="">${currentLang === 'ar' ? 'كل العلامات' : 'All Brands'}</option>
+                ${brands.map(b => `<option value="${b}">${b}</option>`).join('')}
+              </select>
+
+              <select id="fltYear" onchange="applyInventoryFilters()" class="px-3.5 py-2.5 rounded-xl bg-graphite border border-white/15 text-xs text-white">
+                <option value="">${currentLang === 'ar' ? 'كل السنوات' : 'All Years'}</option>
+                ${years.map(y => `<option value="${y}">${y}</option>`).join('')}
+              </select>
+
+              <select id="fltBody" onchange="applyInventoryFilters()" class="px-3.5 py-2.5 rounded-xl bg-graphite border border-white/15 text-xs text-white">
+                <option value="">${currentLang === 'ar' ? 'كل الهياكل' : 'All Body Types'}</option>
+                ${bodies.map(bt => `<option value="${bt}">${bt}</option>`).join('')}
+              </select>
+
+              <select id="fltCondition" onchange="applyInventoryFilters()" class="px-3.5 py-2.5 rounded-xl bg-graphite border border-white/15 text-xs text-white">
+                <option value="">${currentLang === 'ar' ? 'جديدة ومستعملة' : 'New & Pre-Owned'}</option>
+                <option value="New">${t('new_cond')}</option>
+                <option value="Pre-Owned">${t('used_cond')}</option>
+              </select>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+              <select id="fltFuel" onchange="applyInventoryFilters()" class="px-3.5 py-2.5 rounded-xl bg-graphite border border-white/15 text-xs text-white">
+                <option value="">${currentLang === 'ar' ? 'كل أنواع الوقود' : 'All Fuel Types'}</option>
+                <option value="Petrol">Petrol</option>
+                <option value="Hybrid">Hybrid</option>
+              </select>
+
+              <select id="fltTrans" onchange="applyInventoryFilters()" class="px-3.5 py-2.5 rounded-xl bg-graphite border border-white/15 text-xs text-white">
+                <option value="">${currentLang === 'ar' ? 'ناقل الحركة' : 'All Transmissions'}</option>
+                <option value="Automatic">Automatic</option>
+                <option value="Manual">Manual</option>
+              </select>
+
+              <input type="number" id="fltMinPrice" oninput="applyInventoryFilters()" placeholder="${currentLang === 'ar' ? 'أدنى سعر ($)' : 'Min Price ($)'}"
+                     class="px-3.5 py-2.5 rounded-xl bg-graphite border border-white/15 text-xs text-white placeholder-silver-muted" />
+
+              <input type="number" id="fltMaxPrice" oninput="applyInventoryFilters()" placeholder="${currentLang === 'ar' ? 'أقصى سعر ($)' : 'Max Price ($)'}"
+                     class="px-3.5 py-2.5 rounded-xl bg-graphite border border-white/15 text-xs text-white placeholder-silver-muted" />
+
+              <input type="number" id="fltMaxMileage" oninput="applyInventoryFilters()" placeholder="${currentLang === 'ar' ? 'أقصى مسافة (كم)' : 'Max Mileage (km)'}"
+                     class="px-3.5 py-2.5 rounded-xl bg-graphite border border-white/15 text-xs text-white placeholder-silver-muted" />
+            </div>
+
+            <div class="flex items-center justify-between pt-1 text-xs">
+              <span id="inventoryCountLabel" class="text-silver font-semibold"></span>
+              <button onclick="resetInventoryFilters()" class="text-silver-light hover:underline font-bold">
+                ${currentLang === 'ar' ? 'إعادة ضبط الفلاتر' : 'Reset Filters'}
+              </button>
+            </div>
+          </div>
+
+          <!-- Filtered Grid -->
+          <div id="inventoryGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+        </div>
+      `;
+    }
+
+    function applyInventoryFilters() {
+      const grid = document.getElementById('inventoryGrid');
+      const countLbl = document.getElementById('inventoryCountLabel');
+      if (!grid) return;
+
+      const q = (document.getElementById('fltQuery')?.value || '').toLowerCase().trim();
+      const brand = document.getElementById('fltBrand')?.value || '';
+      const year = document.getElementById('fltYear')?.value || '';
+      const body = document.getElementById('fltBody')?.value || '';
+      const cond = document.getElementById('fltCondition')?.value || '';
+      const fuel = document.getElementById('fltFuel')?.value || '';
+      const trans = document.getElementById('fltTrans')?.value || '';
+      const minP = Number(document.getElementById('fltMinPrice')?.value || 0);
+      const maxP = Number(document.getElementById('fltMaxPrice')?.value || 0);
+      const maxM = Number(document.getElementById('fltMaxMileage')?.value || 0);
+
+      const filtered = vehiclesData.filter(v => {
+        if (q && !`${v.brand} ${v.model} ${v.modelAr || ''} ${v.engine}`.toLowerCase().includes(q)) return false;
+        if (brand && v.brand !== brand) return false;
+        if (year && String(v.year) !== year) return false;
+        if (body && v.bodyType !== body) return false;
+        if (cond && v.condition !== cond) return false;
+        if (fuel && v.fuel !== fuel) return false;
+        if (trans && v.transmission !== trans) return false;
+        if (minP > 0 && Number(v.price) < minP) return false;
+        if (maxP > 0 && Number(v.price) > maxP) return false;
+        if (maxM > 0 && Number(v.mileage) > maxM) return false;
+        return true;
+      });
+
+      if (countLbl) {
+        countLbl.textContent = currentLang === 'ar'
+          ? `عرض ${filtered.length} من أصل ${vehiclesData.length} سيارة`
+          : `Showing ${filtered.length} of ${vehiclesData.length} vehicles`;
+      }
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="col-span-full bg-carbon border border-white/10 rounded-3xl p-10 text-center text-silver-muted">No vehicles match your selected filters.</div>`;
+      } else {
+        grid.innerHTML = filtered.map(getVehicleCardHTML).join('');
+      }
+      setTimeout(initRevealObserver, 20);
+    }
+
+    function resetInventoryFilters() {
+      ['fltQuery', 'fltBrand', 'fltYear', 'fltBody', 'fltCondition', 'fltFuel', 'fltTrans', 'fltMinPrice', 'fltMaxPrice', 'fltMaxMileage'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.value = '';
+      });
+      applyInventoryFilters();
+    }
+
+    // -------------------- OUR SERVICES --------------------
+    function getServicesHTML() {
+      const services = [
+        { titleEn: 'Vehicle Sales', titleAr: 'بيع السيارات', descEn: 'Handpicked new and pre-owned performance, executive, and luxury vehicles in Dbayeh with full transparency.', descAr: 'سيارات جديدة ومستعملة مختارة بعناية بأعلى معايير الجودة والشفافية.' },
+        { titleEn: 'Vehicle Trade-Ins', titleAr: 'استبدال السيارات', descEn: 'Straightforward valuation of your current vehicle applied directly toward your next upgrade.', descAr: 'تقييم مباشر وعادل لسيارتك الحالية لتسهيل الانتقال إلى سيارة جديدة.' },
+        { titleEn: 'Financing Assistance', titleAr: 'المساعدة في التمويل', descEn: 'Clear guidance on structuring purchase plans and payment options tailored to your needs.', descAr: 'إرشاد واضح حول خيارات الشراء والترتيبات المالية المناسبة لعملائنا.' },
+        { titleEn: 'Vehicle Sourcing', titleAr: 'البحث وتأمين السيارات', descEn: 'Dedicated sourcing for specific models, trims, or colors requested by discerning buyers.', descAr: 'البحث عن طرازات أو ألوان أو فئات محددة وتأمينها وفق متطلباتك.' },
+        { titleEn: 'Vehicle Inspection', titleAr: 'الفحص الفني الدقيق', descEn: 'Thorough mechanical, electronic, and cosmetic checks prior to showroom display and handover.', descAr: 'فحص ميكانيكي وإلكتروني وهيكلي شامل قبل العرض والتسليم.' },
+        { titleEn: 'After-Sales Support', titleAr: 'خدمات ما بعد البيع', descEn: 'Ongoing guidance, scheduling support, and responsive care long after your keys are handed over.', descAr: 'متابعة مستمرة وتواصل مباشر بعد الاستلام لضمان راحة بالك.' }
+      ];
+
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-10">
+          <div class="max-w-3xl space-y-2">
+            <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-silver-muted">${t('nav_services')}</span>
+            <h1 class="font-display-auto text-5xl sm:text-6xl font-bold uppercase text-white leading-none">${t('services_title')}</h1>
+            <p class="text-silver-muted text-sm sm:text-base">${t('services_sub')}</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            ${services.map((s, idx) => `
+              <div class="reveal-item bg-carbon border border-white/10 rounded-3xl p-7 flex flex-col justify-between space-y-5">
+                <div class="space-y-2.5">
+                  <span class="font-display-auto text-xl font-bold text-silver-muted">0${idx + 1}</span>
+                  <h2 class="font-display-auto text-3xl font-bold text-white">${currentLang === 'ar' ? s.titleAr : s.titleEn}</h2>
+                  <p class="text-xs sm:text-sm text-silver-muted leading-relaxed">${currentLang === 'ar' ? s.descAr : s.descEn}</p>
+                </div>
+                <button onclick="navigateTo('contact')" class="w-full py-2.5 rounded-xl bg-graphite hover:bg-white text-white hover:text-obsidian border border-white/15 text-xs font-bold transition-colors">
+                  ${currentLang === 'ar' ? 'تواصل معنا بخصوص الخدمة' : 'Inquire About Service'}
+                </button>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // -------------------- ABOUT US --------------------
+    function getAboutHTML() {
+      const team = [
+        { name: 'Nabil Karam', roleEn: 'Managing Director', roleAr: 'المدير التنفيذي', img: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80' },
+        { name: 'Rana Harb', roleEn: 'Head of Sales & Acquisitions', roleAr: 'مديرة المبيعات والاستحواذ', img: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80' },
+        { name: 'Ziad Saab', roleEn: 'Lead Vehicle Inspector', roleAr: 'كبير فاحصي السيارات', img: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80' }
+      ];
+
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-14">
+          <div class="max-w-3xl space-y-2">
+            <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-silver-muted">${t('nav_about')}</span>
+            <h1 class="font-display-auto text-5xl sm:text-6xl font-bold uppercase text-white leading-none">${t('about_title')}</h1>
+            <p class="text-silver-muted text-sm sm:text-base">${t('about_sub')}</p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center bg-carbon border border-white/10 rounded-3xl p-7 sm:p-10">
+            <div class="space-y-4">
+              <h2 class="font-display-auto text-3xl font-bold uppercase text-white">${currentLang === 'ar' ? 'قصتنا ومهمتنا' : 'Our Story & Mission'}</h2>
+              <p class="text-sm text-silver leading-relaxed">
+                ${currentLang === 'ar'
+                  ? 'تأسست كورفان موتورز في ضبية، لبنان لتقديم تجربة شراء سيارات فاخرة مبنية على الوضوح والمصداقية والفحص الفني الصارم.'
+                  : 'Korvane Motors was established in Dbayeh, Lebanon to deliver a calm, transparent luxury car buying experience backed by thorough vehicle inspection and honest guidance.'}
+              </p>
+              <p class="text-sm text-silver-muted leading-relaxed">
+                ${currentLang === 'ar'
+                  ? 'نحرص على أن يجد كل عميل السيارة المناسبة ويحجز تجربة القيادة بسهولة تامة.'
+                  : 'From inspecting performance coupes and grand tourers to booking your test drive online without friction, every detail reflects our promise: Driven By Excellence.'}
+              </p>
+            </div>
+            <img src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?auto=format&fit=crop&w=1100&q=80" alt="Korvane Motors Showroom" class="rounded-2xl h-72 w-full object-cover border border-white/10" />
+          </div>
+
+          <div class="space-y-6">
+            <h2 class="font-display-auto text-4xl font-bold uppercase text-white">${currentLang === 'ar' ? 'فريق المعرض' : 'Showroom Team'}</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              ${team.map(m => `
+                <div class="reveal-item bg-carbon border border-white/10 rounded-2xl overflow-hidden">
+                  <img src="${m.img}" alt="${m.name}" class="h-60 w-full object-cover object-top" />
+                  <div class="p-5">
+                    <h3 class="font-display-auto text-2xl font-bold text-white">${m.name}</h3>
+                    <p class="text-xs text-silver-muted font-semibold mt-0.5">${currentLang === 'ar' ? m.roleAr : m.roleEn}</p>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // -------------------- TEST DRIVE BOOKING --------------------
+    function getTestDriveHTML() {
+      const availableCars = vehiclesData.filter(v => v.status !== 'Sold');
+      const todayISO = new Date().toISOString().split('T')[0];
+
+      return `
+        <div class="view-panel max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-8">
+          <div class="space-y-2">
+            <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-silver-muted">${t('book_test_drive')}</span>
+            <h1 class="font-display-auto text-5xl sm:text-6xl font-bold uppercase text-white leading-none">${t('td_title')}</h1>
+            <p class="text-silver-muted text-sm sm:text-base">${t('td_sub')}</p>
+          </div>
+
+          ${lastTestDriveReceipt ? `
+            <div class="bg-graphite border-2 border-white rounded-3xl p-7 space-y-4 shadow-2xl">
+              <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/15 pb-4">
+                <div>
+                  <span class="text-xs font-extrabold uppercase text-silver-muted">Test Drive Confirmed</span>
+                  <h2 class="font-display-auto text-3xl font-bold text-white">${lastTestDriveReceipt.name} — ${lastTestDriveReceipt.ref}</h2>
+                </div>
+                <span class="px-3 py-1 rounded-full bg-white text-obsidian text-xs font-extrabold">${lastTestDriveReceipt.date} • ${lastTestDriveReceipt.time}</span>
+              </div>
+              <p class="text-xs sm:text-sm text-silver">
+                <strong>${lastTestDriveReceipt.vehicleTitle}</strong> • Notification sent to <strong>sales@korvanemotors.example</strong> • Dbayeh Showroom
+              </p>
+              <a href="https://wa.me/96170555842?text=${encodeURIComponent(`Hello Korvane Motors! Test Drive ${lastTestDriveReceipt.ref} for ${lastTestDriveReceipt.name} (${lastTestDriveReceipt.vehicleTitle}) on ${lastTestDriveReceipt.date} at ${lastTestDriveReceipt.time}.`)}" target="_blank" rel="noopener"
+                 class="btn-silver inline-block px-6 py-3 rounded-xl text-xs font-extrabold uppercase tracking-wider">
+                Send Confirmation via WhatsApp
+              </a>
+            </div>
+          ` : ''}
+
+          <form onsubmit="handleTestDriveSubmit(event)" class="bg-carbon border border-white/10 rounded-3xl p-6 sm:p-10 space-y-5 shadow-xl">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-silver mb-1.5">Select Vehicle *</label>
+                <select id="tdVehicle" required class="w-full px-4 py-3 rounded-xl bg-graphite border border-white/15 text-sm text-white font-semibold">
+                  ${availableCars.map(v => `
+                    <option value="${v.id}" ${v.id === preselectedTestDriveCarId ? 'selected' : ''}>
+                      ${getVehicleDisplayName(v)} ($${Number(v.price).toLocaleString()})
+                    </option>
+                  `).join('')}
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-silver mb-1.5">Preferred Date *</label>
+                <input type="date" id="tdDate" min="${todayISO}" value="${todayISO}" required class="w-full px-4 py-3 rounded-xl bg-graphite border border-white/15 text-sm text-white" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-silver mb-1.5">Preferred Time *</label>
+                <select id="tdTime" required class="w-full px-4 py-3 rounded-xl bg-graphite border border-white/15 text-sm text-white">
+                  <option value="10:00 AM">10:00 AM</option>
+                  <option value="11:30 AM" selected>11:30 AM</option>
+                  <option value="01:30 PM">01:30 PM</option>
+                  <option value="03:30 PM">03:30 PM</option>
+                  <option value="05:00 PM">05:00 PM</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-silver mb-1.5">Full Name *</label>
+                <input type="text" id="tdName" required placeholder="e.g. Michel Khoury" class="w-full px-4 py-3 rounded-xl bg-graphite border border-white/15 text-sm text-white" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-silver mb-1.5">Phone Number *</label>
+                <input type="tel" id="tdPhone" required dir="ltr" placeholder="+961 70 555 842" class="w-full px-4 py-3 rounded-xl bg-graphite border border-white/15 text-sm text-white" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-silver mb-1.5">Email Address *</label>
+                <input type="email" id="tdEmail" required placeholder="driver@example.com" class="w-full px-4 py-3 rounded-xl bg-graphite border border-white/15 text-sm text-white" />
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-silver mb-1.5">Additional Requests</label>
+              <textarea id="tdNotes" rows="3" placeholder="Trade-in inquiry, preferred route, or questions..." class="w-full px-4 py-3 rounded-xl bg-graphite border border-white/15 text-sm text-white"></textarea>
+            </div>
+
+            <button type="submit" class="btn-silver w-full py-4 rounded-xl text-sm font-extrabold uppercase tracking-wider">
+              Confirm Test Drive Request
+            </button>
+          </form>
+        </div>
+      `;
+    }
+
+    function handleTestDriveSubmit(e) {
+      e.preventDefault();
+      const car = vehiclesData.find(v => v.id === document.getElementById('tdVehicle').value) || vehiclesData[0];
+      const entry = {
+        ref: 'TD-' + Math.floor(1000 + Math.random() * 9000),
+        vehicleId: car.id,
+        vehicleTitle: getVehicleDisplayName(car),
+        date: document.getElementById('tdDate').value,
+        time: document.getElementById('tdTime').value,
+        name: document.getElementById('tdName').value.trim(),
+        phone: document.getElementById('tdPhone').value.trim(),
+        email: document.getElementById('tdEmail').value.trim(),
+        notes: document.getElementById('tdNotes').value.trim(),
+        status: 'Confirmed'
+      };
+
+      testDrivesData.unshift(entry);
+      persistAll();
+      lastTestDriveReceipt = entry;
+      renderView('test-drive');
+      showToast('Test Drive Booked', `${entry.ref} • Sent to sales@korvanemotors.example`);
+    }
+
+    // -------------------- CONTACT US --------------------
+    function getContactHTML() {
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-10">
+          <div class="space-y-2">
+            <span class="text-xs font-extrabold uppercase tracking-[0.24em] text-silver-muted">${t('nav_contact')}</span>
+            <h1 class="font-display-auto text-5xl sm:text-6xl font-bold uppercase text-white leading-none">${t('contact_title')}</h1>
+            <p class="text-silver-muted text-sm sm:text-base">${t('contact_sub')}</p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-5 space-y-6">
+              <div class="bg-carbon border border-white/10 rounded-3xl p-7 space-y-3.5">
+                <p class="text-xs font-extrabold uppercase text-silver-muted">Dbayeh Showroom, Lebanon</p>
+                <a href="tel:+96170555842" dir="ltr" class="block font-display-auto text-3xl font-bold text-white hover:text-silver">+961 70 555 842</a>
+                <p class="text-sm text-silver">✉️ sales@korvanemotors.example</p>
+                <p class="text-sm text-silver">📸 <a href="https://instagram.com/korvanemotors" target="_blank" rel="noopener" class="text-white font-bold hover:underline">@korvanemotors</a></p>
+                <p class="text-xs text-silver-muted pt-2 border-t border-white/10">${t('top_hours')}</p>
+                <a href="https://wa.me/96170555842" target="_blank" rel="noopener" class="btn-silver block text-center py-3 rounded-xl text-xs font-extrabold uppercase tracking-wider">
+                  Chat on WhatsApp
+                </a>
+              </div>
+
+              <div class="h-64 rounded-3xl overflow-hidden border border-white/15">
+                <iframe title="Korvane Motors Dbayeh Map"
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=35.5650%2C33.9380%2C35.5880%2C33.9520&layer=mapnik&marker=33.9450%2C35.5765"
+                        class="w-full h-full" loading="lazy"></iframe>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 bg-carbon border border-white/10 rounded-3xl p-8">
+              <h2 class="font-display-auto text-3xl font-bold uppercase text-white mb-6">Send a Message</h2>
+              <form onsubmit="handleContactSubmit(event)" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-bold text-silver mb-1">Full Name *</label>
+                    <input type="text" id="inqName" required class="w-full px-4 py-3 rounded-xl bg-graphite border border-white/15 text-sm text-white" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold text-silver mb-1">Email *</label>
+                    <input type="email" id="inqEmail" required class="w-full px-4 py-3 rounded-xl bg-graphite border border-white/15 text-sm text-white" />
+                  </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-bold text-silver mb-1">Phone</label>
+                    <input type="tel" id="inqPhone" dir="ltr" class="w-full px-4 py-3 rounded-xl bg-graphite border border-white/15 text-sm text-white" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold text-silver mb-1">Subject</label>
+                    <input type="text" id="inqSubject" value="Vehicle Inquiry" class="w-full px-4 py-3 rounded-xl bg-graphite border border-white/15 text-sm text-white" />
+                  </div>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-silver mb-1">Message *</label>
+                  <textarea id="inqMsg" rows="4" required class="w-full px-4 py-3 rounded-xl bg-graphite border border-white/15 text-sm text-white"></textarea>
+                </div>
+                <button type="submit" class="btn-silver px-8 py-4 rounded-xl text-xs font-extrabold uppercase tracking-wider">
+                  Send Message
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      inquiriesData.unshift({
+        ref: 'INQ-' + Math.floor(100 + Math.random() * 900),
+        name: document.getElementById('inqName').value.trim(),
+        email: document.getElementById('inqEmail').value.trim(),
+        phone: document.getElementById('inqPhone').value.trim(),
+        subject: document.getElementById('inqSubject').value.trim(),
+        message: document.getElementById('inqMsg').value.trim(),
+        date: new Date().toISOString().split('T')[0]
+      });
+      persistAll();
+      e.target.reset();
+      showToast('Message Sent', 'Saved to Admin Dashboard & routed to sales@korvanemotors.example');
+    }
+
+    // =========================================================================
+    // 8. ADMIN DASHBOARD (ADD/EDIT/DELETE VEHICLES, PRICES, SOLD, TEST DRIVES)
+    // =========================================================================
+    function getAdminHTML() {
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-12">
+          <div class="bg-carbon border border-silver/30 rounded-3xl p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-widest text-silver-muted">Korvane Motors • Dbayeh</span>
+              <h1 class="font-display-auto text-4xl sm:text-5xl font-bold uppercase text-white mt-1">Dealership Admin Dashboard</h1>
+              <p class="text-xs sm:text-sm text-silver-muted mt-1">Add vehicles, upload photos, update prices, mark Sold/Available, feature cars, and manage test drives & inquiries.</p>
+            </div>
+            <button onclick="resetVehiclesDemo()" class="px-4 py-2.5 rounded-xl bg-graphite hover:bg-white text-xs font-bold text-silver hover:text-obsidian border border-white/15">
+              Reset Seeded Cars
+            </button>
+          </div>
+
+          <!-- Add New Vehicle Form -->
+          <form onsubmit="handleAddVehicle(event)" class="bg-carbon border border-white/10 rounded-3xl p-7 space-y-5">
+            <h2 class="font-display-auto text-3xl font-bold uppercase text-white">Add New Vehicle</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              <div>
+                <label class="text-xs font-bold text-silver block mb-1">Brand *</label>
+                <input type="text" id="addBrand" required placeholder="e.g. Porsche" class="w-full px-3.5 py-2.5 rounded-xl bg-graphite border border-white/15 text-sm text-white" />
+              </div>
+              <div>
+                <label class="text-xs font-bold text-silver block mb-1">Model *</label>
+                <input type="text" id="addModel" required placeholder="e.g. Taycan Turbo" class="w-full px-3.5 py-2.5 rounded-xl bg-graphite border border-white/15 text-sm text-white" />
+              </div>
+              <div>
+                <label class="text-xs font-bold text-silver block mb-1">Year *</label>
+                <input type="number" id="addYear" required value="2025" class="w-full px-3.5 py-2.5 rounded-xl bg-graphite border border-white/15 text-sm text-white" />
+              </div>
+              <div>
+                <label class="text-xs font-bold text-silver block mb-1">Price ($) *</label>
+                <input type="number" id="addPrice" required value="110000" class="w-full px-3.5 py-2.5 rounded-xl bg-graphite border border-white/15 text-sm text-white" />
+              </div>
+              <div>
+                <label class="text-xs font-bold text-silver block mb-1">Mileage (km) *</label>
+                <input type="number" id="addMileage" required value="1200" class="w-full px-3.5 py-2.5 rounded-xl bg-graphite border border-white/15 text-sm text-white" />
+              </div>
+              <div>
+                <label class="text-xs font-bold text-silver block mb-1">Body Type</label>
+                <select id="addBody" class="w-full px-3.5 py-2.5 rounded-xl bg-graphite border border-white/15 text-sm text-white">
+                  <option value="Coupe">Coupe</option>
+                  <option value="Sedan">Sedan</option>
+                  <option value="SUV">SUV</option>
+                  <option value="Wagon">Wagon</option>
+                </select>
+              </div>
+              <div>
+                <label class="text-xs font-bold text-silver block mb-1">Condition</label>
+                <select id="addCond" class="w-full px-3.5 py-2.5 rounded-xl bg-graphite border border-white/15 text-sm text-white">
+                  <option value="Pre-Owned">Pre-Owned</option>
+                  <option value="New">New</option>
+                </select>
+              </div>
+              <div>
+                <label class="text-xs font-bold text-silver block mb-1">Fuel & Transmission</label>
+                <input type="text" id="addEngine" value="Twin-Turbo Performance • Automatic" class="w-full px-3.5 py-2.5 rounded-xl bg-graphite border border-white/15 text-sm text-white" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div>
+                <label class="text-xs font-bold text-silver block mb-1">Photo URL</label>
+                <input type="url" id="addImgUrl" value="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80" class="w-full px-3.5 py-2.5 rounded-xl bg-graphite border border-white/15 text-sm text-white" />
+              </div>
+              <div>
+                <label class="text-xs font-bold text-silver block mb-1">Or Upload Photo File</label>
+                <input type="file" id="addImgFile" accept="image/*" class="w-full px-3.5 py-2 rounded-xl bg-graphite border border-white/15 text-xs text-silver" />
+              </div>
+            </div>
+
+            <button type="submit" class="btn-silver px-7 py-3.5 rounded-xl text-xs font-extrabold uppercase tracking-wider">
+              + Add Vehicle to Inventory
+            </button>
+          </form>
+
+          <!-- Manage Vehicles List -->
+          <div class="space-y-4">
+            <h2 class="font-display-auto text-3xl font-bold uppercase text-white">Inventory Controls (${vehiclesData.length})</h2>
+            <div class="space-y-3">
+              ${vehiclesData.map((v, idx) => `
+                <div class="bg-carbon border border-white/10 rounded-2xl p-4 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                  <div class="flex items-center gap-4">
+                    <img src="${v.gallery[0]}" alt="${getVehicleDisplayName(v)}" class="w-20 h-14 rounded-xl object-cover shrink-0" />
+                    <div>
+                      <p class="font-display-auto text-xl font-bold text-white">${getVehicleDisplayName(v)}</p>
+                      <p class="text-xs text-silver-muted">${Number(v.mileage).toLocaleString()} km • ${v.bodyType} • ${v.status}</p>
+                    </div>
+                  </div>
+
+                  <div class="flex flex-wrap items-center gap-2.5">
+                    <div class="flex items-center gap-1">
+                      <span class="text-xs text-silver-muted">$</span>
+                      <input type="number" value="${v.price}" onchange="vehiclesData[${idx}].price=Number(this.value); persistAll(); showToast('Price Updated', '${getVehicleDisplayName(v)}: $' + Number(this.value).toLocaleString());"
+                             class="w-28 px-2.5 py-1.5 rounded-lg bg-graphite border border-white/15 text-xs font-bold text-white" />
+                    </div>
+
+                    <button onclick="vehiclesData[${idx}].status = vehiclesData[${idx}].status === 'Sold' ? 'Available' : 'Sold'; persistAll(); renderView('admin');"
+                            class="px-3 py-1.5 rounded-lg text-xs font-bold ${v.status === 'Sold' ? 'bg-emerald-600 text-white' : 'bg-graphite text-silver border border-white/15 hover:bg-white/10'}">
+                      ${v.status === 'Sold' ? 'Mark Available' : 'Mark Sold'}
+                    </button>
+
+                    <button onclick="vehiclesData[${idx}].featured = !vehiclesData[${idx}].featured; persistAll(); renderView('admin');"
+                            class="px-3 py-1.5 rounded-lg text-xs font-bold ${v.featured ? 'bg-white text-obsidian' : 'bg-graphite text-silver border border-white/15'}">
+                      ${v.featured ? '★ Featured' : '☆ Feature'}
+                    </button>
+
+                    <button onclick="vehiclesData.splice(${idx},1); persistAll(); renderView('admin'); showToast('Vehicle Removed', 'Removed from inventory.');"
+                            class="px-3 py-1.5 rounded-lg bg-rose-900/40 hover:bg-rose-800/60 text-rose-200 text-xs font-bold">
+                      Delete
+                    </button>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <!-- Test Drives & Inquiries -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <div class="bg-carbon border border-white/10 rounded-3xl p-6 space-y-4">
+              <h3 class="font-display-auto text-2xl font-bold uppercase text-white">Test Drive Requests (${testDrivesData.length})</h3>
+              ${testDrivesData.length === 0 ? `<p class="text-xs text-silver-muted">No test drive requests yet.</p>` : testDrivesData.map((td, i) => `
+                <div class="bg-graphite border border-white/10 rounded-2xl p-4 space-y-1.5 text-xs">
+                  <div class="flex items-center justify-between">
+                    <span class="font-extrabold text-white">${td.ref} • ${td.name}</span>
+                    <span class="text-silver-muted">${td.date} • ${td.time}</span>
+                  </div>
+                  <p class="text-silver font-semibold">${td.vehicleTitle}</p>
+                  <p class="text-silver-muted">${td.phone} • ${td.email}</p>
+                  <button onclick="testDrivesData.splice(${i},1); persistAll(); renderView('admin');" class="text-rose-300 hover:underline font-bold pt-1">Remove</button>
+                </div>
+              `).join('')}
+            </div>
+
+            <div class="bg-carbon border border-white/10 rounded-3xl p-6 space-y-4">
+              <h3 class="font-display-auto text-2xl font-bold uppercase text-white">Customer Inquiries (${inquiriesData.length})</h3>
+              ${inquiriesData.length === 0 ? `<p class="text-xs text-silver-muted">No inquiries yet.</p>` : inquiriesData.map((inq, i) => `
+                <div class="bg-graphite border border-white/10 rounded-2xl p-4 space-y-1.5 text-xs">
+                  <div class="flex items-center justify-between">
+                    <span class="font-extrabold text-white">${inq.name} (${inq.subject})</span>
+                    <span class="text-silver-muted">${inq.date}</span>
+                  </div>
+                  <p class="text-silver">${inq.message}</p>
+                  <p class="text-silver-muted">${inq.email} ${inq.phone ? '• ' + inq.phone : ''}</p>
+                  <button onclick="inquiriesData.splice(${i},1); persistAll(); renderView('admin');" class="text-rose-300 hover:underline font-bold pt-1">Dismiss</button>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function handleAddVehicle(e) {
+      e.preventDefault();
+      const brand = document.getElementById('addBrand').value.trim();
+      const model = document.getElementById('addModel').value.trim();
+      const year = Number(document.getElementById('addYear').value);
+      const price = Number(document.getElementById('addPrice').value);
+      const mileage = Number(document.getElementById('addMileage').value);
+      const bodyType = document.getElementById('addBody').value;
+      const condition = document.getElementById('addCond').value;
+      const engine = document.getElementById('addEngine').value.trim();
+      const urlVal = document.getElementById('addImgUrl').value.trim() || 'https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1200&q=80';
+      const fileEl = document.getElementById('addImgFile');
+
+      const saveCar = (imgSrc) => {
+        vehiclesData.unshift({
+          id: 'vm-' + Date.now(),
+          brand,
+          model,
+          modelAr: model,
+          year,
+          price,
+          mileage,
+          fuel: 'Petrol',
+          transmission: 'Automatic',
+          bodyType,
+          condition,
+          status: 'Available',
+          featured: true,
+          recentOrder: vehiclesData.length + 10,
+          engine,
+          extColor: 'Metallic Silver / Black',
+          intColor: 'Premium Leather',
+          gallery: [imgSrc],
+          descEn: `${year} ${brand} ${model} inspected and available at Korvane Motors in Dbayeh, Lebanon.`,
+          descAr: `${brand} ${model} موديل ${year} متوفرة في معرض كورفان موتورز في ضبية، لبنان.`,
+          features: ['Inspected by Korvane Motors', 'Full Documentation', 'Test Drive Ready']
+        });
+        persistAll();
+        renderView('admin');
+        showToast('Vehicle Added', `${year} ${brand} ${model} added to inventory.`);
+      };
+
+      if (fileEl && fileEl.files && fileEl.files[0]) {
+        const reader = new FileReader();
+        reader.onload = ev => saveCar(ev.target.result);
+        reader.readAsDataURL(fileEl.files[0]);
+      } else {
+        saveCar(urlVal);
+      }
+    }
+
+    function resetVehiclesDemo() {
+      vehiclesData = JSON.parse(JSON.stringify(DEFAULT_VEHICLES));
+      persistAll();
+      renderView('admin');
+      showToast('Inventory Reset', 'Default Korvane Motors vehicles restored.');
+    }
+
+    // =========================================================================
+    // 9. TOAST & INITIALIZATION
+    // =========================================================================
+    function showToast(title, msg) {
+      const box = document.getElementById('toastBox');
+      document.getElementById('toastTitle').textContent = title;
+      document.getElementById('toastMsg').textContent = msg;
+      box.classList.remove('opacity-0', 'translate-y-[-12px]', 'pointer-events-none');
+      clearTimeout(window._vmToast);
+      window._vmToast = setTimeout(() => {
+        box.classList.add('opacity-0', 'translate-y-[-12px]', 'pointer-events-none');
+      }, 3600);
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      applyLanguage();
+      renderView('home');
+    });
+  </script>
+
+<!-- SiteUp Digital watermark -->
+<div aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2147483646;background-image:url(&quot;data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='360' height='240'><text x='50%' y='50%' text-anchor='middle' dominant-baseline='middle' transform='rotate(-24 180 120)' font-family='Arial,Helvetica,sans-serif' font-size='22' font-weight='700' letter-spacing='3' fill='%23808080' fill-opacity='0.16'>SiteUp Digital</text></svg>&quot;);background-repeat:repeat;"></div>
+<div aria-hidden="true" style="position:fixed;left:12px;bottom:12px;pointer-events:none;z-index:2147483647;padding:6px 12px;border-radius:999px;background:rgba(17,17,17,.72);color:#fff;font:600 11px/1 Arial,Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase;">Template by SiteUp Digital</div>
+</body>
+</html>

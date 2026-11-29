@@ -1,0 +1,2684 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary SEO Meta Tags -->
+  <title>Aurelane Estates | Luxury Real Estate & Advisory in Beirut, Lebanon</title>
+  <meta name="title" content="Aurelane Estates | Luxury Real Estate & Advisory in Beirut, Lebanon" />
+  <meta name="description" content="Find Your Place. Build Your Future. Aurelane Estates is Downtown Beirut's premier residential and commercial real estate brokerage offering luxury apartments, villas, penthouses, and investment properties across Lebanon." />
+  <meta name="keywords" content="Real Estate Beirut, Luxury Apartments Lebanon, Villas for Sale Beirut, Downtown Beirut Real Estate, Sursock Penthouse, Aurelane Estates Lebanon, عقارات بيروت, شقق للبيع في لبنان" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#183A2B" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Aurelane Estates | Luxury Real Estate in Downtown Beirut" />
+  <meta property="og:description" content="Find Your Place. Build Your Future. Curated luxury residences, commercial spaces, and investment opportunities across Beirut & Lebanon." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80" />
+
+  <!-- Structured Data (JSON-LD RealEstateAgent) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "name": "Aurelane Estates",
+    "alternateName": "أوريلين إستيتس",
+    "description": "Find Your Place. Build Your Future. Premier luxury and mid-range residential & commercial real estate brokerage in Downtown Beirut, Lebanon.",
+    "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
+    "telephone": "+961-70-555-123",
+    "email": "info@aurelaneestates.example",
+    "priceRange": "$$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Foch Street, Downtown Beirut",
+      "addressLocality": "Beirut",
+      "addressCountry": "LB"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 33.8969,
+      "longitude": 35.5050
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "09:00",
+        "closes": "14:00"
+      }
+    ],
+    "sameAs": [
+      "https://instagram.com/aurelaneestates",
+      "https://facebook.com/aurelaneestates"
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans (EN) + Amiri & Cairo (AR) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alabaster: '#FAF9F6',
+            beige: {
+              light: '#F5F1EA',
+              DEFAULT: '#EAE3D6',
+              dark: '#D8CEBE'
+            },
+            charcoal: {
+              DEFAULT: '#1C1D1B',
+              soft: '#353733',
+              muted: '#646661'
+            },
+            forest: {
+              DEFAULT: '#183A2B',
+              light: '#24523E',
+              dark: '#10281D',
+              tint: '#EBF1EE'
+            },
+            brass: '#A68954'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF9F6;
+      color: #1C1D1B;
+      overflow-x: hidden;
+    }
+
+    html[lang="en"] body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+    html[lang="en"] .font-display {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    html[lang="ar"] body {
+      font-family: 'Cairo', system-ui, sans-serif;
+    }
+    html[lang="ar"] .font-display {
+      font-family: 'Amiri', serif;
+    }
+
+    /* Custom Architectural Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F5F1EA;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C4B9A6;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #183A2B;
+    }
+
+    /* Forest Primary Button */
+    .btn-forest {
+      background-color: #183A2B;
+      color: #FFFFFF;
+      transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-forest:hover {
+      background-color: #24523E;
+      transform: translateY(-1px);
+      box-shadow: 0 12px 24px -8px rgba(24, 58, 43, 0.35);
+    }
+    .btn-forest:active {
+      transform: translateY(0);
+    }
+
+    /* Reveal Animations */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-item.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* View Transition */
+    .view-panel {
+      animation: pageFadeIn 0.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes pageFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body class="bg-alabaster text-charcoal antialiased selection:bg-forest selection:text-white">
+
+  <!-- TOP UTILITY BAR -->
+  <div class="bg-forest text-white/90 text-xs border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-4">
+        <span class="inline-flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5 text-beige" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          <span data-i18n="top_address">Downtown Beirut, Lebanon</span>
+        </span>
+        <span class="hidden md:inline text-white/25">|</span>
+        <span class="hidden md:inline text-white/80" data-i18n="top_hours">Mon–Fri: 9 AM – 6 PM • Sat: 9 AM – 2 PM</span>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="tel:+96170555123" dir="ltr" class="hidden sm:inline hover:text-beige transition-colors font-medium">+961 70 555 123</a>
+        <span class="hidden sm:inline text-white/25">|</span>
+
+        <!-- Saved Favorites Button -->
+        <button onclick="openSavedModal()" class="inline-flex items-center gap-1 hover:text-beige transition-colors font-medium">
+          <span>♥</span>
+          <span data-i18n="saved_btn">Saved</span>
+          <span id="savedCountBadge" class="bg-white/15 px-1.5 py-0.2 rounded-full text-[10px] font-bold">0</span>
+        </button>
+
+        <span class="text-white/25">|</span>
+
+        <!-- Owner Admin Dashboard Trigger -->
+        <button onclick="navigateTo('admin')" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/10 hover:bg-white/20 text-beige font-semibold transition-all">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          <span data-i18n="nav_admin">Admin Dashboard</span>
+        </button>
+
+        <!-- EN / AR Switcher -->
+        <button onclick="toggleLanguage()" id="langToggleBtn" class="px-2.5 py-1 rounded-full bg-beige text-forest font-bold hover:bg-white transition-colors">
+          العربية
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN STICKY NAVIGATION HEADER -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-beige">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo -->
+        <a href="#home" onclick="navigateTo('home'); return false;" class="flex items-center gap-3 group">
+          <div class="w-11 h-11 rounded-xl bg-forest text-white flex items-center justify-center shadow-sm group-hover:bg-forest-light transition-colors">
+            <!-- Architectural Key & Pillars Emblem -->
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6" />
+            </svg>
+          </div>
+          <div>
+            <span class="font-display text-2xl font-bold tracking-tight text-charcoal block leading-none" data-i18n="agency_name">Aurelane Estates</span>
+            <span class="text-[10px] uppercase tracking-[0.24em] text-forest font-semibold mt-1 block" data-i18n="agency_sub">Beirut • Lebanon</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium">
+          <button onclick="navigateTo('home')" data-nav="home" class="nav-link text-forest font-semibold transition-colors py-2" data-i18n="nav_home">Home</button>
+          <button onclick="navigateTo('properties')" data-nav="properties" class="nav-link text-charcoal-soft hover:text-forest transition-colors py-2" data-i18n="nav_properties">Properties</button>
+          <button onclick="navigateTo('about')" data-nav="about" class="nav-link text-charcoal-soft hover:text-forest transition-colors py-2" data-i18n="nav_about">About Us</button>
+          <button onclick="navigateTo('agents')" data-nav="agents" class="nav-link text-charcoal-soft hover:text-forest transition-colors py-2" data-i18n="nav_agents">Our Agents</button>
+          <button onclick="navigateTo('sell')" data-nav="sell" class="nav-link text-charcoal-soft hover:text-forest transition-colors py-2" data-i18n="nav_sell">Sell Your Property</button>
+          <button onclick="navigateTo('contact')" data-nav="contact" class="nav-link text-charcoal-soft hover:text-forest transition-colors py-2" data-i18n="nav_contact">Contact</button>
+        </nav>
+
+        <!-- Primary Action & Mobile Drawer Trigger -->
+        <div class="flex items-center gap-3">
+          <button onclick="navigateTo('properties')" class="btn-forest px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold inline-flex items-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+            <span data-i18n="nav_explore">Explore Listings</span>
+          </button>
+
+          <button onclick="toggleMobileMenu()" aria-label="Menu" class="lg:hidden p-2.5 rounded-xl bg-beige-light border border-beige text-charcoal hover:text-forest">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenuDrawer" class="hidden lg:hidden bg-white border-t border-beige px-4 pt-3 pb-6 space-y-1.5 shadow-xl">
+      <button onclick="navigateTo('home'); toggleMobileMenu();" data-nav="home" class="mobile-nav-link block w-full text-start px-4 py-3 rounded-xl bg-forest-tint text-forest font-semibold" data-i18n="nav_home">Home</button>
+      <button onclick="navigateTo('properties'); toggleMobileMenu();" data-nav="properties" class="mobile-nav-link block w-full text-start px-4 py-3 rounded-xl text-charcoal hover:bg-beige-light" data-i18n="nav_properties">Properties</button>
+      <button onclick="navigateTo('about'); toggleMobileMenu();" data-nav="about" class="mobile-nav-link block w-full text-start px-4 py-3 rounded-xl text-charcoal hover:bg-beige-light" data-i18n="nav_about">About Us</button>
+      <button onclick="navigateTo('agents'); toggleMobileMenu();" data-nav="agents" class="mobile-nav-link block w-full text-start px-4 py-3 rounded-xl text-charcoal hover:bg-beige-light" data-i18n="nav_agents">Our Agents</button>
+      <button onclick="navigateTo('sell'); toggleMobileMenu();" data-nav="sell" class="mobile-nav-link block w-full text-start px-4 py-3 rounded-xl text-charcoal hover:bg-beige-light" data-i18n="nav_sell">Sell Your Property</button>
+      <button onclick="navigateTo('contact'); toggleMobileMenu();" data-nav="contact" class="mobile-nav-link block w-full text-start px-4 py-3 rounded-xl text-charcoal hover:bg-beige-light" data-i18n="nav_contact">Contact</button>
+      <button onclick="navigateTo('admin'); toggleMobileMenu();" data-nav="admin" class="mobile-nav-link block w-full text-start px-4 py-3 rounded-xl text-forest font-semibold bg-beige-light" data-i18n="nav_admin">Admin Dashboard</button>
+    </div>
+  </header>
+
+  <!-- MAIN DYNAMIC SPA CONTAINER -->
+  <main id="appMain" class="min-h-[75vh]">
+    <!-- Views rendered dynamically -->
+  </main>
+
+  <!-- ARCHITECTURAL FOOTER -->
+  <footer class="bg-charcoal text-white mt-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <!-- Brand Column -->
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-forest text-white flex items-center justify-center">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6" />
+              </svg>
+            </div>
+            <span class="font-display text-2xl font-bold text-white" data-i18n="agency_name">Aurelane Estates</span>
+          </div>
+          <p class="text-sm text-stone-300 leading-relaxed" data-i18n="footer_desc">
+            Find Your Place. Build Your Future. Downtown Beirut’s trusted real estate advisory for residential, commercial, and investment properties across Lebanon.
+          </p>
+          <div class="flex items-center gap-3 pt-1">
+            <a href="https://instagram.com/aurelaneestates" target="_blank" rel="noopener" aria-label="Instagram" class="w-10 h-10 rounded-xl bg-white/10 hover:bg-forest text-white flex items-center justify-center transition-colors">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="https://facebook.com/aurelaneestates" target="_blank" rel="noopener" aria-label="Facebook" class="w-10 h-10 rounded-xl bg-white/10 hover:bg-forest text-white flex items-center justify-center transition-colors">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
+            </a>
+            <a href="https://wa.me/96170555123" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-10 h-10 rounded-xl bg-white/10 hover:bg-emerald-600 text-white flex items-center justify-center transition-colors">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-display text-lg font-bold text-white mb-4" data-i18n="footer_nav">Navigation</h4>
+          <ul class="space-y-2.5 text-sm text-stone-300">
+            <li><button onclick="navigateTo('home')" class="hover:text-beige transition-colors" data-i18n="nav_home">Home</button></li>
+            <li><button onclick="navigateTo('properties')" class="hover:text-beige transition-colors" data-i18n="nav_properties">Properties</button></li>
+            <li><button onclick="navigateTo('about')" class="hover:text-beige transition-colors" data-i18n="nav_about">About Us</button></li>
+            <li><button onclick="navigateTo('agents')" class="hover:text-beige transition-colors" data-i18n="nav_agents">Our Agents</button></li>
+            <li><button onclick="navigateTo('sell')" class="hover:text-beige transition-colors" data-i18n="nav_sell">Sell Your Property</button></li>
+            <li><button onclick="navigateTo('admin')" class="text-beige font-semibold hover:underline" data-i18n="nav_admin">Admin Dashboard</button></li>
+          </ul>
+        </div>
+
+        <!-- Office Hours -->
+        <div>
+          <h4 class="font-display text-lg font-bold text-white mb-4" data-i18n="hours_title">Office Hours</h4>
+          <ul class="space-y-2.5 text-sm text-stone-300">
+            <li class="flex justify-between border-b border-white/10 pb-2">
+              <span data-i18n="mon_fri">Monday – Friday</span>
+              <span class="font-medium text-white">9 AM – 6 PM</span>
+            </li>
+            <li class="flex justify-between border-b border-white/10 pb-2">
+              <span data-i18n="saturday">Saturday</span>
+              <span class="font-medium text-white">9 AM – 2 PM</span>
+            </li>
+            <li class="flex justify-between pb-2">
+              <span data-i18n="sunday">Sunday</span>
+              <span class="text-beige font-medium" data-i18n="closed_lbl">Closed</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Contact Information -->
+        <div>
+          <h4 class="font-display text-lg font-bold text-white mb-4" data-i18n="footer_contact">Downtown Beirut Office</h4>
+          <ul class="space-y-3 text-sm text-stone-300">
+            <li class="flex items-start gap-2.5">
+              <svg class="w-4 h-4 text-beige shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              <span data-i18n="top_address">Downtown Beirut, Lebanon</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <svg class="w-4 h-4 text-beige shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              <a href="tel:+96170555123" dir="ltr" class="hover:text-beige transition-colors">+961 70 555 123</a>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <svg class="w-4 h-4 text-beige shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              <a href="mailto:info@aurelaneestates.example" class="hover:text-beige transition-colors break-all">info@aurelaneestates.example</a>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <span class="text-beige font-bold text-xs">@</span>
+              <a href="https://instagram.com/aurelaneestates" target="_blank" rel="noopener" class="hover:text-beige transition-colors">@aurelaneestates</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-white/10 mt-12 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-400">
+        <p>© 2026 <span data-i18n="agency_name">Aurelane Estates</span> — Downtown Beirut, Lebanon. <span data-i18n="rights">All rights reserved.</span></p>
+        <p>Luxury Real Estate Portfolio • EN / AR</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP CONCIERGE BUTTON -->
+  <div class="fixed bottom-5 end-5 z-40">
+    <a href="https://wa.me/96170555123?text=Hello%20Prime%20Estates%20Beirut!%20I%20would%20like%20to%20inquire%20about%20a%20property." target="_blank" rel="noopener" aria-label="WhatsApp Concierge"
+       class="flex items-center gap-2.5 bg-forest hover:bg-forest-light text-white px-4 py-3.5 rounded-full shadow-xl border border-white/15 transition-all hover:scale-105">
+      <svg class="w-5 h-5 fill-current text-emerald-300" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+      <span class="text-xs font-semibold hidden sm:inline" data-i18n="wa_concierge">WhatsApp Advisor</span>
+    </a>
+  </div>
+
+  <!-- TOAST NOTIFICATION BANNER (Zero alert() usage) -->
+  <div id="toastBanner" class="fixed top-24 end-5 z-50 max-w-sm w-full pointer-events-none opacity-0 translate-y-[-12px] transition-all duration-300">
+    <div class="bg-white border border-forest/30 rounded-2xl p-4 shadow-2xl flex items-start gap-3">
+      <div class="w-8 h-8 rounded-full bg-forest text-white flex items-center justify-center shrink-0 mt-0.5">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+      </div>
+      <div class="flex-1">
+        <p id="toastTitle" class="text-sm font-bold text-charcoal">Notification</p>
+        <p id="toastMsg" class="text-xs text-charcoal-muted mt-0.5"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 1: SAVED PROPERTIES SHORTLIST -->
+  <div id="savedModal" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeSavedModal(event)">
+    <div class="bg-white border border-beige rounded-2xl max-w-xl w-full max-h-[85vh] overflow-y-auto p-6 shadow-2xl" onclick="event.stopPropagation()">
+      <div class="flex items-center justify-between border-b border-beige pb-4">
+        <div>
+          <h3 class="font-display text-2xl font-bold text-charcoal" data-i18n="saved_title">Saved Shortlist</h3>
+          <p class="text-xs text-charcoal-muted" data-i18n="saved_sub">Properties you bookmarked for comparison or viewing.</p>
+        </div>
+        <button onclick="closeSavedModal()" class="p-2 rounded-xl bg-beige-light hover:bg-beige text-charcoal">✕</button>
+      </div>
+      <div id="savedListContainer" class="py-4 space-y-3"></div>
+      <div class="pt-3 border-t border-beige flex justify-end">
+        <button onclick="closeSavedModal()" class="px-4 py-2 rounded-xl bg-beige-light text-xs font-semibold text-charcoal" data-i18n="close_btn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: DIRECT AGENT INQUIRY MODAL -->
+  <div id="agentInquiryModal" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeAgentModal(event)">
+    <div class="bg-white border border-beige rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl" onclick="event.stopPropagation()">
+      <div class="flex items-center justify-between border-b border-beige pb-4 mb-5">
+        <div>
+          <span class="text-[11px] uppercase tracking-widest text-forest font-bold" data-i18n="private_viewing">Private Viewing & Inquiry</span>
+          <h3 id="modalPropertyTitle" class="font-display text-2xl font-bold text-charcoal mt-0.5">Property Inquiry</h3>
+        </div>
+        <button onclick="closeAgentModal()" class="p-2 rounded-xl bg-beige-light hover:bg-beige text-charcoal">✕</button>
+      </div>
+      <form onsubmit="submitPropertyInquiry(event)" class="space-y-4">
+        <input type="hidden" id="modalPropertyId" />
+        <div>
+          <label class="block text-xs font-semibold text-charcoal mb-1" data-i18n="full_name_lbl">Full Name *</label>
+          <input type="text" id="inqName" required placeholder="e.g. Rami El-Hage" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm focus:border-forest focus:outline-none" />
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-charcoal mb-1" data-i18n="phone_lbl">Phone / WhatsApp *</label>
+            <input type="tel" id="inqPhone" required dir="ltr" placeholder="+961 70 123 456" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm focus:border-forest focus:outline-none" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-charcoal mb-1">Email *</label>
+            <input type="email" id="inqEmail" required placeholder="you@example.com" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm focus:border-forest focus:outline-none" />
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-charcoal mb-1" data-i18n="message_lbl">Message / Preferred Viewing Time</label>
+          <textarea id="inqMessage" rows="3" required class="w-full px-4 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm focus:border-forest focus:outline-none"></textarea>
+        </div>
+        <button type="submit" class="btn-forest w-full py-3.5 rounded-xl text-sm font-bold" data-i18n="send_inquiry_btn">Send Inquiry to Advisor</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL 3: LIGHTBOX PHOTO VIEWER -->
+  <div id="lightboxModal" class="fixed inset-0 z-50 hidden bg-black/95 backdrop-blur-md flex items-center justify-center p-4" onclick="closeLightbox(event)">
+    <div class="relative max-w-5xl w-full" onclick="event.stopPropagation()">
+      <button onclick="closeLightbox()" class="absolute -top-12 end-0 w-10 h-10 rounded-full bg-white/15 hover:bg-white text-white hover:text-charcoal flex items-center justify-center transition-colors">✕</button>
+      <img id="lightboxImg" src="" alt="Full Property View" class="w-full max-h-[82vh] object-contain rounded-2xl" />
+    </div>
+  </div>
+
+  <!-- COMPLETE APPLICATION LOGIC, DATA & ADMIN MANAGEMENT ENGINE -->
+  <script>
+    // =========================================================================
+    // 1. BILINGUAL DICTIONARY (ENGLISH & ARABIC RTL)
+    // =========================================================================
+    const I18N = {
+      en: {
+        agency_name: "Aurelane Estates",
+        agency_sub: "Beirut • Lebanon",
+        top_address: "Downtown Beirut, Lebanon",
+        top_hours: "Mon–Fri: 9 AM – 6 PM • Sat: 9 AM – 2 PM",
+        saved_btn: "Saved",
+        nav_admin: "Admin Dashboard",
+        nav_home: "Home",
+        nav_properties: "Properties",
+        nav_about: "About Us",
+        nav_agents: "Our Agents",
+        nav_sell: "Sell Your Property",
+        nav_contact: "Contact",
+        nav_explore: "Explore Listings",
+        wa_concierge: "WhatsApp Advisor",
+        hero_eyebrow: "DOWNTOWN BEIRUT • LUXURY & COMMERCIAL BROKERAGE",
+        hero_tagline: "Find Your Place. Build Your Future.",
+        hero_desc: "Curated architectural residences, Sursock penthouses, mountain villas, and prime commercial investments across Beirut and Lebanon.",
+        search_status: "Purpose",
+        status_all: "Buy or Rent",
+        status_buy: "For Sale",
+        status_rent: "For Rent",
+        search_location: "Location",
+        all_locations: "All Beirut & Lebanon",
+        search_type: "Property Type",
+        all_types: "All Categories",
+        search_max_price: "Max Price ($)",
+        any_price: "Any Budget",
+        search_btn: "Search Properties",
+        featured_eyebrow: "CURATED PORTFOLIO",
+        featured_title: "Featured Residences & Investments",
+        featured_sub: "Hand-selected properties verified for architectural distinction, green-deed title clarity, and long-term value.",
+        view_all_props: "View All Properties →",
+        browse_type_eyebrow: "EXPLORE BY CATEGORY",
+        browse_type_title: "Browse by Property Type",
+        type_apartments: "Apartments",
+        type_villas: "Villas",
+        type_penthouses: "Penthouses",
+        type_houses: "Houses",
+        type_commercial: "Commercial",
+        type_land: "Land",
+        listings_count: "Listings",
+        about_eyebrow: "ABOUT AURELANE ESTATES",
+        about_home_title: "Architectural Insight & Discreet Beirut Brokerage",
+        about_home_body: "Headquartered in Downtown Beirut, Aurelane Estates bridges local market mastery with international advisory standards. Whether acquiring a heritage residence in Ashrafieh, a family villa in Rabieh, or a flagship commercial floor, we guide every step with precision.",
+        why_eyebrow: "THE PRIME STANDARD",
+        why_title: "Why Discerning Clients Choose Us",
+        why_1_t: "100% Title & Legal Due Diligence",
+        why_1_d: "Every property undergoes thorough real estate registry (Green Deed) verification before listing.",
+        why_2_t: "Data-Driven Beirut Valuations",
+        why_2_d: "Accurate pricing benchmarks across Downtown, Sursock, Verdun, Hazmieh, Rabieh, and Faqra.",
+        why_3_t: "60-Second Direct Advisor Access",
+        why_3_d: "Connect directly with senior specialists via WhatsApp or private viewing without middleman delays.",
+        why_4_t: "End-to-End Investor Advisory",
+        why_4_d: "Rental yield projections, property management, and resale strategy for local and diaspora buyers.",
+        reviews_eyebrow: "CLIENT STORIES",
+        reviews_title: "Trusted by Homeowners & Investors",
+        cta_banner_title: "Looking to Buy, Rent, or List Your Property?",
+        cta_banner_sub: "Visit our Downtown Beirut advisory office or speak directly with a senior consultant today.",
+        cta_sell_btn: "List Your Property",
+        cta_contact_btn: "Contact Downtown Office",
+        props_title: "Properties in Beirut & Lebanon",
+        props_sub: "Filter by transaction type, neighborhood, category, budget, rooms, and total square meters.",
+        filters_title: "Refine Search",
+        reset_filters: "Reset Filters",
+        min_price: "Min Price ($)",
+        max_price: "Max Price ($)",
+        bedrooms: "Bedrooms",
+        bathrooms: "Bathrooms",
+        min_area: "Min Area (m²)",
+        any_lbl: "Any",
+        sort_by: "Sort By",
+        sort_featured: "Featured First",
+        sort_price_asc: "Price: Low to High",
+        sort_price_desc: "Price: High to Low",
+        sort_area_desc: "Largest Area (m²)",
+        showing_results: "Showing",
+        properties_word: "properties",
+        beds_short: "Beds",
+        baths_short: "Baths",
+        view_details: "View Details",
+        status_sold: "SOLD",
+        status_rented: "RENTED",
+        featured_tag: "Featured",
+        back_to_props: "← Back to Properties",
+        prop_desc_title: "Architectural Overview & Description",
+        prop_features_title: "Property Features",
+        prop_amenities_title: "Building & Estate Amenities",
+        prop_map_title: "Neighborhood & Location Map",
+        similar_props_title: "Similar Properties You May Like",
+        contact_agent_btn: "Contact Agent",
+        wa_inquiry_btn: "WhatsApp Inquiry",
+        total_area: "Total Area",
+        prop_type_lbl: "Category",
+        ref_id: "Reference",
+        about_page_title: "Redefining Real Estate Advisory in Lebanon",
+        mission_title: "Our Mission",
+        mission_body: "To empower buyers, tenants, homeowners, and diaspora investors with transparent market intelligence, architectural curation, and seamless real estate transactions in Beirut and beyond.",
+        values_title: "Our Core Values",
+        agents_eyebrow: "SENIOR ADVISORY TEAM",
+        agents_title: "Meet Our Real Estate Specialists",
+        agents_sub: "Multilingual professionals fluent in Arabic, English, and French with deep neighborhood expertise.",
+        exp_years: "Years Experience",
+        languages_lbl: "Languages",
+        specialties_lbl: "Specialties",
+        view_agent_props: "View Agent's Listings",
+        sell_eyebrow: "OWNER VALUATION & LISTING",
+        sell_title: "Sell or Rent Your Property with Aurelane Estates",
+        sell_sub: "Submit your property details and photographs below. Our Downtown Beirut valuation team will review and respond within 24 hours.",
+        sell_prop_loc: "Property Location *",
+        sell_prop_type: "Property Type *",
+        sell_exp_price: "Expected Price ($) *",
+        sell_prop_desc: "Property Description & Key Highlights *",
+        sell_photos_lbl: "Property Photographs (Upload from device or add sample)",
+        sell_submit_btn: "Submit Property to Aurelane Estates",
+        contact_eyebrow: "DOWNTOWN BEIRUT HEADQUARTERS",
+        contact_title: "Contact Aurelane Estates",
+        contact_sub: "Reach out by phone, WhatsApp, email, or visit our Downtown Beirut office.",
+        hours_title: "Office Hours",
+        mon_fri: "Monday – Friday",
+        saturday: "Saturday",
+        sunday: "Sunday",
+        closed_lbl: "Closed",
+        footer_desc: "Find Your Place. Build Your Future. Downtown Beirut’s trusted real estate advisory for residential, commercial, and investment properties across Lebanon.",
+        footer_nav: "Navigation",
+        footer_contact: "Downtown Beirut Office",
+        rights: "All rights reserved.",
+        saved_title: "Saved Shortlist",
+        saved_sub: "Properties you bookmarked for comparison or viewing.",
+        close_btn: "Close",
+        private_viewing: "Private Viewing & Inquiry",
+        full_name_lbl: "Full Name *",
+        phone_lbl: "Phone / WhatsApp *",
+        message_lbl: "Message / Preferred Viewing Time",
+        send_inquiry_btn: "Send Inquiry to Advisor"
+      },
+      ar: {
+        agency_name: "أوريلين إستيتس",
+        agency_sub: "بيروت • لبنان",
+        top_address: "وسط بيروت، لبنان",
+        top_hours: "الإثنين–الجمعة: 9 صباحاً – 6 مساءً • السبت: 9 صباحاً – 2 ظهراً",
+        saved_btn: "المحفوظات",
+        nav_admin: "لوحة الإدارة",
+        nav_home: "الرئيسية",
+        nav_properties: "العقارات",
+        nav_about: "من نحن",
+        nav_agents: "مستشارونا",
+        nav_sell: "اعرض عقارك",
+        nav_contact: "تواصل معنا",
+        nav_explore: "تصفح العقارات",
+        wa_concierge: "مستشار واتساب",
+        hero_eyebrow: "وسط بيروت • وساطة عقارية فاخرة وتجارية",
+        hero_tagline: "اعثر على مكانك. وابنِ مستقبلك.",
+        hero_desc: "عقارات سكنية فاخرة، بنتهاوس في سرسق، فلل جبلية، وفرص استثمارية وتجارية مميزة في بيروت وجميع المناطق اللبنانية.",
+        search_status: "الغرض",
+        status_all: "شراء أو إيجار",
+        status_buy: "للبيع",
+        status_rent: "للإيجار",
+        search_location: "المنطقة",
+        all_locations: "كل بيروت ولبنان",
+        search_type: "نوع العقار",
+        all_types: "جميع الفئات",
+        search_max_price: "الحد الأقصى للسعر ($)",
+        any_price: "أي ميزانية",
+        search_btn: "ابحث عن عقار",
+        featured_eyebrow: "عقارات مختارة",
+        featured_title: "أبرز العقارات والفرص الاستثمارية",
+        featured_sub: "عقارات منتقاة بعناية ومدققة قانونياً لضمان أعلى معايير الجودة والقيمة الاستثمارية.",
+        view_all_props: "عرض جميع العقارات ←",
+        browse_type_eyebrow: "تصفح حسب الفئة",
+        browse_type_title: "استكشف حسب نوع العقار",
+        type_apartments: "شقق سكنية",
+        type_villas: "فلل",
+        type_penthouses: "بنتهاوس",
+        type_houses: "منازل",
+        type_commercial: "عقارات تجارية",
+        type_land: "أراضي",
+        listings_count: "عقارات",
+        about_eyebrow: "عن أوريلين إستيتس",
+        about_home_title: "رؤية معمارية وخبرة عقارية موثوقة في بيروت",
+        about_home_body: "انطلاقاً من مقرنا في وسط بيروت، نجمع بين الخبرة العميقة بالسوق اللبناني وأرقى معايير الاستشارات العقارية العالمية لمساعدتك في شراء أو بيع أو استئجار عقارك المثالي.",
+        why_eyebrow: "معايير التميز",
+        why_title: "لماذا يختارنا العملاء والمستثمرون؟",
+        why_1_t: "تدقيق قانوني وسندات أخضر 100%",
+        why_1_d: "يخضع كل عقار لمراجعة شاملة في السجل العقاري قبل عرضه لضمان سلامة الملكية.",
+        why_2_t: "تقييمات دقيقة لسوق بيروت",
+        why_2_d: "تسعير عادل مبني على بيانات حقيقية في وسط بيروت، الأشرفية، فردان، الرابية وفقرا.",
+        why_3_t: "تواصل مباشر خلال 60 ثانية",
+        why_3_d: "تواصل فوراً مع المستشار المختص عبر واتساب أو احجز معاينة خاصة دون تأخير.",
+        why_4_t: "استشارات استثمارية متكاملة",
+        why_4_d: "دراسات العائد الإيجاري وإدارة الأملاك للمقيمين والمغتربين اللبنانيين.",
+        reviews_eyebrow: "آراء عملائنا",
+        reviews_title: "ثقة الملاك والمستثمرين في لبنان",
+        cta_banner_title: "هل ترغب في شراء أو استئجار أو بيع عقارك؟",
+        cta_banner_sub: "تفضل بزيارة مكتبنا في وسط بيروت أو تواصل مباشرة مع أحد مستشارينا اليوم.",
+        cta_sell_btn: "اعرض عقارك للبيع",
+        cta_contact_btn: "تواصل مع مكتب وسط بيروت",
+        props_title: "العقارات في بيروت ولبنان",
+        props_sub: "ابحث وصفّ النتائج حسب البيع أو الإيجار، المنطقة، الفئة، السعر، الغرف، والمساحة.",
+        filters_title: "تصفية النتائج",
+        reset_filters: "إعادة ضبط",
+        min_price: "أقل سعر ($)",
+        max_price: "أعلى سعر ($)",
+        bedrooms: "غرف النوم",
+        bathrooms: "الحمامات",
+        min_area: "أقل مساحة (م²)",
+        any_lbl: "الكل",
+        sort_by: "ترتيب حسب",
+        sort_featured: "المميزة أولاً",
+        sort_price_asc: "السعر: من الأقل للأعلى",
+        sort_price_desc: "السعر: من الأعلى للأقل",
+        sort_area_desc: "المساحة الأكبر (م²)",
+        showing_results: "عرض",
+        properties_word: "عقار",
+        beds_short: "غرف",
+        baths_short: "حمام",
+        view_details: "التفاصيل الكاملة",
+        status_sold: "مُباع",
+        status_rented: "مُؤجَّر",
+        featured_tag: "مميز",
+        back_to_props: "→ العودة إلى العقارات",
+        prop_desc_title: "الوصف المعماري وتفاصيل العقار",
+        prop_features_title: "مواصفات العقار",
+        prop_amenities_title: "مرافق المبنى والمجمع",
+        prop_map_title: "الموقع على الخريطة",
+        similar_props_title: "عقارات مشابهة قد تهمك",
+        contact_agent_btn: "تواصل مع المستشار",
+        wa_inquiry_btn: "استفسار عبر واتساب",
+        total_area: "المساحة الإجمالية",
+        prop_type_lbl: "الفئة",
+        ref_id: "المرجع",
+        about_page_title: "نرتقي بالاستشارات العقارية في لبنان",
+        mission_title: "رسالتنا",
+        mission_body: "تمكين المشترين والمستأجرين وأصحاب العقارات والمستثمرين المغتربين من اتخاذ قرارات عقارية واثقة بفضل الشفافية والدقة والخبرة الميدانية.",
+        values_title: "قيمنا الأساسية",
+        agents_eyebrow: "فريق المستشارين",
+        agents_title: "تعرّف على خبراء أوريلين إستيتس",
+        agents_sub: "فريق متعدد اللغات يتحدث العربية والإنجليزية والفرنسية بخبرة واسعة في مناطق بيروت ولبنان.",
+        exp_years: "سنوات خبرة",
+        languages_lbl: "اللغات",
+        specialties_lbl: "التخصصات",
+        view_agent_props: "عرض عقارات المستشار",
+        sell_eyebrow: "تقييم وعرض العقارات",
+        sell_title: "بع أو أجّر عقارك مع أوريلين إستيتس",
+        sell_sub: "أدخل تفاصيل عقارك وصوره أدناه وسيقوم فريق التقييم في وسط بيروت بالتواصل معك خلال 24 ساعة.",
+        sell_prop_loc: "موقع العقار *",
+        sell_prop_type: "نوع العقار *",
+        sell_exp_price: "السعر المتوقع ($) *",
+        sell_prop_desc: "وصف العقار وأبرز مميزاته *",
+        sell_photos_lbl: "صور العقار (ارفع من جهازك أو أضف صور جاهزة)",
+        sell_submit_btn: "إرسال العقار إلى أوريلين إستيتس",
+        contact_eyebrow: "المقر الرئيسي • وسط بيروت",
+        contact_title: "تواصل مع أوريلين إستيتس",
+        contact_sub: "تواصل معنا عبر الهاتف أو واتساب أو البريد الإلكتروني أو زر مكتبنا في وسط بيروت.",
+        hours_title: "ساعات العمل",
+        mon_fri: "الإثنين – الجمعة",
+        saturday: "السبت",
+        sunday: "الأحد",
+        closed_lbl: "مغلق",
+        footer_desc: "اعثر على مكانك. وابنِ مستقبلك. شريكك العقاري الموثوق في وسط بيروت للعقارات السكنية والتجارية والاستثمارية في لبنان.",
+        footer_nav: "روابط سريعة",
+        footer_contact: "مكتب وسط بيروت",
+        rights: "جميع الحقوق محفوظة.",
+        saved_title: "العقارات المحفوظة",
+        saved_sub: "العقارات التي قمت بحفظها للمقارنة أو المعاينة.",
+        close_btn: "إغلاق",
+        private_viewing: "طلب معاينة أو استفسار",
+        full_name_lbl: "الاسم الكامل *",
+        phone_lbl: "رقم الهاتف / واتساب *",
+        message_lbl: "الرسالة / الوقت المفضل للمعاينة",
+        send_inquiry_btn: "إرسال الاستفسار للمستشار"
+      }
+    };
+
+    // =========================================================================
+    // 2. REAL ESTATE AGENTS DATA
+    // =========================================================================
+    const AGENTS = [
+      {
+        id: 'karim',
+        nameEn: 'Karim El-Khoury',
+        nameAr: 'كريم الخوري',
+        roleEn: 'Managing Partner & Luxury Advisory',
+        roleAr: 'الشريك الإداري ومستشار العقارات الفاخرة',
+        exp: 14,
+        languagesEn: ['Arabic', 'English', 'French'],
+        languagesAr: ['العربية', 'الإنجليزية', 'الفرنسية'],
+        specialtiesEn: ['Sursock & Ashrafieh Penthouses', 'Downtown Beirut', 'Investment Portfolios'],
+        specialtiesAr: ['بنتهاوس سرسق والأشرفية', 'وسط بيروت', 'المحافظ الاستثمارية'],
+        phone: '+961 70 555 123',
+        email: 'karim@aurelaneestates.example',
+        photo: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=700&q=80'
+      },
+      {
+        id: 'nadia',
+        nameEn: 'Nadia Mansour',
+        nameAr: 'نادية منصور',
+        roleEn: 'Director of Residential Sales',
+        roleAr: 'مديرة المبيعات السكنية',
+        exp: 11,
+        languagesEn: ['Arabic', 'English', 'French'],
+        languagesAr: ['العربية', 'الإنجليزية', 'الفرنسية'],
+        specialtiesEn: ['Rabieh & Metn Villas', 'Saifi Village Residences', 'Diaspora Relocation'],
+        specialtiesAr: ['فلل الرابية والمتن', 'شقق الصيفي', 'خدمات المغتربين'],
+        phone: '+961 70 555 124',
+        email: 'nadia@aurelaneestates.example',
+        photo: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=700&q=80'
+      },
+      {
+        id: 'tariq',
+        nameEn: 'Tariq Haddad',
+        nameAr: 'طارق حداد',
+        roleEn: 'Head of Commercial & Land Advisory',
+        roleAr: 'رئيس قسم العقارات التجارية والأراضي',
+        exp: 12,
+        languagesEn: ['Arabic', 'English'],
+        languagesAr: ['العربية', 'الإنجليزية'],
+        specialtiesEn: ['Corporate Offices & Retail', 'Development Land', 'Commercial Leases'],
+        specialtiesAr: ['مكاتب الشركات والمحلات', 'أراضي التطوير العقاري', 'الإيجارات التجارية'],
+        phone: '+961 70 555 125',
+        email: 'tariq@aurelaneestates.example',
+        photo: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=700&q=80'
+      },
+      {
+        id: 'maya',
+        nameEn: 'Maya Karam',
+        nameAr: 'مايا كرم',
+        roleEn: 'Senior Mountain & Chalet Specialist',
+        roleAr: 'أخصائية الشاليهات والمنتجعات الجبلية',
+        exp: 8,
+        languagesEn: ['Arabic', 'English', 'French'],
+        languagesAr: ['العربية', 'الإنجليزية', 'الفرنسية'],
+        specialtiesEn: ['Faqra & Kfardebian Chalets', 'Verdun Apartments', 'Luxury Rentals'],
+        specialtiesAr: ['شاليهات فقرا وكفردبيان', 'شقق فردان', 'الإيجارات الفاخرة'],
+        phone: '+961 70 555 126',
+        email: 'maya@aurelaneestates.example',
+        photo: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=700&q=80'
+      }
+    ];
+
+    // =========================================================================
+    // 3. CURATED LEBANESE & BEIRUT LUXURY PROPERTIES DATABASE
+    // =========================================================================
+    const DEFAULT_PROPERTIES = [
+      {
+        id: 'PE-101',
+        status: 'buy',        // 'buy' | 'rent'
+        marketState: 'available', // 'available' | 'sold' | 'rented'
+        featured: true,
+        category: 'Penthouses',
+        location: 'Ashrafieh / Sursock',
+        addressEn: 'Sursock Quarter, Ashrafieh, Beirut, Lebanon',
+        addressAr: 'حي سرسق، الأشرفية، بيروت، لبنان',
+        titleEn: 'The Sursock Sky Penthouse with Panoramic Mediterranean Views',
+        titleAr: 'بنتهاوس سرسق الفاخر مع إطلالة بانورامية على البحر المتوسط',
+        price: 1850000,
+        priceUnit: '',
+        bedrooms: 4,
+        bathrooms: 5,
+        area: 460,
+        agentId: 'karim',
+        mapBbox: '35.5120,33.8900,35.5240,33.8975',
+        mapMarker: '33.8938,35.5180',
+        descEn: 'Occupying the entire top two levels of an iconic limestone tower in Sursock, this duplex penthouse blends travertine flooring, floor-to-ceiling acoustic glazing, a private landscaped wrap-around terrace, and uninterrupted views stretching from Beirut Port to Mount Sannine.',
+        descAr: 'يمتد هذا البنتهاوس الدوبلكس على الطابقين العلويين في برج حجري مميز في سرسق، ويجمع بين أرضيات الترافرتين والواجهات الزجاجية العازلة للصوت وتراس خاص واسع بإطلالات خلابة على البحر وجبل صنين.',
+        featuresEn: ['Private Keyed Elevator', '140 m² Landscaped Terrace', 'Italian Marble Kitchen', 'Maid’s Quarters & Laundry', 'Solar & Dual Generator Backup', '3 Underground Parking Spaces'],
+        featuresAr: ['مصعد خاص مباشر', 'تراس مزروع بمساحة 140 م²', 'مطبخ رخام إيطالي', 'غرفة خادمة وغسيل', 'طاقة شمسية ومولدات مزدوجة', '3 مواقف سيارات سفلية'],
+        amenitiesEn: ['24/7 Concierge & Security', 'Private Residents Gym', 'Heated Lap Pool', 'Visitor Valet Parking'],
+        amenitiesAr: ['خدمة كونسيرج وأمن 24/7', 'نادي رياضي خاص للسكان', 'مسبح مدفأ', 'مواقف للزوار'],
+        images: [
+          'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=85',
+          'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85',
+          'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=85'
+        ]
+      },
+      {
+        id: 'PE-102',
+        status: 'buy',
+        marketState: 'available',
+        featured: true,
+        category: 'Villas',
+        location: 'Rabieh',
+        addressEn: 'Hilltop Sector, Rabieh, Metn, Lebanon',
+        addressAr: 'أعالي الرابية، المتن، لبنان',
+        titleEn: 'Architectural Limestone Villa with Infinity Edge Pool in Rabieh',
+        titleAr: 'فيلا معمارية من الحجر اللبناني مع مسبح إنفينيتي في الرابية',
+        price: 2450000,
+        priceUnit: '',
+        bedrooms: 5,
+        bathrooms: 6,
+        area: 780,
+        agentId: 'nadia',
+        mapBbox: '35.5820,33.9140,35.5960,33.9230',
+        mapMarker: '33.9185,35.5890',
+        descEn: 'Set on a gated 1,100 m² landscaped plot in prestigious Rabieh, this contemporary Lebanese stone and glass villa offers triple-height reception halls, an infinity pool overlooking the Beirut coastline, private cinema room, and full smart-home automation.',
+        descAr: 'تقع هذه الفيلا العصرية المبنية من الحجر الطبيعي والزجاج على أرض مساحتها 1,100 م² في الرابية، وتضم صالونات استقبال فسيحة ومسبح إنفينيتي مطل على ساحل بيروت وغرفة سينما ونظام منزل ذكي متكامل.',
+        featuresEn: ['Infinity Heated Pool', '1,100 m² Private Garden', 'Smart Home Automation', 'Home Cinema & Wine Cellar', 'Full Solar Hybrid System', '4 Covered Garage Bays'],
+        featuresAr: ['مسبح إنفينيتي مدفأ', 'حديقة خاصة 1,100 م²', 'نظام منزل ذكي', 'غرفة سينما وقبو', 'نظام طاقة شمسية متكامل', '4 مواقف مغطاة'],
+        amenitiesEn: ['Gated Private Street', '24/7 Armed Patrol', 'Driver’s Quarters', 'Outdoor Summer Kitchen'],
+        amenitiesAr: ['شارع خاص ببوابة', 'حراسة أمنية 24/7', 'غرفة سائق', 'مطبخ خارجي صيفي'],
+        images: [
+          'https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=85',
+          'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85',
+          'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85'
+        ]
+      },
+      {
+        id: 'PE-103',
+        status: 'rent',
+        marketState: 'available',
+        featured: true,
+        category: 'Apartments',
+        location: 'Downtown Beirut',
+        addressEn: 'Foch-Allenby District, Downtown Beirut, Lebanon',
+        addressAr: 'منطقة فوش - اللنبي، وسط بيروت، لبنان',
+        titleEn: 'Restored Heritage Loft Residence in Downtown Beirut',
+        titleAr: 'شقة تراثية مرممة بأسلوب عصري في وسط بيروت',
+        price: 4200,
+        priceUnit: '/ month',
+        bedrooms: 3,
+        bathrooms: 4,
+        area: 285,
+        agentId: 'karim',
+        mapBbox: '35.5000,33.8935,35.5100,33.9005',
+        mapMarker: '33.8969,35.5050',
+        descEn: 'Steps away from Beirut Souks and Zaitunay Bay, this bespoke 3-bedroom residence combines classic 4.2-meter sandstone arches with warm oak millwork, designer furnishings, and 24/7 uninterrupted power and concierge service.',
+        descAr: 'على بُعد خطوات من أسواق بيروت وخليج الزيتونة، تجمع هذه الشقة الفاخرة بين الأقواس الحجرية بارتفاع 4.2 متر والخشب الطبيعي والأثاث الراقي مع كهرباء وكونسيرج على مدار الساعة.',
+        featuresEn: ['4.2m High Ceilings', 'Designer Furnished Option', 'Central VRV Air Conditioning', 'Acoustic Double Glazing', '24/7 Uninterrupted Power', '2 Underground Parking Spots'],
+        featuresAr: ['أسقف مرتفعة 4.2 متر', 'مفروشة بالكامل بأثاث فاخر', 'تكييف مركزي VRV', 'زجاج مزدوج عازل للصوت', 'كهرباء 24/7', 'موقفان للسيارات'],
+        amenitiesEn: ['Pedestrian Heritage Boulevard', '24/7 Building Security', 'Private Storage Room', 'Walking Distance to Marina'],
+        amenitiesAr: ['جادة مشاة تراثية', 'أمن وحراسة 24/7', 'غرفة تخزين خاصة', 'قريبة من المارينا'],
+        images: [
+          'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85',
+          'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85',
+          'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=85'
+        ]
+      },
+      {
+        id: 'PE-104',
+        status: 'buy',
+        marketState: 'available',
+        featured: true,
+        category: 'Houses',
+        location: 'Faqra',
+        addressEn: 'Faqra Club Ridge, Kfardebian, Mount Lebanon',
+        addressAr: 'نادي فقرا، كفردبيان، جبل لبنان',
+        titleEn: 'Modern Alpine Stone Chalet & Mountain House in Faqra',
+        titleAr: 'شاليه ومنزل جبلي حجري فاخر في فقرا',
+        price: 1150000,
+        priceUnit: '',
+        bedrooms: 4,
+        bathrooms: 4,
+        area: 340,
+        agentId: 'maya',
+        mapBbox: '35.8020,33.9920,35.8180,34.0040',
+        mapMarker: '33.9980,35.8100',
+        descEn: 'Minutes from Mzaar ski slopes, this warm alpine stone and cedar residence features a sunken hearth fireplace, heated floors throughout, south-facing sun deck, and direct views over the Faqra ruins and snow peaks.',
+        descAr: 'على بُعد دقائق من حلبات التزلج في المزار، يتميز هذا المنزل الجبلي المبني من الحجر والأرز بمدفأة مركزية وتدفئة أرضية وتراس مشمس بإطلالة مباشرة على قمم الجبال.',
+        featuresEn: ['Underfloor Hydronic Heating', 'Wood-Burning Stone Fireplace', 'South-Facing Mountain Terrace', 'Ski Equipment Mudroom', 'Backup Generator & Solar', 'Private Covered Parking'],
+        featuresAr: ['تدفئة أرضية شاملة', 'مدفأة حجرية طبيعية', 'تراس جبلي مشمس', 'غرفة لمعدات التزلج', 'مولد وطاقة شمسية', 'موقف مغطى خاص'],
+        amenitiesEn: ['Gated Mountain Community', 'Snow Clearing Service', '5 Mins to Ski Slopes', 'Clubhouse Access'],
+        amenitiesAr: ['مجمع جبلي مغلق', 'خدمة جرف الثلوج', '5 دقائق لحلبات التزلج', 'نادي اجتماعي'],
+        images: [
+          'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=85',
+          'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85',
+          'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=85'
+        ]
+      },
+      {
+        id: 'PE-105',
+        status: 'rent',
+        marketState: 'available',
+        featured: false,
+        category: 'Commercial',
+        location: 'Downtown Beirut',
+        addressEn: 'Weygand & Allenby Corner, Downtown Beirut, Lebanon',
+        addressAr: 'تقاطع ويغان واللنبي، وسط بيروت، لبنان',
+        titleEn: 'Grade-A Executive Office Floor in Downtown Beirut',
+        titleAr: 'طابق مكاتب تنفيذي فئة A في وسط بيروت',
+        price: 6500,
+        priceUnit: '/ month',
+        bedrooms: 1,
+        bathrooms: 3,
+        area: 410,
+        agentId: 'tariq',
+        mapBbox: '35.5010,33.8940,35.5110,33.9010',
+        mapMarker: '33.8975,35.5060',
+        descEn: 'Turnkey full-floor corporate headquarters featuring glass-partitioned boardrooms, executive suites, high-speed fiber redundancy, raised flooring, and 8 dedicated underground parking bays.',
+        descAr: 'مقر شركات جاهز بمساحة طابق كامل يضم قاعات اجتماعات زجاجية وأجنحة تنفيذية وإنترنت فايبر فائق السرعة و8 مواقف سيارات سفلية مخصصة.',
+        featuresEn: ['Full-Floor Privacy', 'Boardroom & 6 Executive Suites', 'Dual Fiber Optic Lines', '24/7 Power & Server Cooling', 'Kitchenette & Reception', '8 Underground Parking Bays'],
+        featuresAr: ['خصوصية طابق كامل', 'قاعة اجتماعات و6 مكاتب', 'خطوط فايبر مزدوجة', 'كهرباء 24/7 وتبريد خوادم', 'مطبخ واستقبال', '8 مواقف سيارات سفلية'],
+        amenitiesEn: ['Corporate Lobby Reception', '24/7 Biometric Access', '4 High-Speed Elevators', 'Adjacent Public Parking'],
+        amenitiesAr: ['استقبال رئيسي فاخر', 'دخول إلكتروني 24/7', '4 مصاعد سريعة', 'مواقف عامة مجاورة'],
+        images: [
+          'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=85',
+          'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=85'
+        ]
+      },
+      {
+        id: 'PE-106',
+        status: 'buy',
+        marketState: 'available',
+        featured: false,
+        category: 'Apartments',
+        location: 'Verdun',
+        addressEn: 'Rue Verdun, Beirut, Lebanon',
+        addressAr: 'شارع فردان، بيروت، لبنان',
+        titleEn: 'Contemporary 3-Bedroom Family Apartment in Verdun',
+        titleAr: 'شقة عائلية عصرية من 3 غرف نوم في فردان',
+        price: 540000,
+        priceUnit: '',
+        bedrooms: 3,
+        bathrooms: 4,
+        area: 235,
+        agentId: 'maya',
+        mapBbox: '35.4780,33.8840,35.4900,33.8920',
+        mapMarker: '33.8880,35.4840',
+        descEn: 'Bright and airy 7th-floor residence in the heart of Verdun featuring three master en-suite bedrooms, wide open-plan living and dining salons, a generous balcony, and clean green-deed title.',
+        descAr: 'شقة مشرقة في الطابق السابع في قلب فردان تضم ثلاث غرف نوم ماستر وصالون استقبال واسع وشرفة رحبة وسند ملكية أخضر نظيف.',
+        featuresEn: ['3 En-Suite Master Bedrooms', 'Open-Plan Reception Salon', 'Green Deed Title Ready', 'Solar Water & Electricity', 'Maid’s Room & Storage', '2 Underground Parking Spaces'],
+        featuresAr: ['3 غرف نوم ماستر', 'صالون استقبال واسع', 'سند أخضر جاهز', 'طاقة شمسية ومولد', 'غرفة خادمة ومخزن', 'موقفان للسيارات'],
+        amenitiesEn: ['24/7 Concierge', 'Two High-Speed Elevators', 'Children’s Play Courtyard', 'Steps from Verdun Shopping'],
+        amenitiesAr: ['كونسيرج 24/7', 'مصعدان سريعان', 'ساحة ألعاب للأطفال', 'قريبة من مراكز التسوق'],
+        images: [
+          'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=85',
+          'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85'
+        ]
+      },
+      {
+        id: 'PE-107',
+        status: 'buy',
+        marketState: 'available',
+        featured: false,
+        category: 'Land',
+        location: 'Hazmieh',
+        addressEn: 'Mar Takla Ridge, Hazmieh, Lebanon',
+        addressAr: 'تلة مار تقلا، الحازمية، لبنان',
+        titleEn: 'Prime 1,450 m² Residential Zoning Land Plot in Mar Takla, Hazmieh',
+        titleAr: 'أرض سكنية مميزة بمساحة 1,450 م² في مار تقلا، الحازمية',
+        price: 980000,
+        priceUnit: '',
+        bedrooms: 0,
+        bathrooms: 0,
+        area: 1450,
+        agentId: 'tariq',
+        mapBbox: '35.5320,33.8520,35.5460,33.8620',
+        mapMarker: '33.8570,35.5390',
+        descEn: 'Rare unobstructed-view development parcel in Mar Takla, Hazmieh with 30/90 zoning coefficient, paved two-street frontage, and immediate access to Beirut Central District and Beirut Airport.',
+        descAr: 'قطعة أرض نادرة بإطلالة مفتوحة غير قابلة للحجب في مار تقلا، الحازمية، باستثمار 30/90 وواجهة على شارعين معبدين وسهولة الوصول إلى وسط بيروت والمطار.',
+        featuresEn: ['30/90 Residential Zoning', 'Unobstructed Beirut Skyline View', 'Dual Paved Road Access', 'Clean Green Deed Title', 'Gentle Terraced Topography', 'Utilities Ready on Site'],
+        featuresAr: ['تصنيف سكني 30/90', 'إطلالة مفتوحة على بيروت', 'واجهة على شارعين', 'سند ملكية أخضر نظيف', 'تضاريس مثالية للبناء', 'بنية تحتية جاهزة'],
+        amenitiesEn: ['Prestigious Residential Enclave', '5 Mins to Downtown Beirut', '10 Mins to Rafic Hariri Airport'],
+        amenitiesAr: ['حي سكني راقٍ', '5 دقائق لوسط بيروت', '10 دقائق لمطار بيروت'],
+        images: [
+          'https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=85',
+          'https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=85'
+        ]
+      },
+      {
+        id: 'PE-108',
+        status: 'buy',
+        marketState: 'available',
+        featured: false,
+        category: 'Apartments',
+        location: 'Saifi Village',
+        addressEn: 'Saifi Village Quarter, Beirut, Lebanon',
+        addressAr: 'القرية الصيفية (الصيفي فيلاج)، بيروت، لبنان',
+        titleEn: 'Boutique Terrace Apartment in Saifi Village',
+        titleAr: 'شقة بوتيك مع تراس خاص في الصيفي فيلاج',
+        price: 720000,
+        priceUnit: '',
+        bedrooms: 2,
+        bathrooms: 3,
+        area: 195,
+        agentId: 'nadia',
+        mapBbox: '35.5060,33.8910,35.5150,33.8970',
+        mapMarker: '33.8940,35.5105',
+        descEn: 'Nestled in Beirut’s beloved pedestrian art and design quarter, this sun-drenched 2-bedroom apartment features pastel shutters, a private 35 m² garden terrace, and curated gallery surroundings.',
+        descAr: 'في قلب حي الفنون والتصميم الهادئ في الصيفي فيلاج، تتميز هذه الشقة المشمسة بتراس خاص مساحته 35 م² وتشطيبات معمارية راقية.',
+        featuresEn: ['35 m² Private Terrace', '2 Master Suites', 'Custom Oak Cabinetry', 'Full Solar & Generator', 'Storage Room & 2 Parking'],
+        featuresAr: ['تراس خاص 35 م²', 'غرفتا نوم ماستر', 'خزائن خشب بلوط', 'طاقة شمسية ومولد', 'مخزن وموقفان'],
+        amenitiesEn: ['Pedestrian Cobblestone Village', 'Art Galleries & Cafés Below', '24/7 Security'],
+        amenitiesAr: ['حي مشاة هادئ', 'معارض فنية ومقاهي راقية', 'حراسة أمنية 24/7'],
+        images: [
+          'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85',
+          'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=85'
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 4. APPLICATION STATE & LOCALSTORAGE PERSISTENCE
+    // =========================================================================
+    let currentLang = localStorage.getItem('pe_lang') || 'en';
+    let currentView = 'home';
+    let activePropertyId = null;
+    let adminEditingId = null;
+
+    let propertiesData = JSON.parse(localStorage.getItem('pe_properties')) || JSON.parse(JSON.stringify(DEFAULT_PROPERTIES));
+    if (!localStorage.getItem('pe_properties')) {
+      localStorage.setItem('pe_properties', JSON.stringify(propertiesData));
+    }
+
+    let savedIds = JSON.parse(localStorage.getItem('pe_saved')) || [];
+    let inquiriesInbox = JSON.parse(localStorage.getItem('pe_inquiries')) || [
+      {
+        id: 'INQ-401',
+        type: 'Viewing Request',
+        subject: 'PE-101 — The Sursock Sky Penthouse',
+        name: 'Walid Chamoun',
+        phone: '+961 71 890 210',
+        email: 'walid.c@example.com',
+        details: 'Interested in scheduling a private viewing this Thursday at 4 PM.',
+        date: 'Today, 11:20 AM'
+      }
+    ];
+
+    let filterState = {
+      status: 'all',
+      location: 'all',
+      category: 'all',
+      minPrice: '',
+      maxPrice: '',
+      bedrooms: 'any',
+      bathrooms: 'any',
+      minArea: '',
+      agentId: 'all',
+      sort: 'featured'
+    };
+
+    // =========================================================================
+    // 5. TRANSLATION, FORMATTING & NAVIGATION HELPERS
+    // =========================================================================
+    function t(key) {
+      return (I18N[currentLang] && I18N[currentLang][key]) || I18N.en[key] || key;
+    }
+
+    function formatCurrency(num) {
+      return '$' + Number(num || 0).toLocaleString('en-US');
+    }
+
+    function translateCategory(cat) {
+      const map = {
+        Apartments: t('type_apartments'),
+        Villas: t('type_villas'),
+        Penthouses: t('type_penthouses'),
+        Houses: t('type_houses'),
+        Commercial: t('type_commercial'),
+        Land: t('type_land')
+      };
+      return map[cat] || cat;
+    }
+
+    function applyStaticTranslations() {
+      const htmlEl = document.documentElement;
+      htmlEl.setAttribute('lang', currentLang);
+      htmlEl.setAttribute('dir', currentLang === 'ar' ? 'rtl' : 'ltr');
+
+      const langBtn = document.getElementById('langToggleBtn');
+      if (langBtn) langBtn.textContent = currentLang === 'en' ? 'العربية' : 'English';
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (I18N[currentLang][key]) {
+          el.textContent = I18N[currentLang][key];
+        }
+      });
+      updateSavedBadge();
+    }
+
+    function toggleLanguage() {
+      currentLang = currentLang === 'en' ? 'ar' : 'en';
+      localStorage.setItem('pe_lang', currentLang);
+      applyStaticTranslations();
+      renderView(currentView);
+    }
+
+    function updateSavedBadge() {
+      const badge = document.getElementById('savedCountBadge');
+      if (badge) badge.textContent = savedIds.length;
+    }
+
+    function toggleSaveProperty(id, event) {
+      if (event) event.stopPropagation();
+      if (savedIds.includes(id)) {
+        savedIds = savedIds.filter(x => x !== id);
+        showToast(currentLang === 'en' ? 'Removed from Saved' : 'تمت الإزالة', id);
+      } else {
+        savedIds.push(id);
+        showToast(currentLang === 'en' ? 'Saved to Shortlist' : 'تم الحفظ في المفضلة', id);
+      }
+      localStorage.setItem('pe_saved', JSON.stringify(savedIds));
+      updateSavedBadge();
+      renderView(currentView);
+    }
+
+    function navigateTo(view, opts = {}) {
+      currentView = view;
+      if (opts.propertyId) activePropertyId = opts.propertyId;
+      if (opts.resetFilters) {
+        filterState = { status: 'all', location: 'all', category: 'all', minPrice: '', maxPrice: '', bedrooms: 'any', bathrooms: 'any', minArea: '', agentId: 'all', sort: 'featured' };
+      }
+      if (opts.category) filterState.category = opts.category;
+      if (opts.agentId) filterState.agentId = opts.agentId;
+
+      document.querySelectorAll('.nav-link').forEach(btn => {
+        const match = btn.getAttribute('data-nav') === view;
+        btn.classList.toggle('text-forest', match);
+        btn.classList.toggle('font-semibold', match);
+        btn.classList.toggle('text-charcoal-soft', !match);
+      });
+
+      renderView(view);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobileMenuDrawer').classList.toggle('hidden');
+    }
+
+    function initRevealObserver() {
+      const obs = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            e.target.classList.add('is-visible');
+            obs.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      document.querySelectorAll('.reveal-item').forEach(el => obs.observe(el));
+    }
+
+    // =========================================================================
+    // 6. PROPERTY FILTERING ENGINE & SHARED PROPERTY CARD COMPONENT
+    // =========================================================================
+    function getFilteredProperties() {
+      let list = propertiesData.filter(p => {
+        if (filterState.status !== 'all' && p.status !== filterState.status) return false;
+        if (filterState.location !== 'all' && p.location !== filterState.location) return false;
+        if (filterState.category !== 'all' && p.category !== filterState.category) return false;
+        if (filterState.agentId !== 'all' && p.agentId !== filterState.agentId) return false;
+        if (filterState.minPrice !== '' && Number(p.price) < Number(filterState.minPrice)) return false;
+        if (filterState.maxPrice !== '' && Number(p.price) > Number(filterState.maxPrice)) return false;
+        if (filterState.bedrooms !== 'any' && Number(p.bedrooms) < Number(filterState.bedrooms)) return false;
+        if (filterState.bathrooms !== 'any' && Number(p.bathrooms) < Number(filterState.bathrooms)) return false;
+        if (filterState.minArea !== '' && Number(p.area) < Number(filterState.minArea)) return false;
+        return true;
+      });
+
+      if (filterState.sort === 'featured') {
+        list.sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
+      } else if (filterState.sort === 'price_asc') {
+        list.sort((a, b) => a.price - b.price);
+      } else if (filterState.sort === 'price_desc') {
+        list.sort((a, b) => b.price - a.price);
+      } else if (filterState.sort === 'area_desc') {
+        list.sort((a, b) => b.area - a.area);
+      }
+      return list;
+    }
+
+    function renderPropertyCardHTML(prop) {
+      const title = currentLang === 'en' ? prop.titleEn : prop.titleAr;
+      const isSaved = savedIds.includes(prop.id);
+      const statusBadge = prop.marketState === 'sold'
+        ? `<span class="bg-rose-700 text-white text-[11px] font-bold px-3 py-1 rounded-full tracking-wider uppercase">${t('status_sold')}</span>`
+        : prop.marketState === 'rented'
+          ? `<span class="bg-amber-700 text-white text-[11px] font-bold px-3 py-1 rounded-full tracking-wider uppercase">${t('status_rented')}</span>`
+          : `<span class="bg-forest text-white text-[11px] font-bold px-3 py-1 rounded-full tracking-wider uppercase">${prop.status === 'buy' ? t('status_buy') : t('status_rent')}</span>`;
+
+      const waText = encodeURIComponent(`Hello Aurelane Estates! I'm interested in [${prop.id}] ${prop.titleEn} in ${prop.location} (${formatCurrency(prop.price)}).`);
+
+      return `
+        <article onclick="navigateTo('detail', { propertyId: '${prop.id}' })"
+                 class="reveal-item bg-white border border-beige hover:border-forest/40 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between cursor-pointer group">
+          <div>
+            <!-- Main Photograph -->
+            <div class="relative h-64 overflow-hidden bg-beige-light">
+              <img src="${prop.images[0]}"
+                   onerror="this.src='https://placehold.co/800x600/EAE3D6/183A2B?text=Prime+Estates+Beirut'"
+                   alt="${title}"
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent"></div>
+
+              <!-- Top Badges -->
+              <div class="absolute top-3.5 start-3.5 flex flex-wrap gap-2">
+                ${statusBadge}
+                ${prop.featured ? `<span class="bg-white/95 text-charcoal text-[11px] font-bold px-3 py-1 rounded-full shadow-sm">★ ${t('featured_tag')}</span>` : ''}
+              </div>
+
+              <!-- Save Heart Button -->
+              <button onclick="toggleSaveProperty('${prop.id}', event)" aria-label="Save Property"
+                      class="absolute top-3.5 end-3.5 w-9 h-9 rounded-full bg-white/90 hover:bg-white flex items-center justify-center shadow-sm transition-transform hover:scale-110 ${isSaved ? 'text-rose-600' : 'text-charcoal'}">
+                ${isSaved ? '♥' : '♡'}
+              </button>
+
+              <!-- Price Tag -->
+              <div class="absolute bottom-3.5 start-3.5 bg-white/95 backdrop-blur-sm px-3.5 py-1.5 rounded-xl shadow">
+                <span class="font-display text-xl font-bold text-forest">${formatCurrency(prop.price)}</span>
+                <span class="text-xs text-charcoal-muted font-medium">${prop.priceUnit || ''}</span>
+              </div>
+            </div>
+
+            <!-- Card Body -->
+            <div class="p-5">
+              <div class="flex items-center justify-between text-xs text-charcoal-muted mb-1.5">
+                <span class="inline-flex items-center gap-1 font-medium text-forest">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/></svg>
+                  ${prop.location}
+                </span>
+                <span class="bg-beige-light px-2 py-0.5 rounded-md text-[11px] font-semibold">${translateCategory(prop.category)}</span>
+              </div>
+
+              <h3 class="font-display text-xl font-bold text-charcoal group-hover:text-forest transition-colors line-clamp-2 leading-snug">
+                ${title}
+              </h3>
+
+              <!-- Specs Row: Beds, Baths, Area m² -->
+              <div class="grid grid-cols-3 gap-2 mt-4 pt-4 border-t border-beige text-xs text-charcoal-soft">
+                <div class="flex items-center gap-1.5">
+                  <span class="font-bold text-charcoal">${prop.bedrooms}</span>
+                  <span>${t('beds_short')}</span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <span class="font-bold text-charcoal">${prop.bathrooms}</span>
+                  <span>${t('baths_short')}</span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <span class="font-bold text-charcoal">${prop.area}</span>
+                  <span>m²</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card Footer Actions -->
+          <div class="px-5 pb-5 flex items-center gap-2">
+            <button class="flex-1 py-2.5 rounded-xl bg-beige-light group-hover:bg-forest text-charcoal group-hover:text-white text-xs font-bold transition-colors">
+              ${t('view_details')}
+            </button>
+            <a href="https://wa.me/96170555123?text=${waText}" target="_blank" rel="noopener" onclick="event.stopPropagation()"
+               class="px-3.5 py-2.5 rounded-xl bg-emerald-50 hover:bg-emerald-600 text-emerald-800 hover:text-white border border-emerald-200 text-xs font-bold transition-colors">
+              WhatsApp
+            </a>
+          </div>
+        </article>
+      `;
+    }
+
+    // =========================================================================
+    // 7. VIEW RENDERERS (HOME, PROPERTIES, DETAIL, ABOUT, AGENTS, SELL, CONTACT, ADMIN)
+    // =========================================================================
+    function renderView(view) {
+      const main = document.getElementById('appMain');
+      switch (view) {
+        case 'home': main.innerHTML = getHomeHTML(); break;
+        case 'properties': main.innerHTML = getPropertiesHTML(); break;
+        case 'detail': main.innerHTML = getPropertyDetailHTML(); break;
+        case 'about': main.innerHTML = getAboutHTML(); break;
+        case 'agents': main.innerHTML = getAgentsHTML(); break;
+        case 'sell': main.innerHTML = getSellPropertyHTML(); break;
+        case 'contact': main.innerHTML = getContactHTML(); break;
+        case 'admin': main.innerHTML = getAdminHTML(); break;
+        default: main.innerHTML = getHomeHTML();
+      }
+      setTimeout(initRevealObserver, 30);
+    }
+
+    // -------------------- HOMEPAGE VIEW --------------------
+    function getHomeHTML() {
+      const featuredProps = propertiesData.filter(p => p.featured).slice(0, 6);
+      const uniqueLocations = [...new Set(propertiesData.map(p => p.location))];
+      const categories = ['Apartments', 'Villas', 'Penthouses', 'Houses', 'Commercial', 'Land'];
+      const catImages = {
+        Apartments: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80',
+        Villas: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=600&q=80',
+        Penthouses: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=600&q=80',
+        Houses: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=600&q=80',
+        Commercial: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&q=80',
+        Land: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=600&q=80'
+      };
+
+      return `
+        <div class="view-panel">
+          <!-- HERO SECTION -->
+          <section class="relative min-h-[84vh] flex items-center overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1920&q=85"
+                 alt="Aurelane Estates Luxury Beirut Residence"
+                 class="absolute inset-0 w-full h-full object-cover scale-105 brightness-[0.52]" />
+            <div class="absolute inset-0 bg-gradient-to-t from-charcoal/85 via-charcoal/40 to-black/30"></div>
+
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
+              <div class="max-w-3xl space-y-5 text-white">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-xs font-semibold tracking-[0.2em] uppercase">
+                  ${t('hero_eyebrow')}
+                </span>
+                <h1 class="font-display text-5xl sm:text-6xl lg:text-7xl font-bold leading-[1.08]">
+                  ${t('agency_name')}
+                  <span class="block text-beige text-3xl sm:text-4xl lg:text-5xl mt-2 font-normal italic">${t('hero_tagline')}</span>
+                </h1>
+                <p class="text-base sm:text-lg text-white/85 max-w-2xl leading-relaxed">
+                  ${t('hero_desc')}
+                </p>
+              </div>
+
+              <!-- QUICK SEARCH BAR -->
+              <form onsubmit="handleHeroSearch(event)" class="mt-10 bg-white/95 backdrop-blur-md rounded-2xl p-4 sm:p-5 shadow-2xl border border-beige max-w-5xl">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3.5 items-end">
+                  <div>
+                    <label class="block text-[11px] font-bold uppercase tracking-wider text-charcoal-muted mb-1.5">${t('search_status')}</label>
+                    <select id="heroStatus" class="w-full px-3.5 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm font-medium text-charcoal focus:border-forest focus:outline-none">
+                      <option value="all">${t('status_all')}</option>
+                      <option value="buy">${t('status_buy')}</option>
+                      <option value="rent">${t('status_rent')}</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label class="block text-[11px] font-bold uppercase tracking-wider text-charcoal-muted mb-1.5">${t('search_location')}</label>
+                    <select id="heroLocation" class="w-full px-3.5 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm font-medium text-charcoal focus:border-forest focus:outline-none">
+                      <option value="all">${t('all_locations')}</option>
+                      ${uniqueLocations.map(loc => `<option value="${loc}">${loc}</option>`).join('')}
+                    </select>
+                  </div>
+                  <div>
+                    <label class="block text-[11px] font-bold uppercase tracking-wider text-charcoal-muted mb-1.5">${t('search_type')}</label>
+                    <select id="heroCategory" class="w-full px-3.5 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm font-medium text-charcoal focus:border-forest focus:outline-none">
+                      <option value="all">${t('all_types')}</option>
+                      ${categories.map(c => `<option value="${c}">${translateCategory(c)}</option>`).join('')}
+                    </select>
+                  </div>
+                  <div>
+                    <label class="block text-[11px] font-bold uppercase tracking-wider text-charcoal-muted mb-1.5">${t('search_max_price')}</label>
+                    <select id="heroMaxPrice" class="w-full px-3.5 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm font-medium text-charcoal focus:border-forest focus:outline-none">
+                      <option value="">${t('any_price')}</option>
+                      <option value="10000">$10,000 (Rent)</option>
+                      <option value="600000">$600,000</option>
+                      <option value="1200000">$1,200,000</option>
+                      <option value="2000000">$2,000,000</option>
+                      <option value="3000000">$3,000,000+</option>
+                    </select>
+                  </div>
+                  <div>
+                    <button type="submit" class="btn-forest w-full py-3.5 px-5 rounded-xl text-sm font-bold shadow-md">
+                      ${t('search_btn')}
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </section>
+
+          <!-- FEATURED PROPERTIES -->
+          <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12 reveal-item">
+              <div>
+                <span class="text-xs uppercase tracking-[0.24em] text-forest font-bold">${t('featured_eyebrow')}</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-charcoal mt-2">${t('featured_title')}</h2>
+                <p class="text-charcoal-muted text-sm mt-2 max-w-2xl">${t('featured_sub')}</p>
+              </div>
+              <button onclick="navigateTo('properties', { resetFilters: true })" class="text-forest hover:underline text-sm font-bold self-start md:self-auto">
+                ${t('view_all_props')}
+              </button>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+              ${featuredProps.map(renderPropertyCardHTML).join('')}
+            </div>
+          </section>
+
+          <!-- BROWSE BY PROPERTY TYPE -->
+          <section class="bg-beige-light border-y border-beige py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div class="mb-12 reveal-item">
+                <span class="text-xs uppercase tracking-[0.24em] text-forest font-bold">${t('browse_type_eyebrow')}</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-charcoal mt-2">${t('browse_type_title')}</h2>
+              </div>
+
+              <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+                ${categories.map(cat => {
+                  const count = propertiesData.filter(p => p.category === cat).length;
+                  return `
+                    <div onclick="navigateTo('properties', { resetFilters: true, category: '${cat}' })"
+                         class="reveal-item relative h-56 rounded-2xl overflow-hidden cursor-pointer group border border-beige-dark shadow-sm">
+                      <img src="${catImages[cat]}" alt="${translateCategory(cat)}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                      <div class="absolute inset-0 bg-gradient-to-t from-charcoal/85 via-charcoal/25 to-transparent"></div>
+                      <div class="absolute bottom-4 start-4 end-4 text-white">
+                        <h3 class="font-display text-xl font-bold">${translateCategory(cat)}</h3>
+                        <p class="text-xs text-beige mt-0.5">${count} ${t('listings_count')}</p>
+                      </div>
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+          </section>
+
+          <!-- ABOUT OUR AGENCY & WHY CHOOSE US -->
+          <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 space-y-20">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal-item">
+              <div class="lg:col-span-6">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80"
+                     alt="Aurelane Estates Architectural Interior"
+                     class="rounded-3xl h-[420px] w-full object-cover shadow-lg border border-beige" />
+              </div>
+              <div class="lg:col-span-6 space-y-5">
+                <span class="text-xs uppercase tracking-[0.24em] text-forest font-bold">${t('about_eyebrow')}</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-charcoal leading-tight">${t('about_home_title')}</h2>
+                <p class="text-charcoal-soft leading-relaxed">${t('about_home_body')}</p>
+                <div class="grid grid-cols-3 gap-4 pt-2">
+                  <div class="bg-white border border-beige rounded-2xl p-4">
+                    <p class="font-display text-3xl font-bold text-forest">$320M+</p>
+                    <p class="text-xs text-charcoal-muted mt-1">${currentLang === 'en' ? 'Closed Portfolio' : 'حجم الصفقات'}</p>
+                  </div>
+                  <div class="bg-white border border-beige rounded-2xl p-4">
+                    <p class="font-display text-3xl font-bold text-forest">14+</p>
+                    <p class="text-xs text-charcoal-muted mt-1">${currentLang === 'en' ? 'Years in Beirut' : 'سنة في بيروت'}</p>
+                  </div>
+                  <div class="bg-white border border-beige rounded-2xl p-4">
+                    <p class="font-display text-3xl font-bold text-forest">100%</p>
+                    <p class="text-xs text-charcoal-muted mt-1">${currentLang === 'en' ? 'Verified Deeds' : 'سندات مدققة'}</p>
+                  </div>
+                </div>
+                <div class="pt-2">
+                  <button onclick="navigateTo('about')" class="btn-forest px-6 py-3 rounded-xl text-xs font-bold">
+                    ${currentLang === 'en' ? 'Learn More About Aurelane Estates →' : 'اكتشف المزيد عن أوريلين إستيتس ←'}
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Why Choose Us 4 Pillars -->
+            <div class="reveal-item bg-white border border-beige rounded-3xl p-8 sm:p-12 shadow-sm">
+              <div class="max-w-2xl mb-10">
+                <span class="text-xs uppercase tracking-[0.24em] text-forest font-bold">${t('why_eyebrow')}</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-charcoal mt-2">${t('why_title')}</h2>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                ${[
+                  { num: '01', title: t('why_1_t'), desc: t('why_1_d') },
+                  { num: '02', title: t('why_2_t'), desc: t('why_2_d') },
+                  { num: '03', title: t('why_3_t'), desc: t('why_3_d') },
+                  { num: '04', title: t('why_4_t'), desc: t('why_4_d') }
+                ].map(item => `
+                  <div class="space-y-3">
+                    <span class="inline-block font-display text-2xl font-bold text-forest bg-forest-tint px-3 py-1 rounded-xl">${item.num}</span>
+                    <h3 class="font-display text-xl font-bold text-charcoal">${item.title}</h3>
+                    <p class="text-sm text-charcoal-muted leading-relaxed">${item.desc}</p>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </section>
+
+          <!-- TESTIMONIALS -->
+          <section class="bg-beige-light border-t border-beige py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+              <div class="reveal-item">
+                <span class="text-xs uppercase tracking-[0.24em] text-forest font-bold">${t('reviews_eyebrow')}</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-charcoal mt-2 mb-10">${t('reviews_title')}</h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                  ${[
+                    {
+                      name: 'Dr. Fadi Abou-Jaoude',
+                      roleEn: 'Acquired Penthouse in Ashrafieh',
+                      roleAr: 'شراء بنتهاوس في الأشرفية',
+                      textEn: 'Aurelane Estates handled our Sursock acquisition with total transparency. Their legal due diligence gave our family complete peace of mind.',
+                      textAr: 'تعاملت أوريلين إستيتس مع صفقة شرائنا في سرسق بشفافية تامة. التدقيق القانوني للسند منح عائلتنا راحة بال كاملة.'
+                    },
+                    {
+                      name: 'Sara & Nabil Tabet',
+                      roleEn: 'Diaspora Investors • Dubai / Beirut',
+                      roleAr: 'مستثمرون مغتربون • دبي / بيروت',
+                      textEn: 'Living abroad, we needed an agency in Downtown Beirut we could trust implicitly. Nadia found us a high-yield apartment in Saifi within two weeks.',
+                      textAr: 'بصفتنا مقيمين في الخارج، كنا بحاجة لوكالة موثوقة في وسط بيروت. وجدت لنا نادية شقة استثمارية في الصيفي خلال أسبوعين.'
+                    },
+                    {
+                      name: 'Georges Bassil',
+                      roleEn: 'Commercial Tenant • Downtown Beirut',
+                      roleAr: 'مستأجر تجاري • وسط بيروت',
+                      textEn: 'Tariq secured our new corporate headquarters on Weygand Street smoothly and negotiated fair terms. Truly top-tier professionalism.',
+                      textAr: 'أمّن لنا طارق مقر شركتنا الجديد في شارع ويغان بسلاسة واحترافية عالية.'
+                    }
+                  ].map(rev => `
+                    <div class="bg-white border border-beige rounded-2xl p-6 flex flex-col justify-between shadow-sm">
+                      <div>
+                        <div class="text-forest text-sm tracking-widest mb-3">★★★★★</div>
+                        <p class="text-sm text-charcoal-soft leading-relaxed italic">"${currentLang === 'en' ? rev.textEn : rev.textAr}"</p>
+                      </div>
+                      <div class="mt-5 pt-4 border-t border-beige">
+                        <p class="font-bold text-charcoal text-sm">${rev.name}</p>
+                        <p class="text-xs text-forest mt-0.5">${currentLang === 'en' ? rev.roleEn : rev.roleAr}</p>
+                      </div>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+
+              <!-- Contact & Sell CTA Banner -->
+              <div class="reveal-item bg-forest text-white rounded-3xl p-8 sm:p-12 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+                <div class="max-w-2xl space-y-2">
+                  <h3 class="font-display text-3xl sm:text-4xl font-bold">${t('cta_banner_title')}</h3>
+                  <p class="text-white/80 text-sm sm:text-base">${t('cta_banner_sub')}</p>
+                </div>
+                <div class="flex flex-wrap gap-3 shrink-0">
+                  <button onclick="navigateTo('sell')" class="px-6 py-3.5 rounded-xl bg-beige text-forest hover:bg-white font-bold text-xs sm:text-sm transition-colors">
+                    ${t('cta_sell_btn')}
+                  </button>
+                  <button onclick="navigateTo('contact')" class="px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold text-xs sm:text-sm transition-colors">
+                    ${t('cta_contact_btn')}
+                  </button>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function handleHeroSearch(e) {
+      e.preventDefault();
+      filterState.status = document.getElementById('heroStatus').value;
+      filterState.location = document.getElementById('heroLocation').value;
+      filterState.category = document.getElementById('heroCategory').value;
+      filterState.maxPrice = document.getElementById('heroMaxPrice').value;
+      navigateTo('properties');
+    }
+
+    // -------------------- PROPERTIES LISTING VIEW --------------------
+    function getPropertiesHTML() {
+      const results = getFilteredProperties();
+      const uniqueLocations = [...new Set(propertiesData.map(p => p.location))];
+      const categories = ['Apartments', 'Villas', 'Penthouses', 'Houses', 'Commercial', 'Land'];
+
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+          <div class="mb-8">
+            <h1 class="font-display text-4xl sm:text-5xl font-bold text-charcoal">${t('props_title')}</h1>
+            <p class="text-charcoal-muted text-sm sm:text-base mt-2">${t('props_sub')}</p>
+          </div>
+
+          <!-- COMPREHENSIVE FILTER PANEL -->
+          <div class="bg-white border border-beige rounded-2xl p-5 sm:p-6 shadow-sm mb-8 space-y-4">
+            <div class="flex items-center justify-between border-b border-beige pb-3">
+              <h2 class="font-display text-xl font-bold text-charcoal">${t('filters_title')}</h2>
+              <button onclick="navigateTo('properties', { resetFilters: true })" class="text-xs text-forest font-bold hover:underline">
+                ${t('reset_filters')}
+              </button>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
+              <!-- Buy or Rent -->
+              <div>
+                <label class="block text-[11px] font-bold uppercase text-charcoal-muted mb-1">${t('search_status')}</label>
+                <select onchange="filterState.status=this.value; renderView('properties');" class="w-full px-3.5 py-2.5 rounded-xl bg-alabaster border border-beige-dark text-sm">
+                  <option value="all" ${filterState.status === 'all' ? 'selected' : ''}>${t('status_all')}</option>
+                  <option value="buy" ${filterState.status === 'buy' ? 'selected' : ''}>${t('status_buy')}</option>
+                  <option value="rent" ${filterState.status === 'rent' ? 'selected' : ''}>${t('status_rent')}</option>
+                </select>
+              </div>
+
+              <!-- Location -->
+              <div>
+                <label class="block text-[11px] font-bold uppercase text-charcoal-muted mb-1">${t('search_location')}</label>
+                <select onchange="filterState.location=this.value; renderView('properties');" class="w-full px-3.5 py-2.5 rounded-xl bg-alabaster border border-beige-dark text-sm">
+                  <option value="all" ${filterState.location === 'all' ? 'selected' : ''}>${t('all_locations')}</option>
+                  ${uniqueLocations.map(loc => `<option value="${loc}" ${filterState.location === loc ? 'selected' : ''}>${loc}</option>`).join('')}
+                </select>
+              </div>
+
+              <!-- Property Type -->
+              <div>
+                <label class="block text-[11px] font-bold uppercase text-charcoal-muted mb-1">${t('search_type')}</label>
+                <select onchange="filterState.category=this.value; renderView('properties');" class="w-full px-3.5 py-2.5 rounded-xl bg-alabaster border border-beige-dark text-sm">
+                  <option value="all" ${filterState.category === 'all' ? 'selected' : ''}>${t('all_types')}</option>
+                  ${categories.map(c => `<option value="${c}" ${filterState.category === c ? 'selected' : ''}>${translateCategory(c)}</option>`).join('')}
+                </select>
+              </div>
+
+              <!-- Min Area -->
+              <div>
+                <label class="block text-[11px] font-bold uppercase text-charcoal-muted mb-1">${t('min_area')}</label>
+                <input type="number" min="0" step="25" value="${filterState.minArea}" placeholder="e.g. 200"
+                       onchange="filterState.minArea=this.value; renderView('properties');"
+                       class="w-full px-3.5 py-2.5 rounded-xl bg-alabaster border border-beige-dark text-sm" />
+              </div>
+
+              <!-- Min Price -->
+              <div>
+                <label class="block text-[11px] font-bold uppercase text-charcoal-muted mb-1">${t('min_price')}</label>
+                <input type="number" min="0" step="500" value="${filterState.minPrice}" placeholder="0"
+                       onchange="filterState.minPrice=this.value; renderView('properties');"
+                       class="w-full px-3.5 py-2.5 rounded-xl bg-alabaster border border-beige-dark text-sm" />
+              </div>
+
+              <!-- Max Price -->
+              <div>
+                <label class="block text-[11px] font-bold uppercase text-charcoal-muted mb-1">${t('max_price')}</label>
+                <input type="number" min="0" step="500" value="${filterState.maxPrice}" placeholder="Any"
+                       onchange="filterState.maxPrice=this.value; renderView('properties');"
+                       class="w-full px-3.5 py-2.5 rounded-xl bg-alabaster border border-beige-dark text-sm" />
+              </div>
+
+              <!-- Bedrooms -->
+              <div>
+                <label class="block text-[11px] font-bold uppercase text-charcoal-muted mb-1">${t('bedrooms')}</label>
+                <select onchange="filterState.bedrooms=this.value; renderView('properties');" class="w-full px-3.5 py-2.5 rounded-xl bg-alabaster border border-beige-dark text-sm">
+                  <option value="any" ${filterState.bedrooms === 'any' ? 'selected' : ''}>${t('any_lbl')}</option>
+                  ${[1, 2, 3, 4, 5].map(n => `<option value="${n}" ${String(filterState.bedrooms) === String(n) ? 'selected' : ''}>${n}+ ${t('beds_short')}</option>`).join('')}
+                </select>
+              </div>
+
+              <!-- Bathrooms -->
+              <div>
+                <label class="block text-[11px] font-bold uppercase text-charcoal-muted mb-1">${t('bathrooms')}</label>
+                <select onchange="filterState.bathrooms=this.value; renderView('properties');" class="w-full px-3.5 py-2.5 rounded-xl bg-alabaster border border-beige-dark text-sm">
+                  <option value="any" ${filterState.bathrooms === 'any' ? 'selected' : ''}>${t('any_lbl')}</option>
+                  ${[1, 2, 3, 4].map(n => `<option value="${n}" ${String(filterState.bathrooms) === String(n) ? 'selected' : ''}>${n}+ ${t('baths_short')}</option>`).join('')}
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Results Count & Sort Bar -->
+          <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+            <p class="text-sm text-charcoal-soft">
+              ${t('showing_results')} <span class="font-bold text-forest">${results.length}</span> ${t('properties_word')}
+            </p>
+            <div class="flex items-center gap-2">
+              <span class="text-xs text-charcoal-muted">${t('sort_by')}:</span>
+              <select onchange="filterState.sort=this.value; renderView('properties');" class="px-3 py-2 rounded-xl bg-white border border-beige text-xs font-semibold">
+                <option value="featured" ${filterState.sort === 'featured' ? 'selected' : ''}>${t('sort_featured')}</option>
+                <option value="price_asc" ${filterState.sort === 'price_asc' ? 'selected' : ''}>${t('sort_price_asc')}</option>
+                <option value="price_desc" ${filterState.sort === 'price_desc' ? 'selected' : ''}>${t('sort_price_desc')}</option>
+                <option value="area_desc" ${filterState.sort === 'area_desc' ? 'selected' : ''}>${t('sort_area_desc')}</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Listings Grid -->
+          ${results.length === 0 ? `
+            <div class="bg-white border border-beige rounded-3xl p-12 text-center space-y-4">
+              <p class="font-display text-2xl font-bold text-charcoal">${currentLang === 'en' ? 'No properties match your exact filter criteria.' : 'لا توجد عقارات مطابقة لمعايير البحث الحالية.'}</p>
+              <button onclick="navigateTo('properties', { resetFilters: true })" class="btn-forest px-6 py-3 rounded-xl text-xs font-bold">${t('reset_filters')}</button>
+            </div>
+          ` : `
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+              ${results.map(renderPropertyCardHTML).join('')}
+            </div>
+          `}
+        </div>
+      `;
+    }
+
+    // -------------------- INDIVIDUAL PROPERTY DETAIL PAGE --------------------
+    function getPropertyDetailHTML() {
+      const prop = propertiesData.find(p => p.id === activePropertyId) || propertiesData[0];
+      const agent = AGENTS.find(a => a.id === prop.agentId) || AGENTS[0];
+      const title = currentLang === 'en' ? prop.titleEn : prop.titleAr;
+      const address = currentLang === 'en' ? prop.addressEn : prop.addressAr;
+      const desc = currentLang === 'en' ? prop.descEn : prop.descAr;
+      const features = currentLang === 'en' ? prop.featuresEn : (prop.featuresAr || prop.featuresEn);
+      const amenities = currentLang === 'en' ? prop.amenitiesEn : (prop.amenitiesAr || prop.amenitiesEn);
+
+      const similar = propertiesData.filter(p => p.id !== prop.id && (p.category === prop.category || p.location === prop.location)).slice(0, 3);
+      const waText = encodeURIComponent(`Hello Aurelane Estates! I am viewing [${prop.id}] "${prop.titleEn}" in ${prop.location} (${formatCurrency(prop.price)}). Could we arrange a viewing?`);
+
+      const bbox = prop.mapBbox || '35.5000,33.8935,35.5100,33.9005';
+      const marker = prop.mapMarker || '33.8969,35.5050';
+
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-12">
+          <!-- Back Breadcrumb -->
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <button onclick="navigateTo('properties')" class="text-sm font-semibold text-forest hover:underline">
+              ${t('back_to_props')}
+            </button>
+            <div class="flex items-center gap-2">
+              <span class="text-xs text-charcoal-muted">${t('ref_id')}: <strong class="text-charcoal">${prop.id}</strong></span>
+              <button onclick="toggleSaveProperty('${prop.id}')" class="px-3.5 py-1.5 rounded-xl bg-white border border-beige text-xs font-semibold hover:border-forest">
+                ${savedIds.includes(prop.id) ? '♥ Saved' : '♡ Save'}
+              </button>
+            </div>
+          </div>
+
+          <!-- 1. LARGE IMAGE GALLERY -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+            <div class="lg:col-span-8 relative h-[340px] sm:h-[480px] rounded-3xl overflow-hidden bg-beige-light border border-beige cursor-pointer"
+                 onclick="openLightbox(document.getElementById('detailMainImg').src)">
+              <img id="detailMainImg" src="${prop.images[0]}" alt="${title}" class="w-full h-full object-cover" />
+              <span class="absolute bottom-4 end-4 bg-black/70 text-white text-xs px-3 py-1.5 rounded-full backdrop-blur-sm">
+                🔍 ${currentLang === 'en' ? 'Click to Enlarge' : 'اضغط للتكبير'}
+              </span>
+            </div>
+            <div class="lg:col-span-4 grid grid-cols-3 lg:grid-cols-1 gap-3">
+              ${prop.images.map((img, i) => `
+                <button type="button" onclick="document.getElementById('detailMainImg').src='${img}'"
+                        class="h-24 sm:h-36 lg:h-[152px] rounded-2xl overflow-hidden border-2 border-transparent hover:border-forest focus:border-forest transition-all">
+                  <img src="${img}" alt="Gallery ${i + 1}" class="w-full h-full object-cover" />
+                </button>
+              `).join('')}
+            </div>
+          </div>
+
+          <!-- MAIN CONTENT + STICKY AGENT SIDEBAR -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+            <!-- LEFT 8 COLS -->
+            <div class="lg:col-span-8 space-y-10">
+              <!-- 2, 3, 4: Title, Full Address, Price -->
+              <div class="border-b border-beige pb-6 space-y-3">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="bg-forest text-white text-xs font-bold px-3 py-1 rounded-full uppercase">
+                    ${prop.marketState !== 'available' ? prop.marketState.toUpperCase() : (prop.status === 'buy' ? t('status_buy') : t('status_rent'))}
+                  </span>
+                  <span class="bg-beige-light text-charcoal text-xs font-semibold px-3 py-1 rounded-full">${translateCategory(prop.category)}</span>
+                </div>
+                <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-charcoal leading-tight">${title}</h1>
+                <p class="text-sm text-charcoal-muted flex items-center gap-1.5">
+                  <svg class="w-4 h-4 text-forest shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/></svg>
+                  <span>${address}</span>
+                </p>
+                <div class="pt-2">
+                  <span class="font-display text-4xl font-bold text-forest">${formatCurrency(prop.price)}</span>
+                  <span class="text-sm text-charcoal-muted font-medium">${prop.priceUnit || ''}</span>
+                </div>
+              </div>
+
+              <!-- 6 & 7: Bedrooms, Bathrooms, Total Area -->
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+                <div class="bg-white border border-beige rounded-2xl p-4">
+                  <span class="text-xs text-charcoal-muted block">${t('bedrooms')}</span>
+                  <span class="font-display text-2xl font-bold text-charcoal mt-1 block">${prop.bedrooms}</span>
+                </div>
+                <div class="bg-white border border-beige rounded-2xl p-4">
+                  <span class="text-xs text-charcoal-muted block">${t('bathrooms')}</span>
+                  <span class="font-display text-2xl font-bold text-charcoal mt-1 block">${prop.bathrooms}</span>
+                </div>
+                <div class="bg-white border border-beige rounded-2xl p-4">
+                  <span class="text-xs text-charcoal-muted block">${t('total_area')}</span>
+                  <span class="font-display text-2xl font-bold text-charcoal mt-1 block">${prop.area} m²</span>
+                </div>
+                <div class="bg-white border border-beige rounded-2xl p-4">
+                  <span class="text-xs text-charcoal-muted block">${t('prop_type_lbl')}</span>
+                  <span class="font-display text-xl font-bold text-forest mt-1 block">${translateCategory(prop.category)}</span>
+                </div>
+              </div>
+
+              <!-- 5: Property Description -->
+              <div class="space-y-3">
+                <h2 class="font-display text-2xl font-bold text-charcoal">${t('prop_desc_title')}</h2>
+                <p class="text-charcoal-soft leading-relaxed text-base">${desc}</p>
+              </div>
+
+              <!-- 8: Property Features -->
+              <div class="bg-white border border-beige rounded-2xl p-6 space-y-4">
+                <h2 class="font-display text-2xl font-bold text-charcoal">${t('prop_features_title')}</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  ${features.map(f => `
+                    <div class="flex items-center gap-2.5 text-sm text-charcoal-soft">
+                      <span class="w-5 h-5 rounded-full bg-forest-tint text-forest flex items-center justify-center text-xs font-bold shrink-0">✓</span>
+                      <span>${f}</span>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+
+              <!-- 9: Amenities -->
+              <div class="bg-white border border-beige rounded-2xl p-6 space-y-4">
+                <h2 class="font-display text-2xl font-bold text-charcoal">${t('prop_amenities_title')}</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  ${amenities.map(a => `
+                    <div class="flex items-center gap-2.5 text-sm text-charcoal-soft">
+                      <span class="w-2 h-2 rounded-full bg-forest shrink-0"></span>
+                      <span>${a}</span>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+
+              <!-- 10: Google / Embedded Location Map -->
+              <div class="space-y-3">
+                <h2 class="font-display text-2xl font-bold text-charcoal">${t('prop_map_title')} — ${prop.location}</h2>
+                <div class="h-72 rounded-2xl overflow-hidden border border-beige">
+                  <iframe
+                    title="${title} Map"
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=${encodeURIComponent(bbox)}&layer=mapnik&marker=${encodeURIComponent(marker)}"
+                    class="w-full h-full"
+                    loading="lazy">
+                  </iframe>
+                </div>
+              </div>
+            </div>
+
+            <!-- RIGHT 4 COLS: STICKY ADVISOR & 60-SECOND CONTACT CARD -->
+            <aside class="lg:col-span-4 lg:sticky lg:top-24 bg-white border border-beige rounded-3xl p-6 shadow-lg space-y-6">
+              <div class="flex items-center gap-4 border-b border-beige pb-5">
+                <img src="${agent.photo}" alt="${agent.nameEn}" class="w-16 h-16 rounded-full object-cover object-top border-2 border-forest" />
+                <div>
+                  <span class="text-[11px] uppercase tracking-wider text-forest font-bold">Dedicated Advisor</span>
+                  <h3 class="font-display text-xl font-bold text-charcoal">${currentLang === 'en' ? agent.nameEn : agent.nameAr}</h3>
+                  <p class="text-xs text-charcoal-muted">${currentLang === 'en' ? agent.roleEn : agent.roleAr}</p>
+                </div>
+              </div>
+
+              <div class="space-y-3">
+                <!-- 11: Contact Agent Button -->
+                <button onclick="openAgentModal('${prop.id}')" class="btn-forest w-full py-3.5 rounded-xl text-sm font-bold shadow-md">
+                  ${t('contact_agent_btn')}
+                </button>
+
+                <!-- 12: WhatsApp Inquiry Button -->
+                <a href="https://wa.me/96170555123?text=${waText}" target="_blank" rel="noopener"
+                   class="w-full py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold flex items-center justify-center gap-2 transition-colors">
+                  <span>${t('wa_inquiry_btn')}</span>
+                </a>
+
+                <a href="tel:+96170555123" dir="ltr"
+                   class="w-full py-3 rounded-xl bg-beige-light hover:bg-beige text-charcoal text-xs font-bold flex items-center justify-center transition-colors">
+                  📞 +961 70 555 123
+                </a>
+              </div>
+            </aside>
+          </div>
+
+          <!-- 13: SIMILAR PROPERTIES -->
+          ${similar.length > 0 ? `
+            <section class="pt-10 border-t border-beige space-y-6">
+              <h2 class="font-display text-3xl font-bold text-charcoal">${t('similar_props_title')}</h2>
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+                ${similar.map(renderPropertyCardHTML).join('')}
+              </div>
+            </section>
+          ` : ''}
+        </div>
+      `;
+    }
+
+    // -------------------- ABOUT US VIEW --------------------
+    function getAboutHTML() {
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-20">
+          <div class="max-w-3xl space-y-4">
+            <span class="text-xs uppercase tracking-[0.24em] text-forest font-bold">${t('about_eyebrow')}</span>
+            <h1 class="font-display text-4xl sm:text-5xl font-bold text-charcoal leading-tight">${t('about_page_title')}</h1>
+            <p class="text-charcoal-soft text-base sm:text-lg leading-relaxed">${t('about_home_body')}</p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-6 space-y-5">
+              <h2 class="font-display text-3xl font-bold text-charcoal">${t('mission_title')}</h2>
+              <p class="text-charcoal-soft leading-relaxed">${t('mission_body')}</p>
+              <div class="bg-beige-light border border-beige rounded-2xl p-6 space-y-2">
+                <h3 class="font-display text-xl font-bold text-forest">${t('values_title')}</h3>
+                <p class="text-sm text-charcoal-soft leading-relaxed">
+                  ${currentLang === 'en'
+                    ? 'Integrity in every valuation, rigor in title verification, architectural appreciation, and unwavering discretion for every buyer, seller, and investor.'
+                    : 'النزاهة في كل تقييم، الدقة في تدقيق السندات العقارية، التقدير المعماري، والخصوصية التامة لكل عميل ومستثمر.'}
+                </p>
+              </div>
+            </div>
+            <div class="lg:col-span-6">
+              <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80" alt="Downtown Beirut Architecture" class="rounded-3xl h-96 w-full object-cover border border-beige shadow-md" />
+            </div>
+          </div>
+
+          <!-- Team Preview -->
+          <div class="space-y-8">
+            <div class="flex items-end justify-between">
+              <div>
+                <span class="text-xs uppercase tracking-[0.24em] text-forest font-bold">${t('agents_eyebrow')}</span>
+                <h2 class="font-display text-3xl font-bold text-charcoal mt-1">${t('agents_title')}</h2>
+              </div>
+              <button onclick="navigateTo('agents')" class="text-sm font-bold text-forest hover:underline">View Full Profiles →</button>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              ${AGENTS.map(a => `
+                <div class="bg-white border border-beige rounded-2xl p-5 text-center space-y-3">
+                  <img src="${a.photo}" alt="${a.nameEn}" class="w-24 h-24 rounded-full object-cover object-top mx-auto border-2 border-forest" />
+                  <div>
+                    <h3 class="font-display text-xl font-bold text-charcoal">${currentLang === 'en' ? a.nameEn : a.nameAr}</h3>
+                    <p class="text-xs text-forest font-semibold">${currentLang === 'en' ? a.roleEn : a.roleAr}</p>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // -------------------- OUR AGENTS VIEW --------------------
+    function getAgentsHTML() {
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+          <div class="max-w-3xl mb-12">
+            <span class="text-xs uppercase tracking-[0.24em] text-forest font-bold">${t('agents_eyebrow')}</span>
+            <h1 class="font-display text-4xl sm:text-5xl font-bold text-charcoal mt-2">${t('agents_title')}</h1>
+            <p class="text-charcoal-muted text-base mt-2">${t('agents_sub')}</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            ${AGENTS.map(a => {
+              const langs = currentLang === 'en' ? a.languagesEn : a.languagesAr;
+              const specs = currentLang === 'en' ? a.specialtiesEn : a.specialtiesAr;
+              return `
+                <div class="reveal-item bg-white border border-beige rounded-3xl overflow-hidden flex flex-col sm:flex-row shadow-sm">
+                  <div class="sm:w-52 h-72 sm:h-auto shrink-0 relative">
+                    <img src="${a.photo}" alt="${a.nameEn}" class="w-full h-full object-cover object-top" />
+                    <span class="absolute top-3 start-3 bg-forest text-white text-xs font-bold px-3 py-1 rounded-full">
+                      ${a.exp} ${t('exp_years')}
+                    </span>
+                  </div>
+                  <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                    <div>
+                      <h2 class="font-display text-2xl font-bold text-charcoal">${currentLang === 'en' ? a.nameEn : a.nameAr}</h2>
+                      <p class="text-xs text-forest font-bold uppercase tracking-wider mt-0.5">${currentLang === 'en' ? a.roleEn : a.roleAr}</p>
+
+                      <div class="mt-4 space-y-2 text-xs">
+                        <p class="text-charcoal-muted"><strong class="text-charcoal">${t('languages_lbl')}:</strong> ${langs.join(' • ')}</p>
+                        <div>
+                          <strong class="text-charcoal block mb-1">${t('specialties_lbl')}:</strong>
+                          <div class="flex flex-wrap gap-1.5">
+                            ${specs.map(s => `<span class="bg-beige-light text-charcoal px-2.5 py-1 rounded-lg">${s}</span>`).join('')}
+                          </div>
+                        </div>
+                        <p class="text-charcoal-soft pt-1" dir="ltr">📞 ${a.phone} • ✉️ ${a.email}</p>
+                      </div>
+                    </div>
+
+                    <div class="flex gap-2 pt-2">
+                      <button onclick="navigateTo('properties', { resetFilters: true, agentId: '${a.id}' })" class="btn-forest flex-1 py-2.5 rounded-xl text-xs font-bold">
+                        ${t('view_agent_props')}
+                      </button>
+                      <a href="https://wa.me/96170555123?text=${encodeURIComponent('Hello ' + a.nameEn + ' at Aurelane Estates Beirut!')}" target="_blank" rel="noopener"
+                         class="px-4 py-2.5 rounded-xl bg-emerald-600 text-white text-xs font-bold">
+                        WhatsApp
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // -------------------- SELL YOUR PROPERTY VIEW --------------------
+    let sellUploadedPhotos = [];
+
+    function getSellPropertyHTML() {
+      return `
+        <div class="view-panel max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+          <div class="mb-10">
+            <span class="text-xs uppercase tracking-[0.24em] text-forest font-bold">${t('sell_eyebrow')}</span>
+            <h1 class="font-display text-4xl sm:text-5xl font-bold text-charcoal mt-2">${t('sell_title')}</h1>
+            <p class="text-charcoal-muted text-base mt-2">${t('sell_sub')}</p>
+          </div>
+
+          <form onsubmit="handleSellPropertySubmit(event)" class="bg-white border border-beige rounded-3xl p-6 sm:p-10 shadow-sm space-y-6">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-charcoal mb-1.5">${t('full_name_lbl')}</label>
+                <input type="text" id="sellName" required placeholder="e.g. Michel Karam" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-charcoal mb-1.5">${t('phone_lbl')}</label>
+                <input type="tel" id="sellPhone" required dir="ltr" placeholder="+961 70 555 123" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-charcoal mb-1.5">Email *</label>
+                <input type="email" id="sellEmail" required placeholder="owner@example.com" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-charcoal mb-1.5">${t('sell_prop_loc')}</label>
+                <input type="text" id="sellLocation" required placeholder="e.g. Ashrafieh, Beirut" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-charcoal mb-1.5">${t('sell_prop_type')}</label>
+                <select id="sellCategory" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm">
+                  <option value="Apartments">${translateCategory('Apartments')}</option>
+                  <option value="Villas">${translateCategory('Villas')}</option>
+                  <option value="Penthouses">${translateCategory('Penthouses')}</option>
+                  <option value="Houses">${translateCategory('Houses')}</option>
+                  <option value="Commercial">${translateCategory('Commercial')}</option>
+                  <option value="Land">${translateCategory('Land')}</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-charcoal mb-1.5">${t('sell_exp_price')}</label>
+                <input type="number" id="sellPrice" required min="100" placeholder="e.g. 650000" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm" />
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-charcoal mb-1.5">${t('sell_prop_desc')}</label>
+              <textarea id="sellDesc" rows="4" required placeholder="Area in m², floor, bedrooms, view, green deed status..." class="w-full px-4 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm"></textarea>
+            </div>
+
+            <!-- Interactive Multi-Photo Uploader -->
+            <div class="space-y-3">
+              <label class="block text-xs font-bold text-charcoal">${t('sell_photos_lbl')}</label>
+              <div class="border-2 border-dashed border-beige-dark rounded-2xl p-6 text-center bg-alabaster">
+                <input type="file" id="sellPhotoInput" accept="image/*" multiple onchange="handleSellFileUpload(event)" class="hidden" />
+                <button type="button" onclick="document.getElementById('sellPhotoInput').click()" class="px-5 py-2.5 rounded-xl bg-white border border-beige-dark text-xs font-bold text-forest hover:bg-forest-tint">
+                  + Upload Property Photographs
+                </button>
+                <p class="text-[11px] text-charcoal-muted mt-2">JPG, PNG or WEBP supported • Instant preview below</p>
+              </div>
+              <div id="sellPhotoPreviewGrid" class="grid grid-cols-3 sm:grid-cols-5 gap-3">
+                ${sellUploadedPhotos.map((src, idx) => `
+                  <div class="relative h-20 rounded-xl overflow-hidden border border-beige">
+                    <img src="${src}" class="w-full h-full object-cover" />
+                    <button type="button" onclick="sellUploadedPhotos.splice(${idx},1); renderView('sell');" class="absolute top-1 end-1 bg-black/70 text-white text-[10px] w-5 h-5 rounded-full">✕</button>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+
+            <button type="submit" class="btn-forest w-full py-4 rounded-xl text-sm font-bold shadow-lg">
+              ${t('sell_submit_btn')}
+            </button>
+          </form>
+        </div>
+      `;
+    }
+
+    function handleSellFileUpload(e) {
+      const files = Array.from(e.target.files || []);
+      files.forEach(file => {
+        const reader = new FileReader();
+        reader.onload = (ev) => {
+          sellUploadedPhotos.push(ev.target.result);
+          renderView('sell');
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    function handleSellPropertySubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('sellName').value.trim();
+      const phone = document.getElementById('sellPhone').value.trim();
+      const email = document.getElementById('sellEmail').value.trim();
+      const loc = document.getElementById('sellLocation').value.trim();
+      const cat = document.getElementById('sellCategory').value;
+      const price = document.getElementById('sellPrice').value;
+      const desc = document.getElementById('sellDesc').value.trim();
+
+      const item = {
+        id: 'SUB-' + Math.floor(100 + Math.random() * 900),
+        type: 'Owner Property Submission',
+        subject: `${cat} in ${loc} (${formatCurrency(price)})`,
+        name,
+        phone,
+        email,
+        details: desc,
+        photosCount: sellUploadedPhotos.length,
+        date: 'Just now'
+      };
+      inquiriesInbox.unshift(item);
+      localStorage.setItem('pe_inquiries', JSON.stringify(inquiriesInbox));
+
+      // Also prepare mailto dispatch to agency email info@aurelaneestates.example
+      const mailSub = encodeURIComponent(`Owner Property Submission: ${cat} in ${loc}`);
+      const mailBody = encodeURIComponent(`Owner: ${name}\nPhone: ${phone}\nEmail: ${email}\nLocation: ${loc}\nType: ${cat}\nExpected Price: $${price}\nDescription: ${desc}`);
+      window.open(`mailto:info@aurelaneestates.example?subject=${mailSub}&body=${mailBody}`, '_blank');
+
+      sellUploadedPhotos = [];
+      e.target.reset();
+      showToast('Submitted to Aurelane Estates', 'Dispatched to info@aurelaneestates.example & logged in Admin Inbox.');
+    }
+
+    // -------------------- CONTACT US VIEW --------------------
+    function getContactHTML() {
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+          <div class="max-w-3xl mb-12">
+            <span class="text-xs uppercase tracking-[0.24em] text-forest font-bold">${t('contact_eyebrow')}</span>
+            <h1 class="font-display text-4xl sm:text-5xl font-bold text-charcoal mt-2">${t('contact_title')}</h1>
+            <p class="text-charcoal-muted text-base mt-2">${t('contact_sub')}</p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-5 space-y-6">
+              <div class="bg-white border border-beige rounded-3xl p-6 space-y-5 shadow-sm">
+                <div>
+                  <span class="text-xs font-bold uppercase tracking-wider text-forest">Phone & WhatsApp</span>
+                  <div class="mt-2 space-y-2.5">
+                    <a href="tel:+96170555123" dir="ltr" class="block text-2xl font-bold text-charcoal hover:text-forest">+961 70 555 123</a>
+                    <a href="https://wa.me/96170555123" target="_blank" rel="noopener" class="block text-center py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold">
+                      Chat on WhatsApp
+                    </a>
+                  </div>
+                </div>
+                <div class="border-t border-beige pt-4 text-sm space-y-1">
+                  <p><strong class="text-charcoal">Email:</strong> <a href="mailto:info@aurelaneestates.example" class="text-forest hover:underline">info@aurelaneestates.example</a></p>
+                  <p><strong class="text-charcoal">Address:</strong> Downtown Beirut, Lebanon</p>
+                  <p><strong class="text-charcoal">Social:</strong> <a href="https://instagram.com/aurelaneestates" target="_blank" rel="noopener" class="text-forest hover:underline">@aurelaneestates</a> • <a href="https://facebook.com/aurelaneestates" target="_blank" rel="noopener" class="text-forest hover:underline">Facebook</a></p>
+                </div>
+                <div class="border-t border-beige pt-4 text-xs space-y-1.5">
+                  <p class="font-bold text-charcoal uppercase tracking-wider">${t('hours_title')}</p>
+                  <p class="flex justify-between"><span>${t('mon_fri')}</span><span class="font-semibold">9 AM – 6 PM</span></p>
+                  <p class="flex justify-between"><span>${t('saturday')}</span><span class="font-semibold">9 AM – 2 PM</span></p>
+                  <p class="flex justify-between"><span>${t('sunday')}</span><span class="text-rose-700 font-semibold">${t('closed_lbl')}</span></p>
+                </div>
+              </div>
+
+              <div class="h-64 rounded-3xl overflow-hidden border border-beige">
+                <iframe
+                  title="Aurelane Estates Downtown Beirut Map"
+                  src="https://www.openstreetmap.org/export/embed.html?bbox=35.5000%2C33.8935%2C35.5100%2C33.9005&layer=mapnik&marker=33.8969%2C35.5050"
+                  class="w-full h-full"
+                  loading="lazy">
+                </iframe>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 bg-white border border-beige rounded-3xl p-8 shadow-sm">
+              <h2 class="font-display text-2xl font-bold text-charcoal mb-6">${t('send_inquiry_btn')}</h2>
+              <form onsubmit="handleGeneralContact(event)" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-bold text-charcoal mb-1">${t('full_name_lbl')}</label>
+                    <input type="text" id="cntName" required class="w-full px-4 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold text-charcoal mb-1">${t('phone_lbl')}</label>
+                    <input type="tel" id="cntPhone" required dir="ltr" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm" />
+                  </div>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-charcoal mb-1">Email *</label>
+                  <input type="email" id="cntEmail" required class="w-full px-4 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-charcoal mb-1">${t('message_lbl')}</label>
+                  <textarea id="cntMsg" rows="5" required class="w-full px-4 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm"></textarea>
+                </div>
+                <button type="submit" class="btn-forest px-8 py-4 rounded-xl text-sm font-bold shadow-md">${t('send_inquiry_btn')}</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function handleGeneralContact(e) {
+      e.preventDefault();
+      inquiriesInbox.unshift({
+        id: 'MSG-' + Math.floor(100 + Math.random() * 900),
+        type: 'General Contact',
+        subject: 'Downtown Beirut Office Inquiry',
+        name: document.getElementById('cntName').value.trim(),
+        phone: document.getElementById('cntPhone').value.trim(),
+        email: document.getElementById('cntEmail').value.trim(),
+        details: document.getElementById('cntMsg').value.trim(),
+        date: 'Just now'
+      });
+      localStorage.setItem('pe_inquiries', JSON.stringify(inquiriesInbox));
+      e.target.reset();
+      showToast('Message Received', 'Our Downtown Beirut team will contact you shortly.');
+    }
+
+    // =========================================================================
+    // 8. FULL INTERACTIVE OWNER ADMIN DASHBOARD
+    // =========================================================================
+    let adminTab = 'listings'; // 'listings' | 'form' | 'inbox'
+    let adminFormPhotos = [];
+
+    function getAdminHTML() {
+      const editingProp = adminEditingId ? propertiesData.find(p => p.id === adminEditingId) : null;
+      if (editingProp && adminFormPhotos.length === 0) {
+        adminFormPhotos = [...editingProp.images];
+      }
+
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-8">
+          <!-- Admin Header -->
+          <div class="bg-forest text-white rounded-3xl p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div>
+              <span class="text-xs uppercase tracking-[0.24em] text-beige font-bold">Owner Property Management Console</span>
+              <h1 class="font-display text-3xl sm:text-4xl font-bold mt-1">Aurelane Estates Admin Dashboard</h1>
+              <p class="text-xs sm:text-sm text-white/80 mt-1">Add, edit, delete, reprice, feature, or mark properties as Sold / Rented—changes reflect live across the site.</p>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <button onclick="adminEditingId=null; adminFormPhotos=[]; adminTab='form'; renderView('admin');"
+                      class="px-4 py-2.5 rounded-xl bg-beige text-forest hover:bg-white text-xs font-bold">
+                + Add New Property
+              </button>
+              <button onclick="resetDemoPortfolio()" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-semibold">
+                Reset Demo Data
+              </button>
+            </div>
+          </div>
+
+          <!-- Admin Sub-Navigation Tabs -->
+          <div class="flex flex-wrap gap-2 border-b border-beige pb-4">
+            <button onclick="adminTab='listings'; renderView('admin');" class="px-5 py-2.5 rounded-xl text-xs font-bold ${adminTab === 'listings' ? 'btn-forest' : 'bg-white border border-beige text-charcoal'}">
+              All Properties (${propertiesData.length})
+            </button>
+            <button onclick="adminEditingId=null; adminFormPhotos=[]; adminTab='form'; renderView('admin');" class="px-5 py-2.5 rounded-xl text-xs font-bold ${adminTab === 'form' ? 'btn-forest' : 'bg-white border border-beige text-charcoal'}">
+              ${editingProp ? 'Editing: ' + editingProp.id : '+ Add / Upload Property'}
+            </button>
+            <button onclick="adminTab='inbox'; renderView('admin');" class="px-5 py-2.5 rounded-xl text-xs font-bold ${adminTab === 'inbox' ? 'btn-forest' : 'bg-white border border-beige text-charcoal'}">
+              Client & Owner Submissions (${inquiriesInbox.length})
+            </button>
+          </div>
+
+          <!-- TAB 1: MANAGE EXISTING LISTINGS -->
+          ${adminTab === 'listings' ? `
+            <div class="bg-white border border-beige rounded-3xl overflow-hidden shadow-sm">
+              <div class="overflow-x-auto">
+                <table class="w-full text-start border-collapse text-sm">
+                  <thead>
+                    <tr class="bg-beige-light border-b border-beige text-xs uppercase text-charcoal-muted">
+                      <th class="py-3.5 px-4 text-start">Property</th>
+                      <th class="py-3.5 px-4 text-start">Location & Type</th>
+                      <th class="py-3.5 px-4 text-start">Price ($)</th>
+                      <th class="py-3.5 px-4 text-start">Status</th>
+                      <th class="py-3.5 px-4 text-center">Featured</th>
+                      <th class="py-3.5 px-4 text-end">Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-beige">
+                    ${propertiesData.map((p, idx) => `
+                      <tr class="hover:bg-alabaster">
+                        <td class="py-3.5 px-4">
+                          <div class="flex items-center gap-3">
+                            <img src="${p.images[0]}" class="w-14 h-12 rounded-xl object-cover shrink-0 border border-beige" />
+                            <div>
+                              <span class="text-[11px] font-mono font-bold text-forest">${p.id}</span>
+                              <p class="font-bold text-charcoal line-clamp-1 max-w-xs">${p.titleEn}</p>
+                            </div>
+                          </div>
+                        </td>
+                        <td class="py-3.5 px-4 text-xs">
+                          <p class="font-semibold text-charcoal">${p.location}</p>
+                          <p class="text-charcoal-muted">${p.category} • ${p.status.toUpperCase()}</p>
+                        </td>
+                        <td class="py-3.5 px-4">
+                          <input type="number" value="${p.price}" min="1"
+                                 onchange="adminQuickPrice(${idx}, Number(this.value))"
+                                 class="w-28 px-2.5 py-1.5 rounded-lg bg-alabaster border border-beige-dark text-xs font-bold text-forest" />
+                        </td>
+                        <td class="py-3.5 px-4">
+                          <select onchange="adminQuickState(${idx}, this.value)" class="px-2.5 py-1.5 rounded-lg bg-alabaster border border-beige-dark text-xs font-semibold">
+                            <option value="available" ${p.marketState === 'available' ? 'selected' : ''}>Available</option>
+                            <option value="sold" ${p.marketState === 'sold' ? 'selected' : ''}>Sold</option>
+                            <option value="rented" ${p.marketState === 'rented' ? 'selected' : ''}>Rented</option>
+                          </select>
+                        </td>
+                        <td class="py-3.5 px-4 text-center">
+                          <button onclick="adminToggleFeatured(${idx})" class="text-lg ${p.featured ? 'text-amber-500' : 'text-stone-300'}" title="Toggle Featured">
+                            ★
+                          </button>
+                        </td>
+                        <td class="py-3.5 px-4 text-end space-x-2">
+                          <button onclick="startEditProperty('${p.id}')" class="px-3 py-1.5 rounded-lg bg-forest-tint text-forest text-xs font-bold hover:bg-forest hover:text-white transition-colors">
+                            Edit
+                          </button>
+                          <button onclick="adminDeleteProperty('${p.id}')" class="px-3 py-1.5 rounded-lg bg-rose-50 text-rose-700 text-xs font-bold hover:bg-rose-600 hover:text-white transition-colors">
+                            Delete
+                          </button>
+                        </td>
+                      </tr>
+                    `).join('')}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          ` : ''}
+
+          <!-- TAB 2: ADD OR EDIT PROPERTY FORM -->
+          ${adminTab === 'form' ? `
+            <form onsubmit="saveAdminProperty(event)" class="bg-white border border-beige rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
+              <h2 class="font-display text-2xl font-bold text-charcoal">
+                ${editingProp ? 'Edit Property: ' + editingProp.titleEn : 'Create New Property Listing'}
+              </h2>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold mb-1">Property Title (English) *</label>
+                  <input type="text" id="admTitleEn" required value="${editingProp ? editingProp.titleEn : ''}" placeholder="e.g. Panoramic Sea-View Apartment in Ain El Mreisseh" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold mb-1">Property Title (Arabic) *</label>
+                  <input type="text" id="admTitleAr" required dir="rtl" value="${editingProp ? editingProp.titleAr : ''}" placeholder="مثال: شقة فاخرة بإطلالة بحرية في عين المريسة" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-4 gap-4">
+                <div>
+                  <label class="block text-xs font-bold mb-1">Purpose *</label>
+                  <select id="admStatus" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm">
+                    <option value="buy" ${editingProp && editingProp.status === 'buy' ? 'selected' : ''}>For Sale (Buy)</option>
+                    <option value="rent" ${editingProp && editingProp.status === 'rent' ? 'selected' : ''}>For Rent</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold mb-1">Category *</label>
+                  <select id="admCategory" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm">
+                    ${['Apartments', 'Villas', 'Penthouses', 'Houses', 'Commercial', 'Land'].map(c => `
+                      <option value="${c}" ${editingProp && editingProp.category === c ? 'selected' : ''}>${c}</option>
+                    `).join('')}
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold mb-1">Neighborhood / Location *</label>
+                  <input type="text" id="admLocation" required value="${editingProp ? editingProp.location : 'Downtown Beirut'}" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold mb-1">Price ($) *</label>
+                  <input type="number" id="admPrice" required min="1" value="${editingProp ? editingProp.price : ''}" placeholder="750000" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+                <div>
+                  <label class="block text-xs font-bold mb-1">Bedrooms</label>
+                  <input type="number" id="admBeds" min="0" value="${editingProp ? editingProp.bedrooms : 3}" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold mb-1">Bathrooms</label>
+                  <input type="number" id="admBaths" min="0" value="${editingProp ? editingProp.bathrooms : 3}" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold mb-1">Area (m²) *</label>
+                  <input type="number" id="admArea" required min="10" value="${editingProp ? editingProp.area : 240}" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold mb-1">Assigned Advisor</label>
+                  <select id="admAgent" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm">
+                    ${AGENTS.map(a => `<option value="${a.id}" ${editingProp && editingProp.agentId === a.id ? 'selected' : ''}>${a.nameEn}</option>`).join('')}
+                  </select>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold mb-1">Description (English) *</label>
+                  <textarea id="admDescEn" rows="3" required class="w-full px-4 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm">${editingProp ? editingProp.descEn : ''}</textarea>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold mb-1">Description (Arabic) *</label>
+                  <textarea id="admDescAr" rows="3" required dir="rtl" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-beige-dark text-sm">${editingProp ? editingProp.descAr : ''}</textarea>
+                </div>
+              </div>
+
+              <!-- Photo Upload or Image URL -->
+              <div class="space-y-3">
+                <label class="block text-xs font-bold">Property Photographs (Upload Files or Paste Image URL)</label>
+                <div class="flex flex-wrap gap-3">
+                  <input type="file" id="admPhotoFile" accept="image/*" multiple onchange="handleAdminPhotoUpload(event)" class="hidden" />
+                  <button type="button" onclick="document.getElementById('admPhotoFile').click()" class="px-4 py-2.5 rounded-xl bg-forest-tint text-forest text-xs font-bold">
+                    + Upload Photos from Device
+                  </button>
+                  <input type="url" id="admPhotoUrlInput" placeholder="https://images.unsplash.com/..." class="flex-1 min-w-[220px] px-3.5 py-2 rounded-xl bg-alabaster border border-beige-dark text-xs" />
+                  <button type="button" onclick="addAdminPhotoUrl()" class="px-4 py-2 rounded-xl bg-beige-light text-charcoal text-xs font-bold">Add URL</button>
+                </div>
+                <div class="grid grid-cols-3 sm:grid-cols-6 gap-3">
+                  ${adminFormPhotos.map((src, i) => `
+                    <div class="relative h-20 rounded-xl overflow-hidden border border-beige">
+                      <img src="${src}" class="w-full h-full object-cover" />
+                      <button type="button" onclick="adminFormPhotos.splice(${i},1); renderView('admin');" class="absolute top-1 end-1 bg-black/75 text-white text-[10px] w-5 h-5 rounded-full">✕</button>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+
+              <div class="flex items-center gap-6">
+                <label class="inline-flex items-center gap-2 text-sm font-semibold cursor-pointer">
+                  <input type="checkbox" id="admFeatured" ${editingProp && editingProp.featured ? 'checked' : ''} class="w-4 h-4 accent-forest" />
+                  <span>Feature on Homepage</span>
+                </label>
+              </div>
+
+              <div class="flex gap-3 pt-2">
+                <button type="submit" class="btn-forest px-8 py-3.5 rounded-xl text-sm font-bold">
+                  ${editingProp ? 'Save Changes' : 'Publish Property'}
+                </button>
+                <button type="button" onclick="adminEditingId=null; adminFormPhotos=[]; adminTab='listings'; renderView('admin');" class="px-6 py-3.5 rounded-xl bg-beige-light text-xs font-bold">
+                  Cancel
+                </button>
+              </div>
+            </form>
+          ` : ''}
+
+          <!-- TAB 3: CLIENT & OWNER SUBMISSIONS INBOX -->
+          ${adminTab === 'inbox' ? `
+            <div class="space-y-4">
+              ${inquiriesInbox.map(item => `
+                <div class="bg-white border border-beige rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                  <div>
+                    <div class="flex items-center gap-2">
+                      <span class="bg-forest-tint text-forest text-[11px] font-bold px-2.5 py-0.5 rounded-full">${item.type}</span>
+                      <span class="text-xs text-charcoal-muted">${item.date}</span>
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-charcoal mt-1">${item.subject}</h3>
+                    <p class="text-xs text-charcoal-soft mt-1"><strong>${item.name}</strong> • ${item.phone} • ${item.email}</p>
+                    <p class="text-sm text-charcoal-muted mt-2">${item.details}</p>
+                  </div>
+                  <a href="https://wa.me/${item.phone.replace(/[^0-9]/g, '')}" target="_blank" rel="noopener" class="px-4 py-2.5 rounded-xl bg-emerald-600 text-white text-xs font-bold shrink-0 text-center">
+                    Reply on WhatsApp
+                  </a>
+                </div>
+              `).join('')}
+            </div>
+          ` : ''}
+        </div>
+      `;
+    }
+
+    function adminQuickPrice(idx, val) {
+      if (val > 0) {
+        propertiesData[idx].price = val;
+        localStorage.setItem('pe_properties', JSON.stringify(propertiesData));
+        showToast('Price Updated', `${propertiesData[idx].id} updated to ${formatCurrency(val)}`);
+      }
+    }
+
+    function adminQuickState(idx, state) {
+      propertiesData[idx].marketState = state;
+      localStorage.setItem('pe_properties', JSON.stringify(propertiesData));
+      showToast('Status Updated', `${propertiesData[idx].id} marked as ${state.toUpperCase()}`);
+    }
+
+    function adminToggleFeatured(idx) {
+      propertiesData[idx].featured = !propertiesData[idx].featured;
+      localStorage.setItem('pe_properties', JSON.stringify(propertiesData));
+      renderView('admin');
+      showToast('Featured Updated', `${propertiesData[idx].id} featured status changed.`);
+    }
+
+    function adminDeleteProperty(id) {
+      propertiesData = propertiesData.filter(p => p.id !== id);
+      localStorage.setItem('pe_properties', JSON.stringify(propertiesData));
+      renderView('admin');
+      showToast('Property Deleted', `Listing ${id} removed from portfolio.`);
+    }
+
+    function startEditProperty(id) {
+      adminEditingId = id;
+      const p = propertiesData.find(x => x.id === id);
+      adminFormPhotos = p ? [...p.images] : [];
+      adminTab = 'form';
+      renderView('admin');
+    }
+
+    function handleAdminPhotoUpload(e) {
+      const files = Array.from(e.target.files || []);
+      files.forEach(f => {
+        const r = new FileReader();
+        r.onload = (ev) => {
+          adminFormPhotos.push(ev.target.result);
+          renderView('admin');
+        };
+        r.readAsDataURL(f);
+      });
+    }
+
+    function addAdminPhotoUrl() {
+      const inp = document.getElementById('admPhotoUrlInput');
+      if (inp && inp.value.trim()) {
+        adminFormPhotos.push(inp.value.trim());
+        inp.value = '';
+        renderView('admin');
+      }
+    }
+
+    function saveAdminProperty(e) {
+      e.preventDefault();
+      const status = document.getElementById('admStatus').value;
+      const photos = adminFormPhotos.length > 0
+        ? [...adminFormPhotos]
+        : ['https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=85'];
+
+      const payload = {
+        id: adminEditingId || ('PE-' + Math.floor(200 + Math.random() * 799)),
+        status,
+        marketState: adminEditingId ? (propertiesData.find(p => p.id === adminEditingId)?.marketState || 'available') : 'available',
+        featured: document.getElementById('admFeatured').checked,
+        category: document.getElementById('admCategory').value,
+        location: document.getElementById('admLocation').value.trim(),
+        addressEn: `${document.getElementById('admLocation').value.trim()}, Lebanon`,
+        addressAr: `${document.getElementById('admLocation').value.trim()}، لبنان`,
+        titleEn: document.getElementById('admTitleEn').value.trim(),
+        titleAr: document.getElementById('admTitleAr').value.trim(),
+        price: Number(document.getElementById('admPrice').value),
+        priceUnit: status === 'rent' ? '/ month' : '',
+        bedrooms: Number(document.getElementById('admBeds').value),
+        bathrooms: Number(document.getElementById('admBaths').value),
+        area: Number(document.getElementById('admArea').value),
+        agentId: document.getElementById('admAgent').value,
+        mapBbox: '35.5000,33.8935,35.5100,33.9005',
+        mapMarker: '33.8969,35.5050',
+        descEn: document.getElementById('admDescEn').value.trim(),
+        descAr: document.getElementById('admDescAr').value.trim(),
+        featuresEn: ['Green Deed Title Verified', 'Solar & Backup Power', 'Underground Parking', 'Modern Architectural Finishes'],
+        featuresAr: ['سند ملكية أخضر مدقق', 'طاقة شمسية ومولد كهرباء', 'موقف سيارات سفلي', 'تشطيبات معمارية حديثة'],
+        amenitiesEn: ['24/7 Security & Concierge', 'High-Speed Elevators'],
+        amenitiesAr: ['أمن وكونسيرج 24/7', 'مصاعد سريعة'],
+        images: photos
+      };
+
+      if (adminEditingId) {
+        const idx = propertiesData.findIndex(p => p.id === adminEditingId);
+        if (idx > -1) propertiesData[idx] = payload;
+      } else {
+        propertiesData.unshift(payload);
+      }
+
+      localStorage.setItem('pe_properties', JSON.stringify(propertiesData));
+      adminEditingId = null;
+      adminFormPhotos = [];
+      adminTab = 'listings';
+      renderView('admin');
+      showToast('Listing Published', `${payload.id} is now live across the website.`);
+    }
+
+    function resetDemoPortfolio() {
+      propertiesData = JSON.parse(JSON.stringify(DEFAULT_PROPERTIES));
+      localStorage.setItem('pe_properties', JSON.stringify(propertiesData));
+      renderView('admin');
+      showToast('Demo Reset', 'Original curated Beirut portfolio restored.');
+    }
+
+    // =========================================================================
+    // 9. MODALS & TOAST HANDLERS
+    // =========================================================================
+    function showToast(title, msg) {
+      const b = document.getElementById('toastBanner');
+      document.getElementById('toastTitle').textContent = title;
+      document.getElementById('toastMsg').textContent = msg;
+      b.classList.remove('opacity-0', 'translate-y-[-12px]', 'pointer-events-none');
+      clearTimeout(window._peToast);
+      window._peToast = setTimeout(() => {
+        b.classList.add('opacity-0', 'translate-y-[-12px]', 'pointer-events-none');
+      }, 4000);
+    }
+
+    function openSavedModal() {
+      const c = document.getElementById('savedListContainer');
+      const items = propertiesData.filter(p => savedIds.includes(p.id));
+      if (items.length === 0) {
+        c.innerHTML = `<p class="text-sm text-charcoal-muted py-6 text-center">No saved properties yet.</p>`;
+      } else {
+        c.innerHTML = items.map(p => `
+          <div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-alabaster border border-beige">
+            <div class="flex items-center gap-3 cursor-pointer" onclick="closeSavedModal(); navigateTo('detail', { propertyId: '${p.id}' });">
+              <img src="${p.images[0]}" class="w-16 h-14 rounded-lg object-cover" />
+              <div>
+                <p class="font-bold text-sm text-charcoal">${currentLang === 'en' ? p.titleEn : p.titleAr}</p>
+                <p class="text-xs text-forest font-bold">${formatCurrency(p.price)} • ${p.location}</p>
+              </div>
+            </div>
+            <button onclick="toggleSaveProperty('${p.id}'); openSavedModal();" class="text-xs text-rose-600 font-semibold">Remove</button>
+          </div>
+        `).join('');
+      }
+      document.getElementById('savedModal').classList.remove('hidden');
+    }
+
+    function closeSavedModal() {
+      document.getElementById('savedModal').classList.add('hidden');
+    }
+
+    function openAgentModal(propId) {
+      const prop = propertiesData.find(p => p.id === propId) || propertiesData[0];
+      document.getElementById('modalPropertyId').value = prop.id;
+      document.getElementById('modalPropertyTitle').textContent = currentLang === 'en' ? prop.titleEn : prop.titleAr;
+      document.getElementById('inqMessage').value = `Hello, I would like to schedule a private viewing for [${prop.id}] ${prop.titleEn}.`;
+      document.getElementById('agentInquiryModal').classList.remove('hidden');
+    }
+
+    function closeAgentModal() {
+      document.getElementById('agentInquiryModal').classList.add('hidden');
+    }
+
+    function submitPropertyInquiry(e) {
+      e.preventDefault();
+      const propId = document.getElementById('modalPropertyId').value;
+      const prop = propertiesData.find(p => p.id === propId);
+      inquiriesInbox.unshift({
+        id: 'VIEW-' + Math.floor(100 + Math.random() * 900),
+        type: 'Property Viewing Request',
+        subject: `${propId} — ${prop ? prop.titleEn : ''}`,
+        name: document.getElementById('inqName').value.trim(),
+        phone: document.getElementById('inqPhone').value.trim(),
+        email: document.getElementById('inqEmail').value.trim(),
+        details: document.getElementById('inqMessage').value.trim(),
+        date: 'Just now'
+      });
+      localStorage.setItem('pe_inquiries', JSON.stringify(inquiriesInbox));
+      closeAgentModal();
+      showToast('Inquiry Sent', 'Your dedicated Aurelane Estates advisor has received your viewing request.');
+    }
+
+    function openLightbox(src) {
+      document.getElementById('lightboxImg').src = src;
+      document.getElementById('lightboxModal').classList.remove('hidden');
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightboxModal').classList.add('hidden');
+    }
+
+    // =========================================================================
+    // 10. INITIALIZE ON WINDOW LOAD
+    // =========================================================================
+    window.addEventListener('DOMContentLoaded', () => {
+      applyStaticTranslations();
+      renderView('home');
+    });
+  </script>
+
+<!-- SiteUp Digital watermark -->
+<div aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2147483646;background-image:url(&quot;data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='360' height='240'><text x='50%' y='50%' text-anchor='middle' dominant-baseline='middle' transform='rotate(-24 180 120)' font-family='Arial,Helvetica,sans-serif' font-size='22' font-weight='700' letter-spacing='3' fill='%23808080' fill-opacity='0.16'>SiteUp Digital</text></svg>&quot;);background-repeat:repeat;"></div>
+<div aria-hidden="true" style="position:fixed;left:12px;bottom:12px;pointer-events:none;z-index:2147483647;padding:6px 12px;border-radius:999px;background:rgba(17,17,17,.72);color:#fff;font:600 11px/1 Arial,Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase;">Template by SiteUp Digital</div>
+</body>
+</html>

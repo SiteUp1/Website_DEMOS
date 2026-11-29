@@ -1,0 +1,2383 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Meta Tags -->
+  <title>Orova Studio | Wear Your Own Story. — Contemporary Fashion in Mar Mikhael, Beirut</title>
+  <meta name="title" content="Orova Studio | Wear Your Own Story. — Contemporary Fashion in Mar Mikhael, Beirut" />
+  <meta name="description" content="Orova Studio is a contemporary minimalist fashion house in Mar Mikhael, Beirut, Lebanon. Shop women's and men's essentials, tailored outerwear, footwear, and accessories." />
+  <meta name="keywords" content="Orova Studio, Beirut fashion store, Mar Mikhael clothing, minimalist fashion Lebanon, linen shirt, tailored blazer, oversized tee, أوروفا ستوديو مار مخايل بيروت" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#141312" />
+
+  <!-- Open Graph Meta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Orova Studio | Wear Your Own Story." />
+  <meta property="og:description" content="Minimalist modern everyday wardrobe crafted in Mar Mikhael, Beirut. Explore new arrivals, collections, and timeless silhouettes." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1600&q=85" />
+
+  <!-- JSON-LD Structured Data (ClothingStore) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ClothingStore",
+    "name": "Orova Studio",
+    "alternateName": "أوروفا ستوديو",
+    "description": "Wear Your Own Story. Minimal, modern, premium casual clothing, shoes, and accessories in Mar Mikhael, Beirut, Lebanon.",
+    "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1600&q=85",
+    "telephone": "+961-70-432-891",
+    "email": "hello@orova.example",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Armenia Street, Mar Mikhael",
+      "addressLocality": "Beirut",
+      "addressCountry": "LB"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "10:00",
+        "closes": "20:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "12:00",
+        "closes": "18:00"
+      }
+    ],
+    "sameAs": [
+      "https://instagram.com/orovastudio"
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans (EN) + Amiri & Cairo (AR) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#F7F4EF',
+            ivory: '#FCFBF8',
+            oat: '#EAE3D9',
+            stone: '#D6CEC2',
+            charcoal: '#141312',
+            ink: '#262422',
+            umber: {
+              DEFAULT: '#7D6352',
+              dark: '#5E493C',
+              light: '#9E8473'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #F7F4EF;
+      color: #141312;
+      overflow-x: hidden;
+    }
+
+    html[lang="en"] body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+    html[lang="en"] .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    html[lang="ar"] body {
+      font-family: 'Cairo', system-ui, sans-serif;
+    }
+    html[lang="ar"] .font-editorial {
+      font-family: 'Amiri', Georgia, serif;
+    }
+
+    /* Editorial Campaign Hero Slow Ken Burns Motion */
+    @keyframes heroKenBurns {
+      0% { transform: scale(1.02); }
+      50% { transform: scale(1.08); }
+      100% { transform: scale(1.02); }
+    }
+    .animate-ken-burns {
+      animation: heroKenBurns 24s ease-in-out infinite;
+    }
+
+    /* Smooth View Entrance */
+    .view-panel {
+      animation: editorialFade 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes editorialFade {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Scroll Reveal */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-item.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Product Card Image Crossfade */
+    .product-card:hover .img-secondary {
+      opacity: 1;
+      transform: scale(1.03);
+    }
+    .product-card:hover .img-primary {
+      opacity: 0;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F7F4EF;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #B8ABA0;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #7D6352;
+    }
+  </style>
+</head>
+<body class="bg-cream text-charcoal antialiased selection:bg-charcoal selection:text-ivory">
+
+  <!-- TOP EDITORIAL ANNOUNCEMENT BAR (EDITABLE IN ADMIN) -->
+  <div class="bg-charcoal text-ivory text-[11px] sm:text-xs tracking-wide border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex items-center justify-between gap-3">
+      <div class="hidden md:flex items-center gap-2 text-ivory/75">
+        <span data-i18n="top_loc">Mar Mikhael, Beirut</span>
+        <span>•</span>
+        <span data-i18n="top_hours">Mon–Sat 10 AM – 8 PM</span>
+      </div>
+
+      <p id="topAnnouncementText" class="text-center font-medium tracking-wider mx-auto truncate">
+        Complimentary Beirut Delivery on Orders Over $120 • Use Code OROVA10 for 10% Off
+      </p>
+
+      <div class="flex items-center gap-2.5 shrink-0">
+        <!-- Owner Admin Studio Trigger -->
+        <button onclick="navigateTo('admin')" class="px-2.5 py-1 rounded-full bg-white/10 hover:bg-umber text-ivory text-[10px] font-semibold uppercase tracking-wider transition-colors">
+          <span data-i18n="nav_admin">Studio Admin</span>
+        </button>
+
+        <!-- EN / AR RTL Switcher -->
+        <div class="inline-flex items-center rounded-full bg-white/10 p-0.5" role="group" aria-label="Language Switcher">
+          <button onclick="setLanguage('en')" data-lang-btn="en" class="lang-btn px-2 py-0.5 rounded-full text-[10px] font-bold bg-ivory text-charcoal transition-all">EN</button>
+          <button onclick="setLanguage('ar')" data-lang-btn="ar" class="lang-btn px-2 py-0.5 rounded-full text-[10px] font-semibold text-ivory/80 hover:text-ivory transition-all">العربية</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY MINIMALIST HEADER -->
+  <header class="sticky top-0 z-40 bg-ivory/95 backdrop-blur-md border-b border-stone/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Mobile Menu Button + Search Trigger -->
+        <div class="flex items-center gap-2 lg:hidden">
+          <button onclick="toggleMobileMenu()" aria-label="Open Navigation" class="p-2.5 rounded-xl hover:bg-oat text-charcoal transition-colors">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M4 7h16M4 12h16M4 17h12"/></svg>
+          </button>
+          <button onclick="openSearchBar()" aria-label="Search Catalog" class="p-2.5 rounded-xl hover:bg-oat text-charcoal transition-colors">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/></svg>
+          </button>
+        </div>
+
+        <!-- Desktop Left Navigation -->
+        <nav class="hidden lg:flex items-center gap-7 text-xs uppercase tracking-[0.18em] font-semibold">
+          <button onclick="navigateTo('home')" data-nav="home" class="nav-btn text-charcoal border-b border-charcoal pb-1 transition-colors" data-i18n="nav_home">Home</button>
+          <button onclick="navigateTo('shop')" data-nav="shop" class="nav-btn text-charcoal/65 hover:text-charcoal pb-1 transition-colors" data-i18n="nav_shop">Shop</button>
+          <button onclick="navigateTo('shop', { category: 'New Arrivals' })" class="text-charcoal/65 hover:text-charcoal pb-1 transition-colors" data-i18n="nav_new">New Arrivals</button>
+          <button onclick="navigateTo('about')" data-nav="about" class="nav-btn text-charcoal/65 hover:text-charcoal pb-1 transition-colors" data-i18n="nav_about">About</button>
+          <button onclick="navigateTo('contact')" data-nav="contact" class="nav-btn text-charcoal/65 hover:text-charcoal pb-1 transition-colors" data-i18n="nav_contact">Contact</button>
+        </nav>
+
+        <!-- Center Store Wordmark -->
+        <a href="#home" onclick="navigateTo('home'); return false;" class="text-center group">
+          <span class="font-editorial text-3xl sm:text-4xl font-semibold tracking-[0.18em] uppercase text-charcoal block leading-none" data-i18n="brand_name">OROVA STUDIO</span>
+          <span class="text-[9px] uppercase tracking-[0.32em] text-umber font-semibold mt-1 block" data-i18n="tagline_short">BEIRUT</span>
+        </a>
+
+        <!-- Right Utility Actions: Search, Wishlist, Shopping Bag -->
+        <div class="flex items-center gap-1.5 sm:gap-3">
+          <button onclick="openSearchBar()" aria-label="Search Products" class="hidden lg:inline-flex items-center gap-2 px-3 py-2 rounded-full hover:bg-oat text-xs text-charcoal/80 hover:text-charcoal transition-colors">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/></svg>
+            <span data-i18n="search_label">Search</span>
+          </button>
+
+          <button onclick="openWishlistDrawer()" aria-label="Wishlist" class="relative p-2.5 rounded-full hover:bg-oat text-charcoal transition-colors">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+            <span id="wishlistCountBadge" class="absolute -top-0.5 -end-0.5 w-4 h-4 rounded-full bg-umber text-ivory text-[10px] font-bold flex items-center justify-center">0</span>
+          </button>
+
+          <button onclick="openCartDrawer()" aria-label="Shopping Bag" class="relative inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-charcoal hover:bg-umber text-ivory text-xs font-semibold tracking-wider transition-colors">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+            <span class="hidden sm:inline" data-i18n="bag_label">Bag</span>
+            <span id="cartCountBadge" class="px-1.5 py-0.2 rounded-full bg-ivory text-charcoal text-[10px] font-bold">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Expandable Instant Search Overlay -->
+    <div id="globalSearchOverlay" class="hidden bg-ivory border-t border-stone/60 px-4 py-4">
+      <div class="max-w-3xl mx-auto flex items-center gap-3">
+        <svg class="w-5 h-5 text-umber shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/></svg>
+        <input type="text" id="globalSearchInput" oninput="handleGlobalSearch(this.value)" placeholder="Search linen shirts, oversized tees, blazers, totes..."
+               class="w-full bg-transparent text-sm text-charcoal placeholder-charcoal/45 focus:outline-none" />
+        <button onclick="closeSearchBar()" class="text-xs font-semibold uppercase tracking-wider text-charcoal/60 hover:text-charcoal px-2 py-1">ESC</button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-ivory border-t border-stone/60 px-4 pt-3 pb-6 space-y-1.5">
+      <button onclick="navigateTo('home'); toggleMobileMenu();" class="block w-full text-start px-4 py-3 rounded-xl bg-oat font-semibold text-charcoal" data-i18n="nav_home">Home</button>
+      <button onclick="navigateTo('shop'); toggleMobileMenu();" class="block w-full text-start px-4 py-3 rounded-xl text-charcoal/80 hover:bg-oat" data-i18n="nav_shop">Shop All</button>
+      <button onclick="navigateTo('shop', { category: 'Women' }); toggleMobileMenu();" class="block w-full text-start px-4 py-3 rounded-xl text-charcoal/80 hover:bg-oat" data-i18n="cat_women">Women</button>
+      <button onclick="navigateTo('shop', { category: 'Men' }); toggleMobileMenu();" class="block w-full text-start px-4 py-3 rounded-xl text-charcoal/80 hover:bg-oat" data-i18n="cat_men">Men</button>
+      <button onclick="navigateTo('about'); toggleMobileMenu();" class="block w-full text-start px-4 py-3 rounded-xl text-charcoal/80 hover:bg-oat" data-i18n="nav_about">About Us</button>
+      <button onclick="navigateTo('contact'); toggleMobileMenu();" class="block w-full text-start px-4 py-3 rounded-xl text-charcoal/80 hover:bg-oat" data-i18n="nav_contact">Contact Us</button>
+      <button onclick="navigateTo('admin'); toggleMobileMenu();" class="block w-full text-start px-4 py-3 rounded-xl bg-charcoal text-ivory font-semibold" data-i18n="nav_admin">Studio Admin</button>
+    </div>
+  </header>
+
+  <!-- MAIN DYNAMIC VIEW CONTAINER -->
+  <main id="appRoot" class="min-h-[75vh]"></main>
+
+  <!-- FLOATING WHATSAPP STYLIST BUTTON -->
+  <div class="fixed bottom-5 end-5 z-40">
+    <a href="https://wa.me/96170432891?text=Hello%20Orova%20Studio!%20I%20would%20love%20sizing%20or%20order%20assistance." target="_blank" rel="noopener" aria-label="WhatsApp Orova Studio"
+       class="flex items-center gap-2 px-4 py-3 rounded-full bg-charcoal hover:bg-umber text-ivory shadow-xl border border-white/15 transition-all hover:-translate-y-0.5">
+      <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+      <span class="text-xs font-semibold tracking-wider hidden sm:inline">WhatsApp</span>
+    </a>
+  </div>
+
+  <!-- EDITORIAL FOOTER -->
+  <footer class="bg-charcoal text-ivory/85 border-t border-white/10 mt-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+        <div class="space-y-4">
+          <span class="font-editorial text-3xl tracking-[0.18em] uppercase text-ivory block" data-i18n="brand_name">OROVA STUDIO</span>
+          <p class="text-xs uppercase tracking-[0.25em] text-umber-light font-semibold" data-i18n="tagline">Wear Your Own Story.</p>
+          <p class="text-sm text-ivory/65 leading-relaxed" data-i18n="footer_desc">
+            Thoughtfully designed modern wardrobe pieces crafted for effortless everyday wear. Flagship atelier in Mar Mikhael, Beirut.
+          </p>
+          <div class="flex items-center gap-3 pt-2">
+            <a href="https://instagram.com/orovastudio" target="_blank" rel="noopener" aria-label="Instagram" class="w-9 h-9 rounded-full border border-white/20 hover:bg-ivory hover:text-charcoal flex items-center justify-center transition-colors">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="https://wa.me/96170432891" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-9 h-9 rounded-full border border-white/20 hover:bg-ivory hover:text-charcoal flex items-center justify-center transition-colors">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-ivory mb-4" data-i18n="footer_col1">Collections</h4>
+          <ul class="space-y-2.5 text-sm text-ivory/65">
+            <li><button onclick="navigateTo('shop', { category: 'Women' })" class="hover:text-ivory transition-colors" data-i18n="cat_women">Women</button></li>
+            <li><button onclick="navigateTo('shop', { category: 'Men' })" class="hover:text-ivory transition-colors" data-i18n="cat_men">Men</button></li>
+            <li><button onclick="navigateTo('shop', { category: 'New Arrivals' })" class="hover:text-ivory transition-colors" data-i18n="nav_new">New Arrivals</button></li>
+            <li><button onclick="navigateTo('shop', { category: 'Accessories' })" class="hover:text-ivory transition-colors" data-i18n="cat_acc">Accessories</button></li>
+            <li><button onclick="navigateTo('shop', { category: 'Sale' })" class="hover:text-ivory transition-colors" data-i18n="cat_sale">Archive Sale</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-ivory mb-4" data-i18n="footer_col2">Studio & Hours</h4>
+          <ul class="space-y-2.5 text-sm text-ivory/65">
+            <li>Mar Mikhael, Beirut, Lebanon</li>
+            <li>Mon–Sat: 10 AM – 8 PM</li>
+            <li>Sunday: 12 PM – 6 PM</li>
+            <li><a href="tel:+96170432891" dir="ltr" class="text-ivory hover:underline">+961 70 432 891</a></li>
+            <li><a href="mailto:hello@orova.example" class="hover:text-ivory">hello@orova.example</a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-ivory" data-i18n="footer_col3">Client Care</h4>
+          <ul class="space-y-2.5 text-sm text-ivory/65">
+            <li><button onclick="openSizeGuideModal()" class="hover:text-ivory transition-colors" data-i18n="size_guide">Size & Fit Guide</button></li>
+            <li><button onclick="navigateTo('about')" class="hover:text-ivory transition-colors" data-i18n="nav_about">About Orova Studio</button></li>
+            <li><button onclick="navigateTo('contact')" class="hover:text-ivory transition-colors" data-i18n="nav_contact">Contact & Visit</button></li>
+            <li><button onclick="navigateTo('admin')" class="text-umber-light hover:underline font-medium" data-i18n="nav_admin">Studio Admin</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-white/10 mt-12 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ivory/50">
+        <p>© 2026 Orova Studio Beirut. <span data-i18n="rights">All rights reserved.</span></p>
+        <p class="uppercase tracking-[0.22em]" data-i18n="tagline">Wear Your Own Story.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SLIDE-OVER SHOPPING BAG DRAWER -->
+  <div id="cartDrawerBackdrop" class="fixed inset-0 z-50 hidden bg-charcoal/50 backdrop-blur-xs transition-opacity" onclick="closeCartDrawer()">
+    <aside id="cartDrawerPanel" class="fixed top-0 end-0 h-full w-full max-w-md bg-ivory text-charcoal shadow-2xl flex flex-col justify-between overflow-hidden" onclick="event.stopPropagation()">
+      <div class="p-6 border-b border-stone/60 flex items-center justify-between">
+        <div>
+          <h2 class="font-editorial text-2xl font-semibold tracking-wide text-charcoal" data-i18n="bag_title">Shopping Bag</h2>
+          <p id="cartDrawerSubtitle" class="text-xs text-umber mt-0.5">0 items</p>
+        </div>
+        <button onclick="closeCartDrawer()" aria-label="Close Bag" class="w-9 h-9 rounded-full hover:bg-oat flex items-center justify-center text-charcoal">✕</button>
+      </div>
+
+      <div id="cartItemsContainer" class="flex-1 overflow-y-auto p-6 space-y-5"></div>
+
+      <div class="p-6 bg-cream border-t border-stone/60 space-y-4">
+        <!-- Promo Code Input -->
+        <div class="flex gap-2">
+          <input type="text" id="cartPromoInput" placeholder="Discount code (e.g. OROVA10)" class="flex-1 px-3.5 py-2.5 rounded-xl bg-ivory border border-stone text-xs uppercase tracking-wider focus:outline-none focus:border-charcoal" />
+          <button onclick="applyPromoCode()" class="px-4 py-2.5 rounded-xl bg-oat hover:bg-stone text-charcoal text-xs font-bold uppercase tracking-wider transition-colors">
+            <span data-i18n="apply_btn">Apply</span>
+          </button>
+        </div>
+        <div id="cartSummaryTotals" class="space-y-1.5 text-sm"></div>
+        <button onclick="closeCartDrawer(); navigateTo('checkout')" class="w-full py-3.5 rounded-full bg-charcoal hover:bg-umber text-ivory text-xs font-bold uppercase tracking-[0.2em] transition-colors">
+          <span data-i18n="checkout_btn">Proceed to Checkout</span>
+        </button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- SLIDE-OVER WISHLIST DRAWER -->
+  <div id="wishlistDrawerBackdrop" class="fixed inset-0 z-50 hidden bg-charcoal/50 backdrop-blur-xs" onclick="closeWishlistDrawer()">
+    <aside class="fixed top-0 end-0 h-full w-full max-w-md bg-ivory text-charcoal shadow-2xl flex flex-col justify-between overflow-hidden" onclick="event.stopPropagation()">
+      <div class="p-6 border-b border-stone/60 flex items-center justify-between">
+        <div>
+          <h2 class="font-editorial text-2xl font-semibold tracking-wide text-charcoal" data-i18n="wishlist_title">Saved Wishlist</h2>
+          <p id="wishlistDrawerSubtitle" class="text-xs text-umber mt-0.5">0 saved pieces</p>
+        </div>
+        <button onclick="closeWishlistDrawer()" aria-label="Close Wishlist" class="w-9 h-9 rounded-full hover:bg-oat flex items-center justify-center text-charcoal">✕</button>
+      </div>
+      <div id="wishlistItemsContainer" class="flex-1 overflow-y-auto p-6 space-y-4"></div>
+    </aside>
+  </div>
+
+  <!-- QUICK VIEW MODAL -->
+  <div id="quickViewModal" class="fixed inset-0 z-50 hidden bg-charcoal/65 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto" onclick="closeQuickView()">
+    <div id="quickViewContent" class="bg-ivory border border-stone rounded-3xl max-w-3xl w-full my-8 overflow-hidden shadow-2xl" onclick="event.stopPropagation()"></div>
+  </div>
+
+  <!-- SIZE GUIDE MODAL -->
+  <div id="sizeGuideModal" class="fixed inset-0 z-50 hidden bg-charcoal/65 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto" onclick="closeSizeGuideModal()">
+    <div class="bg-ivory border border-stone rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl space-y-5" onclick="event.stopPropagation()">
+      <div class="flex items-center justify-between border-b border-stone/60 pb-4">
+        <div>
+          <span class="text-[11px] uppercase tracking-[0.2em] text-umber font-semibold">Orova Studio Fit Standard</span>
+          <h3 class="font-editorial text-3xl font-semibold text-charcoal mt-0.5" data-i18n="size_guide">Size & Fit Guide</h3>
+        </div>
+        <button onclick="closeSizeGuideModal()" class="w-9 h-9 rounded-full hover:bg-oat flex items-center justify-center">✕</button>
+      </div>
+      <p class="text-xs text-charcoal/70 leading-relaxed">
+        Our silhouettes are tailored for an effortless, modern drape. Choose your usual size for our intended relaxed fit, or size down one size for a closer tailored silhouette.
+      </p>
+      <div class="overflow-x-auto">
+        <table class="w-full text-xs text-start border-collapse">
+          <thead>
+            <tr class="bg-oat text-charcoal font-bold uppercase tracking-wider">
+              <th class="p-3 text-start">Size</th>
+              <th class="p-3 text-start">Chest (cm)</th>
+              <th class="p-3 text-start">Waist (cm)</th>
+              <th class="p-3 text-start">Hip (cm)</th>
+              <th class="p-3 text-start">EU / IT</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-stone/50">
+            <tr><td class="p-3 font-bold">XS</td><td class="p-3">84 – 88</td><td class="p-3">66 – 70</td><td class="p-3">90 – 94</td><td class="p-3">34 / 44</td></tr>
+            <tr><td class="p-3 font-bold">S</td><td class="p-3">89 – 93</td><td class="p-3">71 – 75</td><td class="p-3">95 – 99</td><td class="p-3">36 / 46</td></tr>
+            <tr><td class="p-3 font-bold">M</td><td class="p-3">94 – 99</td><td class="p-3">76 – 81</td><td class="p-3">100 – 105</td><td class="p-3">38 / 48</td></tr>
+            <tr><td class="p-3 font-bold">L</td><td class="p-3">100 – 106</td><td class="p-3">82 – 88</td><td class="p-3">106 – 112</td><td class="p-3">40 / 50</td></tr>
+            <tr><td class="p-3 font-bold">XL</td><td class="p-3">107 – 113</td><td class="p-3">89 – 95</td><td class="p-3">113 – 119</td><td class="p-3">42 / 52</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUBTLE EDITORIAL TOAST NOTIFICATION -->
+  <div id="toastBox" class="fixed top-24 end-5 z-50 max-w-sm w-full pointer-events-none opacity-0 translate-y-[-10px] transition-all duration-300">
+    <div class="bg-charcoal text-ivory border border-white/15 rounded-2xl p-4 shadow-2xl flex items-start gap-3">
+      <span class="w-6 h-6 rounded-full bg-umber text-ivory text-xs flex items-center justify-center shrink-0 mt-0.5">✓</span>
+      <div>
+        <p id="toastTitle" class="text-xs font-bold uppercase tracking-wider text-ivory"></p>
+        <p id="toastMsg" class="text-xs text-ivory/75 mt-0.5"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- COMPLETE APPLICATION LOGIC -->
+  <script>
+    // =========================================================================
+    // 1. BILINGUAL DICTIONARY (ENGLISH LTR & ARABIC RTL)
+    // =========================================================================
+    const I18N = {
+      en: {
+        brand_name: "OROVA STUDIO",
+        tagline: "Wear Your Own Story.",
+        tagline_short: "BEIRUT",
+        top_loc: "Mar Mikhael, Beirut",
+        top_hours: "Mon–Sat 10 AM – 8 PM",
+        nav_admin: "Studio Admin",
+        nav_home: "Home",
+        nav_shop: "Shop",
+        nav_new: "New Arrivals",
+        nav_about: "About Us",
+        nav_contact: "Contact",
+        search_label: "Search",
+        bag_label: "Bag",
+        shop_now: "Shop Now",
+        explore_collections: "Explore Collections",
+        new_arrivals_eyebrow: "CURATED EDIT",
+        new_arrivals_title: "New Arrivals",
+        best_sellers_eyebrow: "STUDIO SIGNATURES",
+        best_sellers_title: "Best Sellers",
+        view_all_shop: "View All Pieces →",
+        collections_eyebrow: "WARDROBE ARCHITECTURE",
+        collections_title: "Shop by Collection",
+        cat_women: "Women",
+        cat_men: "Men",
+        cat_acc: "Accessories",
+        cat_sale: "Sale",
+        quick_view: "Quick View",
+        add_to_bag: "Add to Bag",
+        in_stock: "In Stock",
+        out_of_stock: "Sold Out",
+        size_guide: "Size Guide",
+        related_title: "Complete the Look",
+        bag_title: "Shopping Bag",
+        wishlist_title: "Saved Wishlist",
+        apply_btn: "Apply",
+        checkout_btn: "Proceed to Checkout",
+        footer_desc: "Thoughtfully designed modern wardrobe pieces crafted for effortless everyday wear. Flagship atelier in Mar Mikhael, Beirut.",
+        footer_col1: "Collections",
+        footer_col2: "Studio & Hours",
+        footer_col3: "Client Care",
+        rights: "All rights reserved."
+      },
+      ar: {
+        brand_name: "أوروفا ستوديو",
+        tagline: "ارتدِ قصتك الخاصة.",
+        tagline_short: "بيروت",
+        top_loc: "مار مخايل، بيروت",
+        top_hours: "الإثنين–السبت 10 ص – 8 م",
+        nav_admin: "إدارة المتجر",
+        nav_home: "الرئيسية",
+        nav_shop: "التسوق",
+        nav_new: "وصل حديثاً",
+        nav_about: "عن العلامة",
+        nav_contact: "تواصل معنا",
+        search_label: "بحث",
+        bag_label: "الحقيبة",
+        shop_now: "تسوّق الآن",
+        explore_collections: "استكشف المجموعات",
+        new_arrivals_eyebrow: "إصدارات الموسم",
+        new_arrivals_title: "وصل حديثاً",
+        best_sellers_eyebrow: "الأكثر طلباً",
+        best_sellers_title: "القطع المفضلة",
+        view_all_shop: "عرض جميع القطع ←",
+        collections_eyebrow: "تشكيلة متكاملة",
+        collections_title: "تسوّق حسب المجموعة",
+        cat_women: "نساء",
+        cat_men: "رجال",
+        cat_acc: "إكسسوارات",
+        cat_sale: "تخفيضات",
+        quick_view: "نظرة سريعة",
+        add_to_bag: "أضف إلى الحقيبة",
+        in_stock: "متوفر",
+        out_of_stock: "نفدت الكمية",
+        size_guide: "دليل المقاسات",
+        related_title: "أكمل إطلالتك",
+        bag_title: "حقيبة التسوق",
+        wishlist_title: "قائمة الأمنيات",
+        apply_btn: "تطبيق",
+        checkout_btn: "إتمام الطلب",
+        footer_desc: "قطع أزياء عصرية مصممة بعناية لإطلالات يومية أنيقة. متجرنا الرئيسي في مار مخايل، بيروت.",
+        footer_col1: "المجموعات",
+        footer_col2: "المتجر وساعات العمل",
+        footer_col3: "خدمة العملاء",
+        rights: "جميع الحقوق محفوظة."
+      }
+    };
+
+    // =========================================================================
+    // 2. SEEDED FICTIONAL CATALOG (ALL 8 REQUESTED PRODUCTS + DRESSES & SHOES)
+    // =========================================================================
+    const DEFAULT_PRODUCTS = [
+      {
+        id: 'orv-tee-01',
+        nameEn: 'Essential Oversized Tee',
+        nameAr: 'تيشيرت أساسي بقصّة واسعة',
+        price: 25,
+        salePrice: null,
+        gender: 'Unisex',
+        category: 'Tops',
+        isNew: true,
+        isBestSeller: true,
+        stock: 24,
+        sizes: ['XS', 'S', 'M', 'L', 'XL'],
+        colors: [
+          { name: 'Warm Cream', hex: '#F2ECE1' },
+          { name: 'Charcoal Black', hex: '#1B1A19' },
+          { name: 'Muted Umber', hex: '#7D6352' }
+        ],
+        images: [
+          'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85',
+          'https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=900&q=85'
+        ],
+        descEn: 'Heavyweight 260gsm organic combed cotton t-shirt with dropped shoulders and a structured ribbed collar.',
+        descAr: 'تيشيرت من القطن العضوي الفاخر بوزن 260 غرام مع أكتاف منسدلة وياقة محبوكة متينة.'
+      },
+      {
+        id: 'orv-linen-02',
+        nameEn: 'Signature Linen Shirt',
+        nameAr: 'قميص كتان مميز',
+        price: 45,
+        salePrice: null,
+        gender: 'Men',
+        category: 'Tops',
+        isNew: true,
+        isBestSeller: true,
+        stock: 18,
+        sizes: ['S', 'M', 'L', 'XL'],
+        colors: [
+          { name: 'Oatmeal Sand', hex: '#DFD5C7' },
+          { name: 'Crisp Ivory', hex: '#FAF8F5' },
+          { name: 'Espresso', hex: '#4A3931' }
+        ],
+        images: [
+          'https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&q=85',
+          'https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&q=85'
+        ],
+        descEn: 'Breathable European flax linen button-down tailored for Beirut evenings, featuring mother-of-pearl buttons and a relaxed drape.',
+        descAr: 'قميص من الكتان الأوروبي الطبيعي بأزرار صدفية وقصّة مريحة تناسب أجواء بيروت.'
+      },
+      {
+        id: 'orv-pants-03',
+        nameEn: 'Everyday Wide-Leg Pants',
+        nameAr: 'بنطال واسع الساقين يومي',
+        price: 55,
+        salePrice: null,
+        gender: 'Women',
+        category: 'Bottoms',
+        isNew: true,
+        isBestSeller: true,
+        stock: 15,
+        sizes: ['XS', 'S', 'M', 'L'],
+        colors: [
+          { name: 'Espresso Brown', hex: '#5E493C' },
+          { name: 'Obsidian Black', hex: '#141312' },
+          { name: 'Ecru Cream', hex: '#EDE7DC' }
+        ],
+        images: [
+          'https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=900&q=85',
+          'https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=85'
+        ],
+        descEn: 'High-waisted pleated trousers crafted from fluid twill with clean front creases and full-length wide-leg tailoring.',
+        descAr: 'بنطال بخصر عالٍ وثنيات أمامية أنيقة مصنوع من قماش التويل الانسيابي.'
+      },
+      {
+        id: 'orv-denim-04',
+        nameEn: 'Classic Denim Jacket',
+        nameAr: 'جاكيت دنيم كلاسيكي',
+        price: 75,
+        salePrice: 62,
+        gender: 'Unisex',
+        category: 'Jackets',
+        isNew: false,
+        isBestSeller: true,
+        stock: 11,
+        sizes: ['S', 'M', 'L', 'XL'],
+        colors: [
+          { name: 'Washed Charcoal', hex: '#343230' },
+          { name: 'Raw Ecru', hex: '#E6DEC8' }
+        ],
+        images: [
+          'https://images.unsplash.com/photo-1576995853123-5a10305d93c0?auto=format&fit=crop&w=900&q=85',
+          'https://images.unsplash.com/photo-1551537482-f2075a1d41f2?auto=format&fit=crop&w=900&q=85'
+        ],
+        descEn: '13oz rigid cotton denim trucker jacket with matte hardware, clean welt pockets, and boxy modern proportions.',
+        descAr: 'جاكيت دنيم بوزن 13 أونصة مع تفاصيل معدنية مطفية وقصّة عصرية متوازنة.'
+      },
+      {
+        id: 'orv-knit-05',
+        nameEn: 'Minimalist Knit Sweater',
+        nameAr: 'كنزة صوفية محبوكة بتصميم بسيط',
+        price: 60,
+        salePrice: null,
+        gender: 'Women',
+        category: 'Tops',
+        isNew: true,
+        isBestSeller: false,
+        stock: 14,
+        sizes: ['XS', 'S', 'M', 'L'],
+        colors: [
+          { name: 'Camel Umber', hex: '#8F735B' },
+          { name: 'Soft Cream', hex: '#F3EFE6' },
+          { name: 'Charcoal', hex: '#232220' }
+        ],
+        images: [
+          'https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=900&q=85',
+          'https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=900&q=85'
+        ],
+        descEn: 'Fine-gauge cotton-merino blend crewneck knit featuring delicate ribbed cuffs and an effortless slouchy silhouette.',
+        descAr: 'كنزة ناعمة من مزيج القطن وصوف الميرينو بحواف محبوكة وقصّة مريحة.'
+      },
+      {
+        id: 'orv-tote-06',
+        nameEn: 'Everyday Tote Bag',
+        nameAr: 'حقيبة يد يومية من الكانفاس',
+        price: 30,
+        salePrice: null,
+        gender: 'Unisex',
+        category: 'Accessories',
+        isNew: false,
+        isBestSeller: true,
+        stock: 30,
+        sizes: ['One Size'],
+        colors: [
+          { name: 'Natural Canvas & Umber', hex: '#D8CFC0' },
+          { name: 'Noir Canvas', hex: '#191817' }
+        ],
+        images: [
+          'https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=85',
+          'https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=900&q=85'
+        ],
+        descEn: 'Heavyweight 16oz architectural cotton canvas tote with contrast bridle straps, interior laptop sleeve, and subtle Orova Studio monogram.',
+        descAr: 'حقيبة كانفاس متينة بوزن 16 أونصة مع مقابض مريحة وجيب داخلي للحاسوب المحمول.'
+      },
+      {
+        id: 'orv-hoodie-07',
+        nameEn: 'Premium Hoodie',
+        nameAr: 'هودي قطني فاخر',
+        price: 50,
+        salePrice: null,
+        gender: 'Men',
+        category: 'Tops',
+        isNew: false,
+        isBestSeller: true,
+        stock: 20,
+        sizes: ['S', 'M', 'L', 'XL'],
+        colors: [
+          { name: 'Taupe Brown', hex: '#7A6556' },
+          { name: 'Pitch Black', hex: '#141312' },
+          { name: 'Bone Cream', hex: '#EAE4D8' }
+        ],
+        images: [
+          'https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85',
+          'https://images.unsplash.com/photo-1509942774463-acf339cf87d5?auto=format&fit=crop&w=900&q=85'
+        ],
+        descEn: '460gsm loop-back French terry hoodie with a double-lined hood, clean kangaroo pocket, and garment-washed softness.',
+        descAr: 'هودي من القطن الفرنسي الثقيل بوزن 460 غرام مع غطاء رأس مزدوج وملمس فائق النعومة.'
+      },
+      {
+        id: 'orv-blazer-08',
+        nameEn: 'Tailored Blazer',
+        nameAr: 'بليزر مفصّل بقصّة عصرية',
+        price: 95,
+        salePrice: null,
+        gender: 'Women',
+        category: 'Jackets',
+        isNew: true,
+        isBestSeller: true,
+        stock: 9,
+        sizes: ['XS', 'S', 'M', 'L'],
+        colors: [
+          { name: 'Charcoal Noir', hex: '#1C1B1A' },
+          { name: 'Warm Sand', hex: '#D2C4B2' }
+        ],
+        images: [
+          'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=85',
+          'https://images.unsplash.com/photo-1548624313-0396c75e4b1a?auto=format&fit=crop&w=900&q=85'
+        ],
+        descEn: 'Single-breasted architectural blazer with lightly padded shoulders, horn-effect buttons, and breathable viscose lining.',
+        descAr: 'بليزر بتفصيل هندسي أنيق وأكتاف محددة بنعومة وبطانة داخلية مريحة.'
+      },
+      {
+        id: 'orv-dress-09',
+        nameEn: 'Draped Linen Midi Dress',
+        nameAr: 'فستان ميدي من الكتان المنسدل',
+        price: 68,
+        salePrice: 54,
+        gender: 'Women',
+        category: 'Dresses',
+        isNew: true,
+        isBestSeller: false,
+        stock: 12,
+        sizes: ['XS', 'S', 'M', 'L'],
+        colors: [
+          { name: 'Raw Cream', hex: '#F3EEE4' },
+          { name: 'Terracotta Umber', hex: '#8A624A' }
+        ],
+        images: [
+          'https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=900&q=85',
+          'https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=85'
+        ],
+        descEn: 'Sleeveless A-line midi dress crafted in washed linen-cotton with concealed side pockets and clean square neckline.',
+        descAr: 'فستان ميدي بدون أكمام من مزيج الكتان والقطن المغسول مع جيوب جانبية مخفية.'
+      },
+      {
+        id: 'orv-shoes-10',
+        nameEn: 'Minimalist Leather Loafers',
+        nameAr: 'حذاء لوفر جلدي بتصميم بسيط',
+        price: 85,
+        salePrice: null,
+        gender: 'Men',
+        category: 'Shoes',
+        isNew: true,
+        isBestSeller: false,
+        stock: 10,
+        sizes: ['40', '41', '42', '43', '44'],
+        colors: [
+          { name: 'Espresso Calfskin', hex: '#4B362A' },
+          { name: 'Matte Black', hex: '#141312' }
+        ],
+        images: [
+          'https://images.unsplash.com/photo-1614252369475-531eba835eb1?auto=format&fit=crop&w=900&q=85',
+          'https://images.unsplash.com/photo-1533867617858-e7b97e060509?auto=format&fit=crop&w=900&q=85'
+        ],
+        descEn: 'Hand-finished supple calfskin loafers set on a lightweight stacked sole for all-day comfort from studio to dinner.',
+        descAr: 'حذاء لوفر مصنوع يدوياً من الجلد الطبيعي الناعم بنعل خفيف ومريح طوال اليوم.'
+      }
+    ];
+
+    const DEFAULT_BANNERS = {
+      announcement: 'Complimentary Beirut Delivery on Orders Over $120 • Use Code OROVA10 for 10% Off',
+      heroEyebrow: 'AUTUMN / WINTER COLLECTION • BEIRUT',
+      heroTitle: 'Wear Your Own Story.',
+      heroSubtitle: 'Minimalist silhouettes, tactile natural fabrics, and timeless everyday tailoring crafted in Mar Mikhael.',
+      promoEyebrow: 'THE BEIRUT CAPSULE',
+      promoTitle: 'Effortless Layers in Cream, Umber & Noir',
+      promoSubtitle: 'Explore linen tailoring and heavyweight organic essentials built to outlast fleeting trends.'
+    };
+
+    const DEFAULT_PROMOS = [
+      { code: 'OROVA10', discount: 10, active: true },
+      { code: 'BEIRUT15', discount: 15, active: true }
+    ];
+
+    // =========================================================================
+    // 3. STATE & PERSISTENCE
+    // =========================================================================
+    let currentLang = localStorage.getItem('orova_lang') || 'en';
+    let currentView = 'home';
+    let selectedProductId = 'orv-tee-01';
+    let selectedDetailColor = '';
+    let selectedDetailSize = '';
+    let selectedDetailPhotoIdx = 0;
+
+    let shopCategoryFilter = 'All';
+    let shopSearchQuery = '';
+    let shopSizeFilter = '';
+    let shopColorFilter = '';
+    let shopMaxPriceFilter = 150;
+    let shopInStockOnly = false;
+
+    let productsData = JSON.parse(localStorage.getItem('orova_products')) || JSON.parse(JSON.stringify(DEFAULT_PRODUCTS));
+    let bannersData = JSON.parse(localStorage.getItem('orova_banners')) || JSON.parse(JSON.stringify(DEFAULT_BANNERS));
+    let promosData = JSON.parse(localStorage.getItem('orova_promos')) || JSON.parse(JSON.stringify(DEFAULT_PROMOS));
+    let cartData = JSON.parse(localStorage.getItem('orova_cart')) || [];
+    let wishlistIds = JSON.parse(localStorage.getItem('orova_wishlist')) || ['orv-blazer-08', 'orv-linen-02'];
+    let appliedPromoCode = localStorage.getItem('orova_applied_promo') || '';
+    let ordersData = JSON.parse(localStorage.getItem('orova_orders')) || [
+      {
+        ref: 'ORV-4812',
+        customerName: 'Maya Khoury',
+        phone: '+961 71 224 910',
+        email: 'maya.khoury@example.com',
+        city: 'Beirut (Ashrafieh)',
+        address: 'Sursock Street, Bldg 14, Fl 3',
+        deliveryMethod: 'Same-Day Beirut Express ($8)',
+        paymentMethod: 'Cash on Delivery',
+        itemsSummary: '1x Tailored Blazer (S / Charcoal Noir), 1x Everyday Tote Bag',
+        total: 133,
+        status: 'Delivered',
+        date: '2026-11-26'
+      }
+    ];
+    let lastOrderConfirmation = null;
+
+    function persistAll() {
+      localStorage.setItem('orova_products', JSON.stringify(productsData));
+      localStorage.setItem('orova_banners', JSON.stringify(bannersData));
+      localStorage.setItem('orova_promos', JSON.stringify(promosData));
+      localStorage.setItem('orova_cart', JSON.stringify(cartData));
+      localStorage.setItem('orova_wishlist', JSON.stringify(wishlistIds));
+      localStorage.setItem('orova_applied_promo', appliedPromoCode);
+      localStorage.setItem('orova_orders', JSON.stringify(ordersData));
+    }
+
+    // =========================================================================
+    // 4. HELPERS & LANGUAGE / NAVIGATION
+    // =========================================================================
+    function t(key) {
+      return (I18N[currentLang] && I18N[currentLang][key]) || I18N.en[key] || key;
+    }
+
+    function getProductName(p) {
+      return currentLang === 'ar' && p.nameAr ? p.nameAr : p.nameEn;
+    }
+
+    function getProductDesc(p) {
+      return currentLang === 'ar' && p.descAr ? p.descAr : p.descEn;
+    }
+
+    function getEffectivePrice(p) {
+      return p.salePrice && Number(p.salePrice) > 0 ? Number(p.salePrice) : Number(p.price);
+    }
+
+    function applyLanguage() {
+      const html = document.documentElement;
+      html.setAttribute('lang', currentLang);
+      html.setAttribute('dir', currentLang === 'ar' ? 'rtl' : 'ltr');
+
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        const active = btn.getAttribute('data-lang-btn') === currentLang;
+        btn.classList.toggle('bg-ivory', active);
+        btn.classList.toggle('text-charcoal', active);
+        btn.classList.toggle('font-bold', active);
+        btn.classList.toggle('text-ivory/80', !active);
+      });
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (I18N[currentLang] && I18N[currentLang][key]) {
+          el.textContent = I18N[currentLang][key];
+        }
+      });
+
+      const ann = document.getElementById('topAnnouncementText');
+      if (ann) ann.textContent = bannersData.announcement;
+
+      updateBadges();
+    }
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      localStorage.setItem('orova_lang', lang);
+      applyLanguage();
+      renderView(currentView);
+    }
+
+    function navigateTo(view, opts = {}) {
+      currentView = view;
+      if (opts.category !== undefined) {
+        shopCategoryFilter = opts.category;
+      }
+      if (opts.productId) {
+        selectedProductId = opts.productId;
+        const p = productsData.find(x => x.id === opts.productId);
+        if (p) {
+          selectedDetailColor = p.colors?.[0]?.name || 'Standard';
+          selectedDetailSize = p.sizes?.[0] || 'M';
+          selectedDetailPhotoIdx = 0;
+        }
+      }
+
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        const active = btn.getAttribute('data-nav') === view;
+        btn.classList.toggle('text-charcoal', active);
+        btn.classList.toggle('border-b', active);
+        btn.classList.toggle('border-charcoal', active);
+        btn.classList.toggle('text-charcoal/65', !active);
+      });
+
+      renderView(view);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    }
+
+    function openSearchBar() {
+      const box = document.getElementById('globalSearchOverlay');
+      box.classList.remove('hidden');
+      const inp = document.getElementById('globalSearchInput');
+      if (inp) {
+        inp.value = shopSearchQuery;
+        inp.focus();
+      }
+    }
+
+    function closeSearchBar() {
+      document.getElementById('globalSearchOverlay').classList.add('hidden');
+    }
+
+    function handleGlobalSearch(val) {
+      shopSearchQuery = val;
+      if (currentView !== 'shop') {
+        navigateTo('shop');
+      } else {
+        applyShopFilters();
+      }
+    }
+
+    function initRevealObserver() {
+      const obs = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            e.target.classList.add('is-visible');
+            obs.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      document.querySelectorAll('.reveal-item').forEach(el => obs.observe(el));
+    }
+
+    // =========================================================================
+    // 5. CART & WISHLIST DRAWERS
+    // =========================================================================
+    function updateBadges() {
+      const totalItems = cartData.reduce((acc, item) => acc + item.qty, 0);
+      const cartBadge = document.getElementById('cartCountBadge');
+      const wishBadge = document.getElementById('wishlistCountBadge');
+      if (cartBadge) cartBadge.textContent = totalItems;
+      if (wishBadge) wishBadge.textContent = wishlistIds.length;
+    }
+
+    function toggleWishlist(productId, event) {
+      if (event) event.stopPropagation();
+      const idx = wishlistIds.indexOf(productId);
+      const prod = productsData.find(p => p.id === productId);
+      if (idx > -1) {
+        wishlistIds.splice(idx, 1);
+        showToast('Removed from Wishlist', prod ? getProductName(prod) : '');
+      } else {
+        wishlistIds.push(productId);
+        showToast('Saved to Wishlist', prod ? getProductName(prod) : '');
+      }
+      persistAll();
+      updateBadges();
+      if (currentView === 'home' || currentView === 'shop' || currentView === 'product') {
+        renderView(currentView);
+      }
+      if (!document.getElementById('wishlistDrawerBackdrop').classList.contains('hidden')) {
+        renderWishlistDrawer();
+      }
+    }
+
+    function addToCart(productId, size, color, qty = 1) {
+      const prod = productsData.find(p => p.id === productId);
+      if (!prod || prod.stock <= 0) {
+        showToast('Unavailable', 'This piece is currently sold out.');
+        return;
+      }
+      const chosenSize = size || prod.sizes?.[0] || 'M';
+      const chosenColor = color || prod.colors?.[0]?.name || 'Standard';
+
+      const existing = cartData.find(c => c.productId === productId && c.size === chosenSize && c.color === chosenColor);
+      if (existing) {
+        existing.qty += qty;
+      } else {
+        cartData.push({
+          key: `${productId}__${chosenSize}__${chosenColor}`,
+          productId,
+          size: chosenSize,
+          color: chosenColor,
+          qty
+        });
+      }
+      persistAll();
+      updateBadges();
+      openCartDrawer();
+      showToast('Added to Shopping Bag', `${getProductName(prod)} (${chosenSize} • ${chosenColor})`);
+    }
+
+    function updateCartQty(key, delta) {
+      const idx = cartData.findIndex(c => c.key === key);
+      if (idx === -1) return;
+      cartData[idx].qty += delta;
+      if (cartData[idx].qty <= 0) {
+        cartData.splice(idx, 1);
+      }
+      persistAll();
+      updateBadges();
+      renderCartDrawer();
+      if (currentView === 'checkout') renderView('checkout');
+    }
+
+    function removeCartItem(key) {
+      cartData = cartData.filter(c => c.key !== key);
+      persistAll();
+      updateBadges();
+      renderCartDrawer();
+      if (currentView === 'checkout') renderView('checkout');
+    }
+
+    function applyPromoCode() {
+      const input = document.getElementById('cartPromoInput');
+      const raw = (input ? input.value : '').trim().toUpperCase();
+      if (!raw) return;
+      const found = promosData.find(p => p.code.toUpperCase() === raw && p.active);
+      if (found) {
+        appliedPromoCode = found.code.toUpperCase();
+        persistAll();
+        renderCartDrawer();
+        if (currentView === 'checkout') renderView('checkout');
+        showToast('Discount Applied', `${found.code} (${found.discount}% off your order)`);
+      } else {
+        showToast('Invalid Code', 'Try OROVA10 or BEIRUT15.');
+      }
+    }
+
+    function getCartFinancials() {
+      let subtotal = 0;
+      cartData.forEach(item => {
+        const prod = productsData.find(p => p.id === item.productId);
+        if (prod) {
+          subtotal += getEffectivePrice(prod) * item.qty;
+        }
+      });
+      const promoObj = promosData.find(p => p.code.toUpperCase() === appliedPromoCode && p.active);
+      const discountPct = promoObj ? Number(promoObj.discount) : 0;
+      const discountAmt = Math.round((subtotal * discountPct) / 100);
+      return {
+        subtotal,
+        discountPct,
+        discountAmt,
+        afterDiscount: Math.max(0, subtotal - discountAmt)
+      };
+    }
+
+    function openCartDrawer() {
+      renderCartDrawer();
+      document.getElementById('cartDrawerBackdrop').classList.remove('hidden');
+    }
+
+    function closeCartDrawer() {
+      document.getElementById('cartDrawerBackdrop').classList.add('hidden');
+    }
+
+    function renderCartDrawer() {
+      const container = document.getElementById('cartItemsContainer');
+      const totalsEl = document.getElementById('cartSummaryTotals');
+      const subEl = document.getElementById('cartDrawerSubtitle');
+      const promoInp = document.getElementById('cartPromoInput');
+      if (promoInp && appliedPromoCode) promoInp.value = appliedPromoCode;
+
+      const totalCount = cartData.reduce((s, c) => s + c.qty, 0);
+      if (subEl) subEl.textContent = `${totalCount} ${totalCount === 1 ? 'piece' : 'pieces'}`;
+
+      if (cartData.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-16 space-y-4">
+            <p class="font-editorial text-2xl text-charcoal">Your bag is currently empty.</p>
+            <p class="text-xs text-umber">Explore our Mar Mikhael edit to find your everyday pieces.</p>
+            <button onclick="closeCartDrawer(); navigateTo('shop')" class="px-6 py-3 rounded-full bg-charcoal text-ivory text-xs font-bold uppercase tracking-widest">
+              ${t('shop_now')}
+            </button>
+          </div>
+        `;
+        totalsEl.innerHTML = '';
+        return;
+      }
+
+      container.innerHTML = cartData.map(item => {
+        const prod = productsData.find(p => p.id === item.productId);
+        if (!prod) return '';
+        const unitPrice = getEffectivePrice(prod);
+        return `
+          <div class="flex gap-4 pb-5 border-b border-stone/50">
+            <img src="${prod.images[0]}" alt="${getProductName(prod)}" class="w-20 h-24 rounded-xl object-cover bg-oat shrink-0" />
+            <div class="flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-start justify-between gap-2">
+                  <h4 class="font-editorial text-lg font-semibold text-charcoal leading-snug">${getProductName(prod)}</h4>
+                  <button onclick="removeCartItem('${item.key}')" class="text-xs text-charcoal/45 hover:text-charcoal">✕</button>
+                </div>
+                <p class="text-xs text-umber mt-0.5">${item.size} • ${item.color}</p>
+              </div>
+              <div class="flex items-center justify-between pt-2">
+                <div class="inline-flex items-center border border-stone rounded-full bg-cream">
+                  <button onclick="updateCartQty('${item.key}', -1)" class="px-2.5 py-1 text-xs font-bold">−</button>
+                  <span class="px-2 text-xs font-semibold">${item.qty}</span>
+                  <button onclick="updateCartQty('${item.key}', 1)" class="px-2.5 py-1 text-xs font-bold">+</button>
+                </div>
+                <span class="text-sm font-bold text-charcoal">$${(unitPrice * item.qty).toLocaleString()}</span>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      const fin = getCartFinancials();
+      totalsEl.innerHTML = `
+        <div class="flex justify-between text-charcoal/75">
+          <span>Subtotal</span>
+          <span>$${fin.subtotal.toLocaleString()}</span>
+        </div>
+        ${fin.discountAmt > 0 ? `
+          <div class="flex justify-between text-umber font-semibold">
+            <span>Discount (${appliedPromoCode} -${fin.discountPct}%)</span>
+            <span>−$${fin.discountAmt.toLocaleString()}</span>
+          </div>
+        ` : ''}
+        <div class="flex justify-between text-base font-bold text-charcoal pt-2 border-t border-stone/60">
+          <span>Estimated Total</span>
+          <span>$${fin.afterDiscount.toLocaleString()}</span>
+        </div>
+      `;
+    }
+
+    function openWishlistDrawer() {
+      renderWishlistDrawer();
+      document.getElementById('wishlistDrawerBackdrop').classList.remove('hidden');
+    }
+
+    function closeWishlistDrawer() {
+      document.getElementById('wishlistDrawerBackdrop').classList.add('hidden');
+    }
+
+    function renderWishlistDrawer() {
+      const container = document.getElementById('wishlistItemsContainer');
+      const sub = document.getElementById('wishlistDrawerSubtitle');
+      const items = productsData.filter(p => wishlistIds.includes(p.id));
+      if (sub) sub.textContent = `${items.length} saved ${items.length === 1 ? 'piece' : 'pieces'}`;
+
+      if (items.length === 0) {
+        container.innerHTML = `<p class="text-center py-16 font-editorial text-2xl text-charcoal/70">No saved pieces yet.</p>`;
+        return;
+      }
+
+      container.innerHTML = items.map(p => `
+        <div class="flex gap-4 pb-4 border-b border-stone/50">
+          <img src="${p.images[0]}" alt="${getProductName(p)}" class="w-20 h-24 rounded-xl object-cover bg-oat shrink-0" />
+          <div class="flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-start justify-between gap-2">
+                <h4 class="font-editorial text-lg font-semibold text-charcoal">${getProductName(p)}</h4>
+                <button onclick="toggleWishlist('${p.id}')" class="text-xs text-charcoal/45 hover:text-charcoal">✕</button>
+              </div>
+              <p class="text-xs font-bold text-umber mt-0.5">$${getEffectivePrice(p)}</p>
+            </div>
+            <button onclick="closeWishlistDrawer(); addToCart('${p.id}')" class="self-start px-4 py-1.5 rounded-full bg-charcoal text-ivory text-[11px] font-semibold uppercase tracking-wider">
+              ${t('add_to_bag')}
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // =========================================================================
+    // 6. PRODUCT CARD & QUICK VIEW MODAL
+    // =========================================================================
+    function getProductCardHTML(p) {
+      const isWished = wishlistIds.includes(p.id);
+      const hasSale = p.salePrice && Number(p.salePrice) > 0;
+      const soldOut = Number(p.stock) <= 0;
+
+      return `
+        <article class="reveal-item product-card group flex flex-col">
+          <div onclick="navigateTo('product', { productId: '${p.id}' })" class="relative aspect-[3/4] rounded-2xl overflow-hidden bg-oat cursor-pointer">
+            <img src="${p.images[0]}" alt="${getProductName(p)}" class="img-primary w-full h-full object-cover transition-all duration-700" loading="lazy" />
+            ${p.images[1] ? `<img src="${p.images[1]}" alt="${getProductName(p)} alternate" class="img-secondary absolute inset-0 w-full h-full object-cover opacity-0 transition-all duration-700" loading="lazy" />` : ''}
+
+            <!-- Editorial Badges -->
+            <div class="absolute top-3 start-3 flex flex-col gap-1.5">
+              ${soldOut ? `<span class="px-2.5 py-1 rounded-full bg-charcoal text-ivory text-[10px] font-bold uppercase tracking-wider">${t('out_of_stock')}</span>` : ''}
+              ${!soldOut && hasSale ? `<span class="px-2.5 py-1 rounded-full bg-umber text-ivory text-[10px] font-bold uppercase tracking-wider">${t('cat_sale')}</span>` : ''}
+              ${!soldOut && p.isNew ? `<span class="px-2.5 py-1 rounded-full bg-ivory/95 text-charcoal text-[10px] font-bold uppercase tracking-wider">New</span>` : ''}
+            </div>
+
+            <!-- Wishlist Heart -->
+            <button onclick="toggleWishlist('${p.id}', event)" aria-label="Save to Wishlist"
+                    class="absolute top-3 end-3 w-9 h-9 rounded-full bg-ivory/90 hover:bg-ivory text-charcoal flex items-center justify-center shadow-xs transition-transform hover:scale-105">
+              <svg class="w-4 h-4 ${isWished ? 'fill-umber text-umber' : 'fill-none'}" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+            </button>
+
+            <!-- Hover Quick Actions -->
+            <div class="absolute inset-x-3 bottom-3 flex gap-2 opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+              <button onclick="openQuickView('${p.id}', event)" class="flex-1 py-2.5 rounded-xl bg-ivory/95 hover:bg-ivory text-charcoal text-[11px] font-bold uppercase tracking-wider shadow-md">
+                ${t('quick_view')}
+              </button>
+              <button onclick="event.stopPropagation(); addToCart('${p.id}')" ${soldOut ? 'disabled' : ''}
+                      class="flex-1 py-2.5 rounded-xl bg-charcoal hover:bg-umber text-ivory text-[11px] font-bold uppercase tracking-wider shadow-md disabled:opacity-40">
+                + ${t('bag_label')}
+              </button>
+            </div>
+          </div>
+
+          <div class="pt-3.5 space-y-1.5">
+            <div class="flex items-baseline justify-between gap-2">
+              <h3 onclick="navigateTo('product', { productId: '${p.id}' })" class="font-editorial text-xl font-semibold text-charcoal hover:text-umber cursor-pointer transition-colors leading-snug">
+                ${getProductName(p)}
+              </h3>
+              <div class="text-sm font-semibold shrink-0">
+                ${hasSale
+                  ? `<span class="text-umber font-bold">$${p.salePrice}</span> <span class="line-through text-charcoal/40 text-xs">$${p.price}</span>`
+                  : `<span class="text-charcoal">$${p.price}</span>`}
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between pt-0.5">
+              <div class="flex items-center gap-1.5">
+                ${(p.colors || []).map(c => `<span title="${c.name}" class="w-3.5 h-3.5 rounded-full border border-charcoal/25" style="background-color:${c.hex}"></span>`).join('')}
+              </div>
+              <span class="text-[11px] text-charcoal/55 tracking-wider">${(p.sizes || []).join(' · ')}</span>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function openQuickView(productId, event) {
+      if (event) event.stopPropagation();
+      const p = productsData.find(x => x.id === productId);
+      if (!p) return;
+
+      const modal = document.getElementById('quickViewModal');
+      const content = document.getElementById('quickViewContent');
+      const firstSize = p.sizes?.[0] || 'M';
+      const firstColor = p.colors?.[0]?.name || 'Standard';
+
+      content.innerHTML = `
+        <div class="grid grid-cols-1 md:grid-cols-2">
+          <div class="aspect-[3/4] md:aspect-auto bg-oat">
+            <img src="${p.images[0]}" alt="${getProductName(p)}" class="w-full h-full object-cover" />
+          </div>
+          <div class="p-6 sm:p-8 flex flex-col justify-between space-y-6">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between">
+                <span class="text-[11px] uppercase tracking-[0.2em] text-umber font-semibold">${p.gender} • ${p.category}</span>
+                <button onclick="closeQuickView()" class="w-8 h-8 rounded-full hover:bg-oat flex items-center justify-center">✕</button>
+              </div>
+              <h2 class="font-editorial text-3xl font-semibold text-charcoal">${getProductName(p)}</h2>
+              <p class="text-xl font-bold text-charcoal">$${getEffectivePrice(p)}</p>
+              <p class="text-xs sm:text-sm text-charcoal/75 leading-relaxed">${getProductDesc(p)}</p>
+
+              <div class="space-y-2 pt-1">
+                <label class="text-[11px] font-bold uppercase tracking-wider text-charcoal/70 block">Color</label>
+                <select id="qvColor" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-stone text-xs font-semibold">
+                  ${(p.colors || []).map(c => `<option value="${c.name}">${c.name}</option>`).join('')}
+                </select>
+              </div>
+
+              <div class="space-y-2">
+                <div class="flex items-center justify-between">
+                  <label class="text-[11px] font-bold uppercase tracking-wider text-charcoal/70">Size</label>
+                  <button onclick="openSizeGuideModal()" class="text-[11px] underline text-umber font-semibold">${t('size_guide')}</button>
+                </div>
+                <select id="qvSize" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-stone text-xs font-semibold">
+                  ${(p.sizes || []).map(s => `<option value="${s}">${s}</option>`).join('')}
+                </select>
+              </div>
+            </div>
+
+            <div class="space-y-2.5">
+              <button onclick="addToCart('${p.id}', document.getElementById('qvSize').value, document.getElementById('qvColor').value); closeQuickView();"
+                      class="w-full py-3.5 rounded-full bg-charcoal hover:bg-umber text-ivory text-xs font-bold uppercase tracking-[0.2em] transition-colors">
+                ${t('add_to_bag')} — $${getEffectivePrice(p)}
+              </button>
+              <button onclick="closeQuickView(); navigateTo('product', { productId: '${p.id}' })"
+                      class="w-full py-2.5 rounded-full border border-stone hover:bg-oat text-charcoal text-xs font-semibold uppercase tracking-wider transition-colors">
+                Full Product Page →
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+
+      modal.classList.remove('hidden');
+    }
+
+    function closeQuickView() {
+      document.getElementById('quickViewModal').classList.add('hidden');
+    }
+
+    function openSizeGuideModal() {
+      document.getElementById('sizeGuideModal').classList.remove('hidden');
+    }
+
+    function closeSizeGuideModal() {
+      document.getElementById('sizeGuideModal').classList.add('hidden');
+    }
+
+    // =========================================================================
+    // 7. VIEW ROUTING & PAGE TEMPLATES
+    // =========================================================================
+    function renderView(view) {
+      const root = document.getElementById('appRoot');
+      switch (view) {
+        case 'home': root.innerHTML = getHomeHTML(); break;
+        case 'shop': root.innerHTML = getShopHTML(); applyShopFilters(); break;
+        case 'product': root.innerHTML = getProductDetailHTML(); break;
+        case 'checkout': root.innerHTML = getCheckoutHTML(); break;
+        case 'about': root.innerHTML = getAboutHTML(); break;
+        case 'contact': root.innerHTML = getContactHTML(); break;
+        case 'admin': root.innerHTML = getAdminHTML(); break;
+        default: root.innerHTML = getHomeHTML();
+      }
+      setTimeout(initRevealObserver, 30);
+    }
+
+    // -------------------- HOMEPAGE --------------------
+    function getHomeHTML() {
+      const newArrivals = productsData.filter(p => p.isNew).slice(0, 4);
+      const bestSellers = productsData.filter(p => p.isBestSeller).slice(0, 4);
+
+      return `
+        <div class="view-panel">
+          <!-- FULL-SCREEN EDITORIAL CAMPAIGN HERO -->
+          <section class="relative min-h-[86vh] flex items-end sm:items-center overflow-hidden bg-charcoal">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1920&q=85"
+                 alt="Orova Studio Editorial Fashion Campaign"
+                 class="animate-ken-burns absolute inset-0 w-full h-full object-cover brightness-[0.68]" />
+            <div class="absolute inset-0 bg-gradient-to-t from-charcoal/85 via-charcoal/25 to-transparent"></div>
+
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 w-full">
+              <div class="max-w-2xl space-y-5 text-ivory">
+                <span class="inline-block text-[11px] font-semibold uppercase tracking-[0.28em] text-oat border-b border-oat/50 pb-1.5">
+                  ${bannersData.heroEyebrow}
+                </span>
+                <h1 class="font-editorial text-5xl sm:text-7xl lg:text-8xl font-normal leading-[0.98] tracking-tight">
+                  ${currentLang === 'ar' ? t('tagline') : bannersData.heroTitle}
+                </h1>
+                <p class="text-sm sm:text-base text-ivory/85 max-w-lg leading-relaxed font-light">
+                  ${currentLang === 'ar' ? 'تصاميم عصرية بسيطة بخامات طبيعية راقية، صُممت بعناية في مار مخايل، بيروت.' : bannersData.heroSubtitle}
+                </p>
+
+                <div class="flex flex-wrap gap-3.5 pt-3">
+                  <button onclick="navigateTo('shop')" class="px-8 py-4 rounded-full bg-ivory hover:bg-oat text-charcoal text-xs font-bold uppercase tracking-[0.2em] transition-all">
+                    ${t('shop_now')}
+                  </button>
+                  <button onclick="navigateTo('shop', { category: 'New Arrivals' })" class="px-8 py-4 rounded-full bg-charcoal/55 hover:bg-charcoal border border-ivory/40 text-ivory text-xs font-semibold uppercase tracking-[0.2em] backdrop-blur-xs transition-all">
+                    ${t('explore_collections')}
+                  </button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- NEW ARRIVALS -->
+          <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 reveal-item">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-[0.24em] text-umber">${t('new_arrivals_eyebrow')}</span>
+                <h2 class="font-editorial text-4xl sm:text-5xl font-normal text-charcoal mt-1">${t('new_arrivals_title')}</h2>
+              </div>
+              <button onclick="navigateTo('shop', { category: 'New Arrivals' })" class="text-xs font-bold uppercase tracking-[0.18em] text-charcoal hover:text-umber transition-colors self-start sm:self-auto">
+                ${t('view_all_shop')}
+              </button>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7">
+              ${newArrivals.map(getProductCardHTML).join('')}
+            </div>
+          </section>
+
+          <!-- SHOP BY COLLECTIONS (EDITORIAL TILES) -->
+          <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20 reveal-item">
+            <div class="mb-10">
+              <span class="text-[11px] font-bold uppercase tracking-[0.24em] text-umber">${t('collections_eyebrow')}</span>
+              <h2 class="font-editorial text-4xl sm:text-5xl font-normal text-charcoal mt-1">${t('collections_title')}</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              ${[
+                { cat: 'Women', titleEn: 'Women’s Edit', titleAr: 'مجموعة النساء', img: 'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=85' },
+                { cat: 'Men', titleEn: 'Men’s Essentials', titleAr: 'مجموعة الرجال', img: 'https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&q=85' },
+                { cat: 'Accessories', titleEn: 'Bags & Footwear', titleAr: 'الحقائب والأحذية', img: 'https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=85' }
+              ].map(col => `
+                <div onclick="navigateTo('shop', { category: '${col.cat}' })" class="group relative h-96 rounded-3xl overflow-hidden cursor-pointer bg-oat">
+                  <img src="${col.img}" alt="${col.titleEn}" class="w-full h-full object-cover brightness-[0.82] group-hover:scale-105 transition-transform duration-700" loading="lazy" />
+                  <div class="absolute inset-0 bg-gradient-to-t from-charcoal/75 via-transparent to-transparent"></div>
+                  <div class="absolute bottom-6 start-6 end-6 flex items-end justify-between text-ivory">
+                    <div>
+                      <span class="text-[10px] uppercase tracking-[0.25em] text-oat block mb-1">Orova Studio</span>
+                      <h3 class="font-editorial text-3xl font-normal">${currentLang === 'ar' ? col.titleAr : col.titleEn}</h3>
+                    </div>
+                    <span class="w-10 h-10 rounded-full bg-ivory/20 backdrop-blur-xs flex items-center justify-center group-hover:bg-ivory group-hover:text-charcoal transition-colors">→</span>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+
+          <!-- PROMOTIONAL EDITORIAL BANNER (CUSTOMIZABLE IN ADMIN) -->
+          <section class="bg-oat border-y border-stone/60 py-20 reveal-item">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+              <div class="lg:col-span-6 space-y-5">
+                <span class="text-[11px] font-bold uppercase tracking-[0.24em] text-umber">${bannersData.promoEyebrow}</span>
+                <h2 class="font-editorial text-4xl sm:text-5xl font-normal text-charcoal leading-tight">
+                  ${bannersData.promoTitle}
+                </h2>
+                <p class="text-sm sm:text-base text-charcoal/75 leading-relaxed max-w-lg">
+                  ${bannersData.promoSubtitle}
+                </p>
+                <div class="pt-2 flex flex-wrap gap-3">
+                  <button onclick="navigateTo('shop')" class="px-7 py-3.5 rounded-full bg-charcoal hover:bg-umber text-ivory text-xs font-bold uppercase tracking-[0.2em] transition-colors">
+                    ${t('shop_now')}
+                  </button>
+                  <button onclick="navigateTo('about')" class="px-7 py-3.5 rounded-full border border-charcoal/30 hover:bg-ivory text-charcoal text-xs font-semibold uppercase tracking-[0.2em] transition-colors">
+                    ${t('nav_about')}
+                  </button>
+                </div>
+              </div>
+              <div class="lg:col-span-6">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1100&q=85"
+                     alt="Orova Studio Beirut Lookbook"
+                     class="rounded-3xl h-80 sm:h-96 w-full object-cover shadow-lg" loading="lazy" />
+              </div>
+            </div>
+          </section>
+
+          <!-- BEST SELLERS -->
+          <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 reveal-item">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-[0.24em] text-umber">${t('best_sellers_eyebrow')}</span>
+                <h2 class="font-editorial text-4xl sm:text-5xl font-normal text-charcoal mt-1">${t('best_sellers_title')}</h2>
+              </div>
+              <button onclick="navigateTo('shop')" class="text-xs font-bold uppercase tracking-[0.18em] text-charcoal hover:text-umber transition-colors self-start sm:self-auto">
+                ${t('view_all_shop')}
+              </button>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7">
+              ${bestSellers.map(getProductCardHTML).join('')}
+            </div>
+          </section>
+
+          <!-- NEWSLETTER & INSTAGRAM LOOKBOOK (@orovastudio) -->
+          <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-8 space-y-20 reveal-item">
+            <!-- Newsletter -->
+            <div class="bg-ivory border border-stone rounded-3xl p-8 sm:p-14 text-center max-w-4xl mx-auto space-y-4">
+              <span class="text-[11px] font-bold uppercase tracking-[0.25em] text-umber">THE STUDIO JOURNAL</span>
+              <h2 class="font-editorial text-3xl sm:text-5xl font-normal text-charcoal">
+                ${currentLang === 'ar' ? 'انضم إلى مجتمع أوروفا ستوديو' : 'Receive Private Access to New Drops'}
+              </h2>
+              <p class="text-xs sm:text-sm text-charcoal/70 max-w-md mx-auto">
+                ${currentLang === 'ar' ? 'احصل على خصم 10% على طلبك الأول وتابع أحدث الإصدارات في بيروت.' : 'Enjoy 10% off your first order and early invitations to Mar Mikhael studio previews.'}
+              </p>
+              <form onsubmit="handleNewsletterSubmit(event)" class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto pt-2">
+                <input type="email" required placeholder="your@email.com" class="flex-1 px-5 py-3.5 rounded-full bg-cream border border-stone text-xs focus:outline-none focus:border-charcoal" />
+                <button type="submit" class="px-7 py-3.5 rounded-full bg-charcoal hover:bg-umber text-ivory text-xs font-bold uppercase tracking-[0.2em] transition-colors">
+                  ${currentLang === 'ar' ? 'اشتراك' : 'Subscribe'}
+                </button>
+              </form>
+            </div>
+
+            <!-- Instagram Lookbook Gallery -->
+            <div class="space-y-6">
+              <div class="flex items-center justify-between">
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-[0.24em] text-umber">@OROVASTUDIO</span>
+                  <h3 class="font-editorial text-3xl font-normal text-charcoal mt-0.5">Styled in Beirut</h3>
+                </div>
+                <a href="https://instagram.com/orovastudio" target="_blank" rel="noopener" class="text-xs font-bold uppercase tracking-wider text-charcoal hover:text-umber">
+                  Follow on Instagram →
+                </a>
+              </div>
+
+              <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                ${[
+                  { img: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=80', pid: 'orv-tee-01' },
+                  { img: 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=700&q=80', pid: 'orv-blazer-08' },
+                  { img: 'https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=700&q=80', pid: 'orv-linen-02' },
+                  { img: 'https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=700&q=80', pid: 'orv-tote-06' }
+                ].map(tile => `
+                  <div onclick="navigateTo('product', { productId: '${tile.pid}' })" class="group relative aspect-square rounded-2xl overflow-hidden bg-oat cursor-pointer">
+                    <img src="${tile.img}" alt="Orova Studio Instagram Look" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" />
+                    <div class="absolute inset-0 bg-charcoal/35 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                      <span class="px-4 py-2 rounded-full bg-ivory text-charcoal text-[10px] font-bold uppercase tracking-widest">Shop Look</span>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    function handleNewsletterSubmit(e) {
+      e.preventDefault();
+      e.target.reset();
+      showToast('Welcome to Orova Studio', 'Use promo code OROVA10 at checkout for 10% off.');
+    }
+
+    // -------------------- SHOP PAGE + MULTI-CRITERIA FILTERS --------------------
+    function getShopHTML() {
+      const categories = ['All', 'Women', 'Men', 'Tops', 'Bottoms', 'Jackets', 'Dresses', 'Shoes', 'Accessories', 'New Arrivals', 'Sale'];
+      const sizes = ['XS', 'S', 'M', 'L', 'XL', 'One Size', '41', '42', '43'];
+
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-8">
+          <div class="space-y-2">
+            <span class="text-[11px] font-bold uppercase tracking-[0.24em] text-umber">MAR MIKHAEL COLLECTION</span>
+            <h1 class="font-editorial text-5xl sm:text-6xl font-normal text-charcoal">${t('nav_shop')}</h1>
+          </div>
+
+          <!-- Category Pills -->
+          <div class="flex flex-wrap gap-2">
+            ${categories.map(cat => `
+              <button onclick="shopCategoryFilter='${cat}'; renderView('shop')"
+                      class="px-4 py-2 rounded-full text-xs font-semibold tracking-wider transition-colors ${shopCategoryFilter === cat ? 'bg-charcoal text-ivory' : 'bg-ivory border border-stone text-charcoal/80 hover:bg-oat'}">
+                ${cat}
+              </button>
+            `).join('')}
+          </div>
+
+          <!-- Filter Toolbar -->
+          <div class="bg-ivory border border-stone/80 rounded-3xl p-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 items-center">
+            <input type="text" value="${shopSearchQuery}" oninput="shopSearchQuery=this.value; applyShopFilters()"
+                   placeholder="${currentLang === 'ar' ? 'بحث عن منتج...' : 'Search pieces...'}"
+                   class="px-4 py-2.5 rounded-xl bg-cream border border-stone text-xs focus:outline-none focus:border-charcoal" />
+
+            <select onchange="shopSizeFilter=this.value; applyShopFilters()" class="px-3.5 py-2.5 rounded-xl bg-cream border border-stone text-xs font-medium">
+              <option value="">All Sizes</option>
+              ${sizes.map(s => `<option value="${s}" ${shopSizeFilter === s ? 'selected' : ''}>Size: ${s}</option>`).join('')}
+            </select>
+
+            <select onchange="shopColorFilter=this.value; applyShopFilters()" class="px-3.5 py-2.5 rounded-xl bg-cream border border-stone text-xs font-medium">
+              <option value="">All Colors</option>
+              <option value="Cream" ${shopColorFilter === 'Cream' ? 'selected' : ''}>Cream / Ecru / Sand</option>
+              <option value="Black" ${shopColorFilter === 'Black' ? 'selected' : ''}>Black / Charcoal</option>
+              <option value="Brown" ${shopColorFilter === 'Brown' ? 'selected' : ''}>Brown / Umber / Espresso</option>
+            </select>
+
+            <div class="space-y-1">
+              <div class="flex justify-between text-[11px] font-semibold text-charcoal/70">
+                <span>Max Price</span>
+                <span id="maxPriceLabel">$${shopMaxPriceFilter}</span>
+              </div>
+              <input type="range" min="25" max="150" step="5" value="${shopMaxPriceFilter}"
+                     oninput="shopMaxPriceFilter=Number(this.value); document.getElementById('maxPriceLabel').textContent='$'+this.value; applyShopFilters()"
+                     class="w-full accent-charcoal" />
+            </div>
+
+            <div class="flex items-center justify-between gap-2">
+              <label class="inline-flex items-center gap-2 text-xs font-medium cursor-pointer">
+                <input type="checkbox" ${shopInStockOnly ? 'checked' : ''} onchange="shopInStockOnly=this.checked; applyShopFilters()" class="accent-charcoal rounded" />
+                <span>In Stock Only</span>
+              </label>
+              <button onclick="resetShopFilters()" class="text-[11px] font-bold uppercase tracking-wider text-umber hover:underline">Reset</button>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between text-xs text-charcoal/65">
+            <span id="shopResultCount"></span>
+            <span>${shopCategoryFilter}</span>
+          </div>
+
+          <div id="shopProductsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7"></div>
+        </div>
+      `;
+    }
+
+    function applyShopFilters() {
+      const grid = document.getElementById('shopProductsGrid');
+      const countEl = document.getElementById('shopResultCount');
+      if (!grid) return;
+
+      const q = shopSearchQuery.toLowerCase().trim();
+      const filtered = productsData.filter(p => {
+        if (shopCategoryFilter !== 'All') {
+          if (shopCategoryFilter === 'Women' && p.gender !== 'Women' && p.gender !== 'Unisex') return false;
+          if (shopCategoryFilter === 'Men' && p.gender !== 'Men' && p.gender !== 'Unisex') return false;
+          if (shopCategoryFilter === 'New Arrivals' && !p.isNew) return false;
+          if (shopCategoryFilter === 'Sale' && !(p.salePrice && Number(p.salePrice) > 0)) return false;
+          if (['Tops', 'Bottoms', 'Jackets', 'Dresses', 'Shoes', 'Accessories'].includes(shopCategoryFilter) && p.category !== shopCategoryFilter) return false;
+        }
+        if (q && !`${p.nameEn} ${p.nameAr || ''} ${p.category} ${p.descEn}`.toLowerCase().includes(q)) return false;
+        if (shopSizeFilter && !(p.sizes || []).includes(shopSizeFilter)) return false;
+        if (shopColorFilter) {
+          const colorNames = (p.colors || []).map(c => c.name.toLowerCase()).join(' ');
+          if (shopColorFilter === 'Cream' && !/(cream|ivory|oat|ecru|sand|bone|natural)/.test(colorNames)) return false;
+          if (shopColorFilter === 'Black' && !/(black|charcoal|noir)/.test(colorNames)) return false;
+          if (shopColorFilter === 'Brown' && !/(brown|umber|espresso|camel|taupe|terracotta)/.test(colorNames)) return false;
+        }
+        if (getEffectivePrice(p) > shopMaxPriceFilter) return false;
+        if (shopInStockOnly && Number(p.stock) <= 0) return false;
+        return true;
+      });
+
+      if (countEl) countEl.textContent = `${filtered.length} ${filtered.length === 1 ? 'piece' : 'pieces'}`;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="col-span-full bg-ivory border border-stone rounded-3xl p-12 text-center font-editorial text-2xl text-charcoal/70">No garments match your current filter selection.</div>`;
+      } else {
+        grid.innerHTML = filtered.map(getProductCardHTML).join('');
+      }
+      setTimeout(initRevealObserver, 20);
+    }
+
+    function resetShopFilters() {
+      shopCategoryFilter = 'All';
+      shopSearchQuery = '';
+      shopSizeFilter = '';
+      shopColorFilter = '';
+      shopMaxPriceFilter = 150;
+      shopInStockOnly = false;
+      renderView('shop');
+    }
+
+    // -------------------- DEDICATED PRODUCT DETAIL PAGE --------------------
+    function getProductDetailHTML() {
+      const p = productsData.find(x => x.id === selectedProductId) || productsData[0];
+      if (!selectedDetailColor && p.colors?.[0]) selectedDetailColor = p.colors[0].name;
+      if (!selectedDetailSize && p.sizes?.[0]) selectedDetailSize = p.sizes[0];
+
+      const hasSale = p.salePrice && Number(p.salePrice) > 0;
+      const soldOut = Number(p.stock) <= 0;
+      const isWished = wishlistIds.includes(p.id);
+      const related = productsData.filter(x => x.id !== p.id).slice(0, 4);
+      const activeImg = p.images[selectedDetailPhotoIdx] || p.images[0];
+
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-20">
+          <!-- Breadcrumb -->
+          <div class="flex items-center gap-2 text-xs text-charcoal/60">
+            <button onclick="navigateTo('home')" class="hover:text-charcoal">${t('nav_home')}</button>
+            <span>/</span>
+            <button onclick="navigateTo('shop')" class="hover:text-charcoal">${t('nav_shop')}</button>
+            <span>/</span>
+            <span class="text-charcoal font-semibold">${getProductName(p)}</span>
+          </div>
+
+          <!-- Main Split Product Showcase -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+            <!-- Gallery -->
+            <div class="lg:col-span-7 space-y-4">
+              <div class="aspect-[3/4] rounded-3xl overflow-hidden bg-oat">
+                <img src="${activeImg}" alt="${getProductName(p)}" class="w-full h-full object-cover" />
+              </div>
+              ${p.images.length > 1 ? `
+                <div class="flex gap-3">
+                  ${p.images.map((img, i) => `
+                    <button onclick="selectedDetailPhotoIdx=${i}; renderView('product')"
+                            class="w-20 h-24 rounded-xl overflow-hidden border-2 transition-all ${selectedDetailPhotoIdx === i ? 'border-charcoal' : 'border-transparent opacity-70 hover:opacity-100'}">
+                      <img src="${img}" alt="View ${i + 1}" class="w-full h-full object-cover" />
+                    </button>
+                  `).join('')}
+                </div>
+              ` : ''}
+            </div>
+
+            <!-- Purchase Controls -->
+            <div class="lg:col-span-5 lg:sticky lg:top-28 space-y-6">
+              <div class="space-y-2 border-b border-stone/60 pb-5">
+                <div class="flex items-center justify-between text-xs">
+                  <span class="uppercase tracking-[0.22em] text-umber font-bold">${p.gender} • ${p.category}</span>
+                  <span class="font-semibold ${soldOut ? 'text-rose-700' : 'text-emerald-800'}">
+                    ${soldOut ? t('out_of_stock') : `${t('in_stock')} (${p.stock})`}
+                  </span>
+                </div>
+                <h1 class="font-editorial text-4xl sm:text-5xl font-normal text-charcoal leading-tight">${getProductName(p)}</h1>
+                <div class="text-2xl font-semibold pt-1">
+                  ${hasSale
+                    ? `<span class="text-umber font-bold">$${p.salePrice}</span> <span class="line-through text-charcoal/40 text-base">$${p.price}</span>`
+                    : `<span class="text-charcoal">$${p.price}</span>`}
+                </div>
+              </div>
+
+              <p class="text-sm text-charcoal/75 leading-relaxed">${getProductDesc(p)}</p>
+
+              <!-- Color Swatch Selector -->
+              <div class="space-y-2.5">
+                <div class="flex justify-between text-xs">
+                  <span class="font-bold uppercase tracking-wider text-charcoal/70">Color</span>
+                  <span class="font-semibold text-charcoal">${selectedDetailColor}</span>
+                </div>
+                <div class="flex flex-wrap gap-2.5">
+                  ${(p.colors || []).map(c => `
+                    <button onclick="selectedDetailColor='${c.name}'; renderView('product')"
+                            class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full border text-xs font-medium transition-all ${selectedDetailColor === c.name ? 'border-charcoal bg-oat font-bold' : 'border-stone bg-ivory hover:bg-oat/50'}">
+                      <span class="w-3.5 h-3.5 rounded-full border border-charcoal/25" style="background-color:${c.hex}"></span>
+                      <span>${c.name}</span>
+                    </button>
+                  `).join('')}
+                </div>
+              </div>
+
+              <!-- Size Selector + Size Guide -->
+              <div class="space-y-2.5">
+                <div class="flex items-center justify-between text-xs">
+                  <span class="font-bold uppercase tracking-wider text-charcoal/70">Size</span>
+                  <button onclick="openSizeGuideModal()" class="underline text-umber font-semibold hover:text-charcoal">${t('size_guide')}</button>
+                </div>
+                <div class="grid grid-cols-5 gap-2">
+                  ${(p.sizes || []).map(s => `
+                    <button onclick="selectedDetailSize='${s}'; renderView('product')"
+                            class="py-2.5 rounded-xl border text-xs font-bold transition-all ${selectedDetailSize === s ? 'bg-charcoal text-ivory border-charcoal' : 'bg-ivory border-stone text-charcoal hover:bg-oat'}">
+                      ${s}
+                    </button>
+                  `).join('')}
+                </div>
+              </div>
+
+              <!-- Action Buttons -->
+              <div class="space-y-3 pt-2">
+                <button onclick="addToCart('${p.id}', '${selectedDetailSize}', '${selectedDetailColor}')" ${soldOut ? 'disabled' : ''}
+                        class="w-full py-4 rounded-full bg-charcoal hover:bg-umber text-ivory text-xs font-bold uppercase tracking-[0.22em] transition-colors disabled:opacity-40">
+                  ${soldOut ? t('out_of_stock') : `${t('add_to_bag')} — $${getEffectivePrice(p)}`}
+                </button>
+
+                <div class="grid grid-cols-2 gap-3">
+                  <button onclick="toggleWishlist('${p.id}')" class="py-3 rounded-full border border-stone bg-ivory hover:bg-oat text-xs font-semibold text-charcoal transition-colors">
+                    ${isWished ? '♥ Saved' : '♡ Save to Wishlist'}
+                  </button>
+                  <a href="https://wa.me/96170432891?text=${encodeURIComponent(`Hello Orova Studio! Could you help me with sizing for the ${getProductName(p)}?`)}" target="_blank" rel="noopener"
+                     class="py-3 rounded-full border border-stone bg-ivory hover:bg-oat text-xs font-semibold text-charcoal text-center transition-colors">
+                    Ask Stylist on WhatsApp
+                  </a>
+                </div>
+              </div>
+
+              <!-- Studio Delivery Assurance -->
+              <div class="bg-oat/60 rounded-2xl p-4 space-y-1.5 text-xs text-charcoal/75">
+                <p>✦ Same-day courier available across Greater Beirut</p>
+                <p>✦ Complimentary 14-day size exchange at our Mar Mikhael store</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Related Products -->
+          <section class="border-t border-stone/60 pt-14 space-y-8">
+            <h2 class="font-editorial text-3xl sm:text-4xl font-normal text-charcoal">${t('related_title')}</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7">
+              ${related.map(getProductCardHTML).join('')}
+            </div>
+          </section>
+        </div>
+      `;
+    }
+
+    // -------------------- CHECKOUT & ORDER CONFIRMATION PAGE --------------------
+    function getCheckoutHTML() {
+      const fin = getCartFinancials();
+
+      if (lastOrderConfirmation) {
+        const o = lastOrderConfirmation;
+        const waText = encodeURIComponent(`Hello Orova Studio! New Order ${o.ref} from ${o.customerName} (${o.city}) — Total: $${o.total}. Items: ${o.itemsSummary}`);
+        return `
+          <div class="view-panel max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-8">
+            <div class="bg-ivory border border-stone rounded-3xl p-8 sm:p-12 space-y-6 shadow-sm">
+              <div class="flex flex-wrap items-center justify-between gap-3 border-b border-stone/60 pb-5">
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-[0.24em] text-umber">Order Confirmed</span>
+                  <h1 class="font-editorial text-4xl font-normal text-charcoal mt-1">Thank You, ${o.customerName}</h1>
+                </div>
+                <span class="px-4 py-1.5 rounded-full bg-charcoal text-ivory text-xs font-bold tracking-wider">${o.ref}</span>
+              </div>
+
+              <p class="text-sm text-charcoal/75 leading-relaxed">
+                Your order has been received by our Mar Mikhael studio team and dispatched to <strong>hello@orova.example</strong>.
+              </p>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-cream rounded-2xl p-5 text-xs space-y-1">
+                <div><span class="text-umber font-semibold block">Delivery Destination</span><span class="font-bold text-charcoal">${o.city} — ${o.address}</span></div>
+                <div><span class="text-umber font-semibold block">Shipping & Payment</span><span class="font-bold text-charcoal">${o.deliveryMethod} • ${o.paymentMethod}</span></div>
+                <div class="sm:col-span-2 pt-2 border-t border-stone/50"><span class="text-umber font-semibold block">Order Summary</span><span class="font-medium text-charcoal">${o.itemsSummary}</span></div>
+                <div class="sm:col-span-2 pt-2 border-t border-stone/50 flex justify-between text-sm font-bold text-charcoal">
+                  <span>Total Charged</span>
+                  <span>$${o.total}</span>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap gap-3 pt-2">
+                <a href="https://wa.me/96170432891?text=${waText}" target="_blank" rel="noopener"
+                   class="px-6 py-3.5 rounded-full bg-charcoal hover:bg-umber text-ivory text-xs font-bold uppercase tracking-widest transition-colors">
+                  Send Receipt via WhatsApp
+                </a>
+                <button onclick="lastOrderConfirmation=null; navigateTo('shop')" class="px-6 py-3.5 rounded-full border border-stone hover:bg-oat text-xs font-semibold uppercase tracking-wider">
+                  Continue Shopping
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      if (cartData.length === 0) {
+        return `
+          <div class="view-panel max-w-2xl mx-auto px-4 py-24 text-center space-y-5">
+            <h1 class="font-editorial text-4xl text-charcoal">Your shopping bag is empty.</h1>
+            <button onclick="navigateTo('shop')" class="px-8 py-3.5 rounded-full bg-charcoal text-ivory text-xs font-bold uppercase tracking-widest">${t('shop_now')}</button>
+          </div>
+        `;
+      }
+
+      return `
+        <div class="view-panel max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-8">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-[0.24em] text-umber">OROVA STUDIO CHECKOUT</span>
+            <h1 class="font-editorial text-4xl sm:text-5xl font-normal text-charcoal mt-1">Complete Your Order</h1>
+          </div>
+
+          <form onsubmit="handleCheckoutSubmit(event)" class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+            <div class="lg:col-span-7 bg-ivory border border-stone rounded-3xl p-6 sm:p-8 space-y-5">
+              <h2 class="font-editorial text-2xl font-semibold text-charcoal border-b border-stone/60 pb-3">Delivery Details</h2>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold text-charcoal/80 mb-1.5">Full Name *</label>
+                  <input type="text" id="chkName" required placeholder="e.g. Nour Haddad" class="w-full px-4 py-3 rounded-xl bg-cream border border-stone text-sm" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-charcoal/80 mb-1.5">Phone Number *</label>
+                  <input type="tel" id="chkPhone" required dir="ltr" placeholder="+961 70 432 891" class="w-full px-4 py-3 rounded-xl bg-cream border border-stone text-sm" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold text-charcoal/80 mb-1.5">Email Address *</label>
+                  <input type="email" id="chkEmail" required placeholder="client@example.com" class="w-full px-4 py-3 rounded-xl bg-cream border border-stone text-sm" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-charcoal/80 mb-1.5">City / Area *</label>
+                  <select id="chkCity" class="w-full px-4 py-3 rounded-xl bg-cream border border-stone text-sm">
+                    <option value="Beirut (Mar Mikhael / Ashrafieh)">Beirut (Mar Mikhael / Ashrafieh)</option>
+                    <option value="Beirut (Hamra / Verdun)">Beirut (Hamra / Verdun)</option>
+                    <option value="Dbayeh / Metn">Dbayeh / Metn</option>
+                    <option value="Jounieh / Keserwan">Jounieh / Keserwan</option>
+                    <option value="Saida / South Lebanon">Saida / South Lebanon</option>
+                    <option value="Tripoli / North Lebanon">Tripoli / North Lebanon</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-charcoal/80 mb-1.5">Street Address & Building *</label>
+                <input type="text" id="chkAddress" required placeholder="Street name, building, floor..." class="w-full px-4 py-3 rounded-xl bg-cream border border-stone text-sm" />
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold text-charcoal/80 mb-1.5">Delivery Method *</label>
+                  <select id="chkDelivery" onchange="updateCheckoutTotalDisplay()" class="w-full px-4 py-3 rounded-xl bg-cream border border-stone text-sm">
+                    <option value="4" data-label="Standard Lebanon Courier ($4)">Standard Lebanon Courier ($4)</option>
+                    <option value="8" data-label="Same-Day Beirut Express ($8)">Same-Day Beirut Express ($8)</option>
+                    <option value="0" data-label="In-Store Pickup — Mar Mikhael (Free)">In-Store Pickup — Mar Mikhael (Free)</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-charcoal/80 mb-1.5">Payment Method *</label>
+                  <select id="chkPayment" class="w-full px-4 py-3 rounded-xl bg-cream border border-stone text-sm">
+                    <option value="Cash on Delivery (USD / LBP)">Cash on Delivery (USD / LBP)</option>
+                    <option value="Whish Money / OMT Transfer">Whish Money / OMT Transfer</option>
+                    <option value="Card on Delivery">Card on Delivery</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-charcoal/80 mb-1.5">Order Notes (Optional)</label>
+                <textarea id="chkNotes" rows="2" placeholder="Gift note, preferred delivery time, or landmarks..." class="w-full px-4 py-3 rounded-xl bg-cream border border-stone text-sm"></textarea>
+              </div>
+            </div>
+
+            <!-- Order Summary -->
+            <div class="lg:col-span-5 bg-ivory border border-stone rounded-3xl p-6 sm:p-8 space-y-5">
+              <h2 class="font-editorial text-2xl font-semibold text-charcoal border-b border-stone/60 pb-3">Order Summary</h2>
+              <div class="space-y-3 text-xs">
+                ${cartData.map(item => {
+                  const prod = productsData.find(p => p.id === item.productId);
+                  if (!prod) return '';
+                  return `
+                    <div class="flex justify-between gap-2">
+                      <span class="text-charcoal/80">${item.qty}x ${getProductName(prod)} (${item.size}, ${item.color})</span>
+                      <span class="font-bold text-charcoal">$${(getEffectivePrice(prod) * item.qty).toLocaleString()}</span>
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+
+              <div class="border-t border-stone/60 pt-4 space-y-2 text-sm">
+                <div class="flex justify-between text-charcoal/75">
+                  <span>Subtotal</span>
+                  <span>$${fin.subtotal.toLocaleString()}</span>
+                </div>
+                ${fin.discountAmt > 0 ? `
+                  <div class="flex justify-between text-umber font-semibold">
+                    <span>Promo (${appliedPromoCode})</span>
+                    <span>−$${fin.discountAmt.toLocaleString()}</span>
+                  </div>
+                ` : ''}
+                <div class="flex justify-between text-charcoal/75">
+                  <span>Delivery</span>
+                  <span id="chkShippingDisplay">$4</span>
+                </div>
+                <div class="flex justify-between text-lg font-bold text-charcoal pt-2 border-t border-stone/60">
+                  <span>Total</span>
+                  <span id="chkGrandTotalDisplay">$${(fin.afterDiscount + 4).toLocaleString()}</span>
+                </div>
+              </div>
+
+              <button type="submit" class="w-full py-4 rounded-full bg-charcoal hover:bg-umber text-ivory text-xs font-bold uppercase tracking-[0.22em] transition-colors">
+                Place Order
+              </button>
+            </div>
+          </form>
+        </div>
+      `;
+    }
+
+    function updateCheckoutTotalDisplay() {
+      const sel = document.getElementById('chkDelivery');
+      if (!sel) return;
+      const ship = Number(sel.value || 0);
+      const fin = getCartFinancials();
+      const sEl = document.getElementById('chkShippingDisplay');
+      const tEl = document.getElementById('chkGrandTotalDisplay');
+      if (sEl) sEl.textContent = ship === 0 ? 'Free' : `$${ship}`;
+      if (tEl) tEl.textContent = `$${(fin.afterDiscount + ship).toLocaleString()}`;
+    }
+
+    function handleCheckoutSubmit(e) {
+      e.preventDefault();
+      const sel = document.getElementById('chkDelivery');
+      const shipCost = Number(sel.value || 0);
+      const shipLabel = sel.options[sel.selectedIndex].getAttribute('data-label');
+      const fin = getCartFinancials();
+
+      const summaryParts = [];
+      cartData.forEach(item => {
+        const prod = productsData.find(p => p.id === item.productId);
+        if (prod) {
+          summaryParts.push(`${item.qty}x ${prod.nameEn} (${item.size}/${item.color})`);
+          prod.stock = Math.max(0, Number(prod.stock) - item.qty);
+        }
+      });
+
+      const orderObj = {
+        ref: 'ORV-' + Math.floor(1000 + Math.random() * 9000),
+        customerName: document.getElementById('chkName').value.trim(),
+        phone: document.getElementById('chkPhone').value.trim(),
+        email: document.getElementById('chkEmail').value.trim(),
+        city: document.getElementById('chkCity').value,
+        address: document.getElementById('chkAddress').value.trim(),
+        deliveryMethod: shipLabel,
+        paymentMethod: document.getElementById('chkPayment').value,
+        notes: document.getElementById('chkNotes').value.trim(),
+        itemsSummary: summaryParts.join(', '),
+        total: fin.afterDiscount + shipCost,
+        status: 'Processing',
+        date: new Date().toISOString().split('T')[0]
+      };
+
+      ordersData.unshift(orderObj);
+      cartData = [];
+      appliedPromoCode = '';
+      lastOrderConfirmation = orderObj;
+      persistAll();
+      updateBadges();
+      renderView('checkout');
+      showToast('Order Confirmed', `${orderObj.ref} saved to Studio Admin.`);
+    }
+
+    // -------------------- ABOUT US PAGE --------------------
+    function getAboutHTML() {
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-16">
+          <div class="max-w-3xl space-y-3">
+            <span class="text-[11px] font-bold uppercase tracking-[0.24em] text-umber">MAR MIKHAEL, BEIRUT</span>
+            <h1 class="font-editorial text-5xl sm:text-6xl font-normal text-charcoal leading-tight">
+              ${currentLang === 'ar' ? 'قصتنا وفلسفة التصميم' : 'Quiet Confidence. Intentional Wardrobe.'}
+            </h1>
+            <p class="text-sm sm:text-base text-charcoal/75 leading-relaxed">
+              ${currentLang === 'ar'
+                ? 'تأسس أوروفا ستوديو في حي مار مخايل النابض بالإبداع في بيروت، ليقدّم قطعاً يومية تجمع بين البساطة المعمارية والخامات الطبيعية المريحة.'
+                : 'Founded in the creative heart of Mar Mikhael, Beirut, Orova Studio was created to bridge effortless everyday comfort with refined architectural tailoring.'}
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center bg-ivory border border-stone rounded-3xl p-7 sm:p-12">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1100&q=85" alt="Orova Studio Flagship Space" class="rounded-2xl h-80 w-full object-cover" />
+            <div class="space-y-4">
+              <span class="text-[11px] font-bold uppercase tracking-[0.24em] text-umber">OUR PHILOSOPHY</span>
+              <h2 class="font-editorial text-3xl sm:text-4xl font-normal text-charcoal">Designed to Outlast Seasons</h2>
+              <p class="text-sm text-charcoal/75 leading-relaxed">
+                We work in neutral, mix-and-match palettes—warm cream, charcoal black, and muted umber—so every shirt, knit, trouser, and tote integrates seamlessly into your existing wardrobe.
+              </p>
+              <div class="grid grid-cols-2 gap-4 pt-2 text-xs">
+                <div class="bg-cream rounded-2xl p-4">
+                  <span class="font-bold text-charcoal block mb-1">Natural Fabrics</span>
+                  <span class="text-charcoal/65">European flax linen, heavyweight organic cotton, and supple leathers.</span>
+                </div>
+                <div class="bg-cream rounded-2xl p-4">
+                  <span class="font-bold text-charcoal block mb-1">Small-Batch Runs</span>
+                  <span class="text-charcoal/65">Thoughtful quantities to minimize waste and preserve garment quality.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // -------------------- CONTACT US PAGE --------------------
+    function getContactHTML() {
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-12">
+          <div class="space-y-2">
+            <span class="text-[11px] font-bold uppercase tracking-[0.24em] text-umber">VISIT OR REACH OUT</span>
+            <h1 class="font-editorial text-5xl sm:text-6xl font-normal text-charcoal">${t('nav_contact')}</h1>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-5 space-y-6">
+              <div class="bg-ivory border border-stone rounded-3xl p-7 space-y-3.5 text-sm">
+                <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-umber">Flagship Atelier</span>
+                <h2 class="font-editorial text-3xl text-charcoal">Mar Mikhael, Beirut</h2>
+                <p class="text-charcoal/75">Armenia Street, Mar Mikhael, Beirut, Lebanon</p>
+                <p class="text-charcoal/75">Mon–Sat: 10 AM – 8 PM • Sun: 12 PM – 6 PM</p>
+                <p><a href="tel:+96170432891" dir="ltr" class="font-bold text-charcoal hover:underline">+961 70 432 891</a></p>
+                <p><a href="mailto:hello@orova.example" class="text-umber font-semibold hover:underline">hello@orova.example</a></p>
+                <p><a href="https://instagram.com/orovastudio" target="_blank" rel="noopener" class="text-charcoal font-semibold hover:underline">@orovastudio</a></p>
+                <a href="https://wa.me/96170432891" target="_blank" rel="noopener" class="inline-block w-full text-center py-3 rounded-full bg-charcoal hover:bg-umber text-ivory text-xs font-bold uppercase tracking-widest mt-2 transition-colors">
+                  Message on WhatsApp
+                </a>
+              </div>
+
+              <div class="h-64 rounded-3xl overflow-hidden border border-stone">
+                <iframe title="Orova Studio Mar Mikhael Beirut Map"
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=35.5150%2C33.8920%2C35.5350%2C33.9040&layer=mapnik&marker=33.8980%2C35.5250"
+                        class="w-full h-full" loading="lazy"></iframe>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 bg-ivory border border-stone rounded-3xl p-7 sm:p-10">
+              <h2 class="font-editorial text-3xl text-charcoal mb-6">Send a Studio Inquiry</h2>
+              <form onsubmit="event.preventDefault(); this.reset(); showToast('Message Sent', 'Our Mar Mikhael client team will reply shortly.');" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-bold text-charcoal/80 mb-1.5">Full Name *</label>
+                    <input type="text" required class="w-full px-4 py-3 rounded-xl bg-cream border border-stone text-sm" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold text-charcoal/80 mb-1.5">Email *</label>
+                    <input type="email" required class="w-full px-4 py-3 rounded-xl bg-cream border border-stone text-sm" />
+                  </div>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-charcoal/80 mb-1.5">Subject</label>
+                  <input type="text" value="Sizing / Availability Inquiry" class="w-full px-4 py-3 rounded-xl bg-cream border border-stone text-sm" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-charcoal/80 mb-1.5">Message *</label>
+                  <textarea rows="4" required class="w-full px-4 py-3 rounded-xl bg-cream border border-stone text-sm"></textarea>
+                </div>
+                <button type="submit" class="px-8 py-4 rounded-full bg-charcoal hover:bg-umber text-ivory text-xs font-bold uppercase tracking-[0.2em] transition-colors">
+                  Send Message
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 8. OWNER ADMIN DASHBOARD (PRODUCTS, PRICES, STOCK, ORDERS, PROMOS, BANNERS)
+    // =========================================================================
+    function getAdminHTML() {
+      return `
+        <div class="view-panel max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-12">
+          <div class="bg-charcoal text-ivory rounded-3xl p-7 sm:p-9 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-[0.24em] text-umber-light">OROVA STUDIO MANAGEMENT</span>
+              <h1 class="font-editorial text-4xl sm:text-5xl font-normal mt-1">Store Owner Admin Dashboard</h1>
+              <p class="text-xs sm:text-sm text-ivory/70 mt-1">Manage catalog products, prices, sizes, colors, stock, homepage banners, discount codes, and customer orders.</p>
+            </div>
+            <button onclick="resetOrovaDemo()" class="px-4 py-2.5 rounded-full bg-white/10 hover:bg-ivory hover:text-charcoal text-xs font-semibold transition-colors">
+              Reset Demo Data
+            </button>
+          </div>
+
+          <!-- 1. HOMEPAGE BANNERS MANAGER -->
+          <form onsubmit="handleSaveBanners(event)" class="bg-ivory border border-stone rounded-3xl p-7 space-y-4">
+            <h2 class="font-editorial text-3xl text-charcoal">Homepage & Announcement Banners</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+              <div class="md:col-span-2">
+                <label class="font-bold block mb-1">Top Announcement Bar</label>
+                <input type="text" id="admAnnounce" value="${bannersData.announcement}" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-stone" />
+              </div>
+              <div>
+                <label class="font-bold block mb-1">Hero Campaign Headline</label>
+                <input type="text" id="admHeroTitle" value="${bannersData.heroTitle}" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-stone" />
+              </div>
+              <div>
+                <label class="font-bold block mb-1">Promo Banner Headline</label>
+                <input type="text" id="admPromoTitle" value="${bannersData.promoTitle}" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-stone" />
+              </div>
+            </div>
+            <button type="submit" class="px-6 py-3 rounded-full bg-charcoal hover:bg-umber text-ivory text-xs font-bold uppercase tracking-wider">Save Banners</button>
+          </form>
+
+          <!-- 2. ADD NEW PRODUCT -->
+          <form onsubmit="handleAddProduct(event)" class="bg-ivory border border-stone rounded-3xl p-7 space-y-5">
+            <h2 class="font-editorial text-3xl text-charcoal">Add New Product</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
+              <div>
+                <label class="font-bold block mb-1">Product Name (EN) *</label>
+                <input type="text" id="admProdEn" required placeholder="e.g. Wool Trench Coat" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-stone" />
+              </div>
+              <div>
+                <label class="font-bold block mb-1">Product Name (AR)</label>
+                <input type="text" id="admProdAr" placeholder="معطف صوف طويل" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-stone" />
+              </div>
+              <div>
+                <label class="font-bold block mb-1">Price ($) *</label>
+                <input type="number" id="admProdPrice" required value="80" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-stone" />
+              </div>
+              <div>
+                <label class="font-bold block mb-1">Initial Stock *</label>
+                <input type="number" id="admProdStock" required value="15" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-stone" />
+              </div>
+              <div>
+                <label class="font-bold block mb-1">Category</label>
+                <select id="admProdCat" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-stone">
+                  <option value="Tops">Tops</option>
+                  <option value="Bottoms">Bottoms</option>
+                  <option value="Jackets">Jackets</option>
+                  <option value="Dresses">Dresses</option>
+                  <option value="Shoes">Shoes</option>
+                  <option value="Accessories">Accessories</option>
+                </select>
+              </div>
+              <div>
+                <label class="font-bold block mb-1">Collection</label>
+                <select id="admProdGender" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-stone">
+                  <option value="Women">Women</option>
+                  <option value="Men">Men</option>
+                  <option value="Unisex">Unisex</option>
+                </select>
+              </div>
+              <div>
+                <label class="font-bold block mb-1">Sizes (comma separated)</label>
+                <input type="text" id="admProdSizes" value="XS, S, M, L" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-stone" />
+              </div>
+              <div>
+                <label class="font-bold block mb-1">Color Name</label>
+                <input type="text" id="admProdColor" value="Warm Cream" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-stone" />
+              </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+              <div>
+                <label class="font-bold block mb-1">Photograph URL</label>
+                <input type="url" id="admProdImgUrl" value="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=85" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-stone" />
+              </div>
+              <div>
+                <label class="font-bold block mb-1">Or Upload Local Photograph</label>
+                <input type="file" id="admProdImgFile" accept="image/*" class="w-full px-3.5 py-2 rounded-xl bg-cream border border-stone" />
+              </div>
+            </div>
+            <button type="submit" class="px-7 py-3.5 rounded-full bg-charcoal hover:bg-umber text-ivory text-xs font-bold uppercase tracking-wider">+ Publish Product</button>
+          </form>
+
+          <!-- 3. CATALOG INVENTORY CONTROLS -->
+          <div class="space-y-4">
+            <h2 class="font-editorial text-3xl text-charcoal">Catalog Inventory (${productsData.length})</h2>
+            <div class="space-y-3">
+              ${productsData.map((p, idx) => `
+                <div class="bg-ivory border border-stone rounded-2xl p-4 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                  <div class="flex items-center gap-4">
+                    <img src="${p.images[0]}" alt="${p.nameEn}" class="w-14 h-16 rounded-xl object-cover bg-oat shrink-0" />
+                    <div>
+                      <p class="font-editorial text-xl font-semibold text-charcoal">${p.nameEn}</p>
+                      <p class="text-xs text-umber">${p.gender} • ${p.category} • Sizes: ${(p.sizes || []).join(', ')}</p>
+                    </div>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-2.5 text-xs">
+                    <label class="flex items-center gap-1">Price $
+                      <input type="number" value="${p.price}" onchange="productsData[${idx}].price=Number(this.value); persistAll(); showToast('Updated', 'Price saved.');"
+                             class="w-20 px-2 py-1.5 rounded-lg bg-cream border border-stone font-bold" />
+                    </label>
+                    <label class="flex items-center gap-1">Stock
+                      <input type="number" value="${p.stock}" onchange="productsData[${idx}].stock=Number(this.value); persistAll(); showToast('Updated', 'Stock count saved.');"
+                             class="w-16 px-2 py-1.5 rounded-lg bg-cream border border-stone font-bold" />
+                    </label>
+                    <button onclick="productsData[${idx}].isNew=!productsData[${idx}].isNew; persistAll(); renderView('admin');"
+                            class="px-3 py-1.5 rounded-full font-semibold ${p.isNew ? 'bg-charcoal text-ivory' : 'bg-oat text-charcoal'}">
+                      ${p.isNew ? '★ New' : '☆ New'}
+                    </button>
+                    <button onclick="productsData[${idx}].isBestSeller=!productsData[${idx}].isBestSeller; persistAll(); renderView('admin');"
+                            class="px-3 py-1.5 rounded-full font-semibold ${p.isBestSeller ? 'bg-umber text-ivory' : 'bg-oat text-charcoal'}">
+                      ${p.isBestSeller ? '★ Featured' : '☆ Feature'}
+                    </button>
+                    <button onclick="productsData.splice(${idx},1); persistAll(); renderView('admin'); showToast('Deleted', 'Product removed.');"
+                            class="px-3 py-1.5 rounded-full bg-rose-100 text-rose-900 font-semibold">
+                      Delete
+                    </button>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <!-- 4. DISCOUNT CODES & CUSTOMER ORDERS -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-5 bg-ivory border border-stone rounded-3xl p-6 space-y-4">
+              <h3 class="font-editorial text-2xl text-charcoal">Discount Codes</h3>
+              <form onsubmit="handleAddPromo(event)" class="flex gap-2 text-xs">
+                <input type="text" id="newPromoCode" required placeholder="CODE (e.g. VIP20)" class="flex-1 px-3 py-2 rounded-xl bg-cream border border-stone uppercase" />
+                <input type="number" id="newPromoPct" required min="1" max="90" value="15" class="w-20 px-3 py-2 rounded-xl bg-cream border border-stone" />
+                <button type="submit" class="px-4 py-2 rounded-xl bg-charcoal text-ivory font-bold">Add</button>
+              </form>
+              <div class="space-y-2 text-xs">
+                ${promosData.map((pr, i) => `
+                  <div class="flex items-center justify-between bg-cream rounded-xl p-3">
+                    <span class="font-bold">${pr.code} — ${pr.discount}% OFF</span>
+                    <button onclick="promosData.splice(${i},1); persistAll(); renderView('admin');" class="text-rose-700 font-semibold">Remove</button>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 bg-ivory border border-stone rounded-3xl p-6 space-y-4">
+              <h3 class="font-editorial text-2xl text-charcoal">Customer Orders (${ordersData.length})</h3>
+              <div class="space-y-3 text-xs">
+                ${ordersData.map((o, i) => `
+                  <div class="bg-cream rounded-2xl p-4 space-y-1.5">
+                    <div class="flex items-center justify-between">
+                      <span class="font-bold text-charcoal">${o.ref} • ${o.customerName} ($${o.total})</span>
+                      <select onchange="ordersData[${i}].status=this.value; persistAll(); showToast('Order Status Updated', '${o.ref}: ' + this.value);"
+                              class="px-2.5 py-1 rounded-lg bg-ivory border border-stone font-semibold">
+                        <option value="Processing" ${o.status === 'Processing' ? 'selected' : ''}>Processing</option>
+                        <option value="Shipped" ${o.status === 'Shipped' ? 'selected' : ''}>Shipped</option>
+                        <option value="Delivered" ${o.status === 'Delivered' ? 'selected' : ''}>Delivered</option>
+                      </select>
+                    </div>
+                    <p class="text-charcoal/75">${o.itemsSummary}</p>
+                    <p class="text-umber">${o.city} • ${o.phone} • ${o.paymentMethod}</p>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function handleSaveBanners(e) {
+      e.preventDefault();
+      bannersData.announcement = document.getElementById('admAnnounce').value.trim();
+      bannersData.heroTitle = document.getElementById('admHeroTitle').value.trim();
+      bannersData.promoTitle = document.getElementById('admPromoTitle').value.trim();
+      persistAll();
+      applyLanguage();
+      showToast('Banners Updated', 'Storefront headlines saved.');
+    }
+
+    function handleAddProduct(e) {
+      e.preventDefault();
+      const nameEn = document.getElementById('admProdEn').value.trim();
+      const nameAr = document.getElementById('admProdAr').value.trim() || nameEn;
+      const price = Number(document.getElementById('admProdPrice').value);
+      const stock = Number(document.getElementById('admProdStock').value);
+      const category = document.getElementById('admProdCat').value;
+      const gender = document.getElementById('admProdGender').value;
+      const sizes = document.getElementById('admProdSizes').value.split(',').map(s => s.trim()).filter(Boolean);
+      const colorName = document.getElementById('admProdColor').value.trim() || 'Warm Cream';
+      const urlVal = document.getElementById('admProdImgUrl').value.trim() || 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=85';
+      const fileEl = document.getElementById('admProdImgFile');
+
+      const finalize = (imgSrc) => {
+        productsData.unshift({
+          id: 'orv-' + Date.now(),
+          nameEn,
+          nameAr,
+          price,
+          salePrice: null,
+          gender,
+          category,
+          isNew: true,
+          isBestSeller: true,
+          stock,
+          sizes: sizes.length ? sizes : ['S', 'M', 'L'],
+          colors: [{ name: colorName, hex: '#DFD5C7' }],
+          images: [imgSrc],
+          descEn: `${nameEn} crafted for effortless everyday wear in Mar Mikhael, Beirut.`,
+          descAr: `${nameAr} بتصميم عصري أنيق من أوروفا ستوديو بيروت.`
+        });
+        persistAll();
+        renderView('admin');
+        showToast('Product Published', `${nameEn} added to catalog.`);
+      };
+
+      if (fileEl && fileEl.files && fileEl.files[0]) {
+        const reader = new FileReader();
+        reader.onload = ev => finalize(ev.target.result);
+        reader.readAsDataURL(fileEl.files[0]);
+      } else {
+        finalize(urlVal);
+      }
+    }
+
+    function handleAddPromo(e) {
+      e.preventDefault();
+      const code = document.getElementById('newPromoCode').value.trim().toUpperCase();
+      const discount = Number(document.getElementById('newPromoPct').value);
+      promosData.push({ code, discount, active: true });
+      persistAll();
+      renderView('admin');
+      showToast('Promo Created', `${code} (${discount}% off) is now active.`);
+    }
+
+    function resetOrovaDemo() {
+      productsData = JSON.parse(JSON.stringify(DEFAULT_PRODUCTS));
+      bannersData = JSON.parse(JSON.stringify(DEFAULT_BANNERS));
+      promosData = JSON.parse(JSON.stringify(DEFAULT_PROMOS));
+      persistAll();
+      applyLanguage();
+      renderView('admin');
+      showToast('Studio Reset', 'Default Orova Studio catalog restored.');
+    }
+
+    // =========================================================================
+    // 9. TOAST & BOOTSTRAP
+    // =========================================================================
+    function showToast(title, msg) {
+      const box = document.getElementById('toastBox');
+      document.getElementById('toastTitle').textContent = title;
+      document.getElementById('toastMsg').textContent = msg;
+      box.classList.remove('opacity-0', 'translate-y-[-10px]', 'pointer-events-none');
+      clearTimeout(window._orvToast);
+      window._orvToast = setTimeout(() => {
+        box.classList.add('opacity-0', 'translate-y-[-10px]', 'pointer-events-none');
+      }, 3400);
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      applyLanguage();
+      renderView('home');
+    });
+  </script>
+
+<!-- SiteUp Digital watermark -->
+<div aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2147483646;background-image:url(&quot;data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='360' height='240'><text x='50%' y='50%' text-anchor='middle' dominant-baseline='middle' transform='rotate(-24 180 120)' font-family='Arial,Helvetica,sans-serif' font-size='22' font-weight='700' letter-spacing='3' fill='%23808080' fill-opacity='0.16'>SiteUp Digital</text></svg>&quot;);background-repeat:repeat;"></div>
+<div aria-hidden="true" style="position:fixed;left:12px;bottom:12px;pointer-events:none;z-index:2147483647;padding:6px 12px;border-radius:999px;background:rgba(17,17,17,.72);color:#fff;font:600 11px/1 Arial,Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase;">Template by SiteUp Digital</div>
+</body>
+</html>
