@@ -1,0 +1,3250 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SiteUp Digital | Website Development, AI Chatbots & Digital Services in Lebanon</title>
+  <meta name="description" content="SiteUp Digital in Lebanon — Website development, AI chatbots, social media content, Google Business Profile setup, branding, website maintenance, booking systems, portfolio demonstrations, and community forum." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#070709" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="SiteUp Digital | Digital Agency in Lebanon" />
+  <meta property="og:description" content="Official website for SiteUp Digital in Lebanon: services, concept website demonstrations, business policies, FAQ, inquiry form, and community forum." />
+
+  <!-- Typography: Plus Jakarta Sans, JetBrains Mono (EN) + Cairo & IBM Plex Sans Arabic (AR) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#070709',
+            surface: '#0E0E12',
+            card: '#131318',
+            elevated: '#18181F',
+            gold: {
+              DEFAULT: '#C9A45C',
+              bright: '#DFBE78',
+              dim: 'rgba(201, 164, 92, 0.14)'
+            },
+            ash: '#9898A4'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    body {
+      background-color: #070709;
+      color: #F5F5F7;
+      overflow-x: hidden;
+    }
+
+    html[lang="en"] body {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    }
+
+    html[lang="ar"] body {
+      font-family: 'IBM Plex Sans Arabic', 'Cairo', system-ui, sans-serif;
+    }
+
+    .mono {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .ambient-glow {
+      background:
+        radial-gradient(65% 42% at 50% -8%, rgba(201, 164, 92, 0.12) 0%, rgba(7, 7, 9, 0) 75%),
+        radial-gradient(38% 30% at 88% 14%, rgba(255, 255, 255, 0.025) 0%, rgba(7, 7, 9, 0) 70%);
+    }
+
+    .surface-card {
+      position: relative;
+      background: linear-gradient(180deg, rgba(22, 22, 28, 0.86) 0%, rgba(13, 13, 18, 0.96) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      transition: transform 280ms var(--ease-out), border-color 280ms var(--ease-out), box-shadow 280ms var(--ease-out);
+      overflow: hidden;
+    }
+
+    .surface-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(
+        380px circle at var(--mx, 50%) var(--my, 50%),
+        rgba(201, 164, 92, 0.11),
+        transparent 65%
+      );
+      opacity: 0;
+      transition: opacity 280ms ease;
+      pointer-events: none;
+    }
+
+    .surface-card:hover::before {
+      opacity: 1;
+    }
+
+    .surface-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(201, 164, 92, 0.48);
+      box-shadow: 0 18px 36px -18px rgba(0, 0, 0, 0.85);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(12px);
+      transition: opacity 420ms var(--ease-out), transform 420ms var(--ease-out);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* SiteUp Logo Lockup: Capital S and U, "Site" white, "Up." gold, small grey DIGITAL AGENCY subtitle, no icon */
+    .siteup-logo {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-start;
+      line-height: 1;
+      text-decoration: none;
+      user-select: none;
+    }
+
+    .siteup-logo-wordmark {
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: #FFFFFF;
+    }
+
+    .siteup-logo-wordmark .up-accent {
+      color: #C9A45C;
+    }
+
+    .siteup-logo-sub {
+      font-family: 'Plus Jakarta Sans', 'Cairo', sans-serif;
+      font-weight: 600;
+      font-size: 9px;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: #8E8E98;
+      margin-top: 4px;
+    }
+
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #070709; }
+    ::-webkit-scrollbar-thumb { background: #26262E; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #C9A45C; }
+
+    /* Crisp black text when text is selected over gold highlight */
+    ::selection {
+      background-color: #C9A45C;
+      color: #000000;
+      -webkit-text-fill-color: #000000;
+    }
+
+    ::-moz-selection {
+      background-color: #C9A45C;
+      color: #000000;
+    }
+  </style>
+</head>
+<body id="top" class="ambient-glow min-h-screen flex flex-col justify-between antialiased selection:bg-[#C9A45C] selection:text-black">
+
+  <!-- ===================================================================== -->
+  <!-- 1. NAVIGATION BAR                                                     -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-obsidian/90 backdrop-blur-md border-b border-white/[0.08]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 h-18 py-3 flex items-center justify-between gap-3">
+      <!-- Brand Logo (Exact identity: Site in white, Up. in gold, grey DIGITAL AGENCY subtitle) -->
+      <a href="#top" class="siteup-logo shrink-0" aria-label="SiteUp Digital Home">
+        <span class="siteup-logo-wordmark text-xl sm:text-2xl">Site<span class="up-accent">Up.</span></span>
+        <span class="siteup-logo-sub" data-i18n="logo_sub">DIGITAL AGENCY</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden xl:flex items-center gap-5 text-xs font-medium text-ash" aria-label="Primary Navigation">
+        <a href="#top" class="hover:text-white transition-colors" data-i18n="nav_home">Home</a>
+        <a href="#about" class="hover:text-white transition-colors" data-i18n="nav_about">About</a>
+        <a href="#services" class="hover:text-white transition-colors" data-i18n="nav_services">Services</a>
+        <a href="#portfolio" class="hover:text-white transition-colors" data-i18n="nav_portfolio">Portfolio</a>
+        <a href="#how-it-works" class="hover:text-white transition-colors" data-i18n="nav_process">How It Works</a>
+        <a href="#policies" class="hover:text-white transition-colors" data-i18n="nav_policies">Policies</a>
+        <a href="#forum" class="hover:text-white transition-colors" data-i18n="nav_forum">Forum</a>
+        <a href="#faq" class="hover:text-white transition-colors" data-i18n="nav_faq">FAQ</a>
+        <a href="#contact" class="hover:text-white transition-colors" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <!-- Right Controls: Language Switcher + Primary Instagram CTA -->
+      <div class="flex items-center gap-2 sm:gap-2.5">
+        <div class="inline-flex items-center rounded-full bg-surface p-0.5 border border-white/10" role="group" aria-label="Language Switcher">
+          <button type="button" onclick="setLanguage('en')" data-lang-btn="en" class="lang-btn px-2.5 py-1 rounded-full mono text-[11px] font-semibold bg-gold text-obsidian transition-colors">
+            EN
+          </button>
+          <button type="button" onclick="setLanguage('ar')" data-lang-btn="ar" class="lang-btn px-2.5 py-1 rounded-full text-[11px] font-semibold text-ash hover:text-white transition-colors">
+            عربي
+          </button>
+        </div>
+
+        <a href="#" data-ig-link target="_blank" rel="noopener noreferrer"
+           class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gold hover:bg-gold-bright text-obsidian text-xs font-bold tracking-wide transition-colors">
+          <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+          <span data-ig-label data-i18n="cta_instagram">Message Us on Instagram</span>
+        </a>
+
+        <button type="button" onclick="toggleMobileNav()" aria-label="Toggle Menu"
+                class="xl:hidden p-2 rounded-lg bg-surface hover:bg-elevated border border-white/10 text-white">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileNav" class="hidden xl:hidden bg-surface border-t border-white/[0.08] px-4 py-4 space-y-2 text-xs">
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-1.5">
+        <a href="#top" onclick="closeMobileNav()" class="px-3 py-2 rounded-lg bg-obsidian text-white hover:text-gold" data-i18n="nav_home">Home</a>
+        <a href="#about" onclick="closeMobileNav()" class="px-3 py-2 rounded-lg bg-obsidian text-white hover:text-gold" data-i18n="nav_about">About</a>
+        <a href="#services" onclick="closeMobileNav()" class="px-3 py-2 rounded-lg bg-obsidian text-white hover:text-gold" data-i18n="nav_services">Services</a>
+        <a href="#portfolio" onclick="closeMobileNav()" class="px-3 py-2 rounded-lg bg-obsidian text-white hover:text-gold" data-i18n="nav_portfolio">Portfolio</a>
+        <a href="#how-it-works" onclick="closeMobileNav()" class="px-3 py-2 rounded-lg bg-obsidian text-white hover:text-gold" data-i18n="nav_process">How It Works</a>
+        <a href="#policies" onclick="closeMobileNav()" class="px-3 py-2 rounded-lg bg-obsidian text-white hover:text-gold" data-i18n="nav_policies">Policies</a>
+        <a href="#forum" onclick="closeMobileNav()" class="px-3 py-2 rounded-lg bg-obsidian text-white hover:text-gold" data-i18n="nav_forum">Forum</a>
+        <a href="#faq" onclick="closeMobileNav()" class="px-3 py-2 rounded-lg bg-obsidian text-white hover:text-gold" data-i18n="nav_faq">FAQ</a>
+        <a href="#contact" onclick="closeMobileNav()" class="px-3 py-2 rounded-lg bg-obsidian text-white hover:text-gold" data-i18n="nav_contact">Contact</a>
+      </div>
+      <div class="pt-2 flex flex-col sm:flex-row gap-2">
+        <a href="#" data-ig-link target="_blank" rel="noopener noreferrer"
+           class="flex-1 text-center py-2.5 px-4 rounded-xl bg-gold text-obsidian font-bold" data-ig-label data-i18n="cta_instagram">
+          Message Us on Instagram
+        </a>
+        <button type="button" onclick="closeMobileNav(); openInquiryModal();"
+                class="flex-1 py-2.5 px-4 rounded-xl bg-obsidian border border-white/15 text-white font-semibold" data-i18n="cta_project_brief">
+          Project Inquiry
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- =================================================================== -->
+    <!-- 2. HERO SECTION                                                     -->
+    <!-- =================================================================== -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 pt-12 sm:pt-18 pb-16">
+      <div class="surface-card rounded-3xl p-7 sm:p-11 lg:p-14 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-8 space-y-5">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-dim border border-gold/25">
+            <span class="mono text-[11px] font-semibold uppercase tracking-[0.18em] text-gold" data-i18n="hero_kicker">
+              SITEUP DIGITAL · LEBANON
+            </span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-[54px] font-extrabold tracking-tight text-white leading-[1.08]" data-i18n="hero_headline">
+            Websites, AI chatbots, and digital foundations built for clarity.
+          </h1>
+
+          <p class="text-sm sm:text-base text-ash leading-relaxed max-w-2xl" data-i18n="hero_desc">
+            SiteUp Digital is a digital agency based in Lebanon creating tailored websites, AI chatbots, social media content, Google Business Profile setups, branding assets, website maintenance, and booking workflows for businesses.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a href="#" data-ig-link target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-gold hover:bg-gold-bright text-obsidian text-xs sm:text-sm font-bold transition-colors">
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              <span data-ig-label data-i18n="cta_instagram">Message Us on Instagram</span>
+            </a>
+
+            <a href="#portfolio"
+               class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-obsidian hover:bg-elevated border border-white/15 text-white text-xs sm:text-sm font-semibold transition-colors">
+              <span data-i18n="hero_secondary_cta">Explore Portfolio</span>
+              <span class="mono">→</span>
+            </a>
+
+            <button type="button" onclick="openInquiryModal()"
+                    class="inline-flex items-center gap-2 px-4 py-3.5 rounded-xl text-ash hover:text-white text-xs sm:text-sm font-medium transition-colors">
+              <span data-i18n="cta_project_brief">Project Inquiry</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Structured Agency Overview Panel -->
+        <div class="lg:col-span-4 space-y-3 bg-obsidian/90 border border-white/[0.08] rounded-2xl p-5 sm:p-6">
+          <p class="mono text-[10px] uppercase tracking-[0.2em] text-gold" data-i18n="hero_panel_label">AGENCY SNAPSHOT</p>
+          <div class="space-y-3 text-xs">
+            <div class="pb-3 border-b border-white/[0.07]">
+              <p class="font-bold text-white" data-i18n="snap_1_title">Website Development & Booking</p>
+              <p class="text-ash mt-0.5 leading-relaxed" data-i18n="snap_1_desc">Custom responsive layouts, showcases, search/filtering, and appointment flows scoped to your business.</p>
+            </div>
+            <div class="pb-3 border-b border-white/[0.07]">
+              <p class="font-bold text-white" data-i18n="snap_2_title">AI Chatbots & Digital Presence</p>
+              <p class="text-ash mt-0.5 leading-relaxed" data-i18n="snap_2_desc">FAQ and navigation assistance, social content visuals, branding, and Google Business Profile setup.</p>
+            </div>
+            <div>
+              <p class="font-bold text-white" data-i18n="snap_3_title">Preview Before Final Payment</p>
+              <p class="text-ash mt-0.5 leading-relaxed" data-i18n="snap_3_desc">No standard upfront payment required for website builds, plus 14 days of post-delivery support.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 3. ABOUT US                                                         -->
+    <!-- =================================================================== -->
+    <section id="about" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-14 border-t border-black/10 space-y-8">
+      <div class="max-w-3xl space-y-3">
+        <span class="mono text-[11px] font-bold uppercase tracking-[0.2em] text-[#9A742B]" data-i18n="about_kicker">ABOUT US</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-[#090909]" data-i18n="about_heading">
+          Honest, practical digital work from Lebanon.
+        </h2>
+        <p class="text-sm sm:text-base text-[#37373F] leading-relaxed" data-i18n="about_intro">
+          SiteUp Digital is a digital agency in Lebanon focused on building clear, functional websites, AI chatbots, branding and social visuals, Google Business Profile setups, booking tools, and ongoing maintenance.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="reveal surface-card rounded-2xl p-5 space-y-2">
+          <p class="mono text-[10px] uppercase tracking-[0.18em] text-gold" data-i18n="about_c1_k">OUR MISSION</p>
+          <h3 class="text-base font-bold text-white" data-i18n="about_c1_t">Clear Digital Tools</h3>
+          <p class="text-xs text-ash leading-relaxed" data-i18n="about_c1_d">Help businesses present what they offer clearly online, answer common customer questions, and organize inquiries without unnecessary complexity.</p>
+        </div>
+
+        <div class="reveal surface-card rounded-2xl p-5 space-y-2">
+          <p class="mono text-[10px] uppercase tracking-[0.18em] text-gold" data-i18n="about_c2_k">OUR APPROACH</p>
+          <h3 class="text-base font-bold text-white" data-i18n="about_c2_t">Scope Before Building</h3>
+          <p class="text-xs text-ash leading-relaxed" data-i18n="about_c2_d">We define deliverables, features, and terms openly before development starts so every project matches real business goals.</p>
+        </div>
+
+        <div class="reveal surface-card rounded-2xl p-5 space-y-2">
+          <p class="mono text-[10px] uppercase tracking-[0.18em] text-gold" data-i18n="about_c3_k">OUR COMMITMENT</p>
+          <h3 class="text-base font-bold text-white" data-i18n="about_c3_t">Usable Online Experiences</h3>
+          <p class="text-xs text-ash leading-relaxed" data-i18n="about_c3_d">We prioritize mobile readability, clean structure, honest capability descriptions, and 14 days of post-delivery support after launch.</p>
+        </div>
+
+        <div class="reveal surface-card rounded-2xl p-5 space-y-2">
+          <p class="mono text-[10px] uppercase tracking-[0.18em] text-gold" data-i18n="about_c4_k">WHY DIGITAL PRESENCE MATTERS</p>
+          <h3 class="text-base font-bold text-white" data-i18n="about_c4_t">Be Found & Understood</h3>
+          <p class="text-xs text-ash leading-relaxed" data-i18n="about_c4_d">Every business deserves a reliable place online where prospective customers can check offerings, ask questions, and reach out easily.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 4. SERVICES (ALL 7 DEDICATED SERVICES)                              -->
+    <!-- =================================================================== -->
+    <section id="services" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-14 border-t border-black/10 space-y-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+        <div class="max-w-3xl space-y-2">
+          <span class="mono text-[11px] font-bold uppercase tracking-[0.2em] text-[#9A742B]" data-i18n="services_kicker">SERVICES</span>
+          <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-[#090909]" data-i18n="services_heading">
+            Seven focused digital services.
+          </h2>
+          <p class="text-xs sm:text-sm text-[#37373F] leading-relaxed" data-i18n="services_sub">
+            Each project is tailored to agreed requirements—exact features, integrations, and deliverables depend on the chosen scope.
+          </p>
+        </div>
+
+        <a href="#" data-ig-link target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gold hover:bg-gold-bright text-obsidian text-xs font-bold self-start lg:self-auto shrink-0 transition-colors">
+          <span data-ig-label data-i18n="cta_instagram">Message Us on Instagram</span>
+        </a>
+      </div>
+
+      <div id="servicesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 5. PORTFOLIO ("Concept Projects & Website Demonstrations")         -->
+    <!-- =================================================================== -->
+    <section id="portfolio" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-14 border-t border-black/10 space-y-7">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+        <div class="max-w-3xl space-y-2">
+          <span class="mono text-[11px] font-bold uppercase tracking-[0.2em] text-[#9A742B]" data-i18n="portfolio_label">
+            Concept Projects & Website Demonstrations
+          </span>
+          <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-[#090909]" data-i18n="portfolio_heading">
+            Eight interactive concept websites.
+          </h2>
+          <p class="text-xs sm:text-sm text-[#37373F] leading-relaxed" data-i18n="portfolio_disclaimer">
+            These eight websites are fictional concept projects created by SiteUp Digital to demonstrate design, layout, and interactive capabilities—they do not represent real clients or completed commercial client engagements.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+          <a href="#" data-ig-link target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gold hover:bg-gold-bright text-obsidian text-xs font-bold transition-colors">
+            <span data-ig-label data-i18n="cta_instagram">Message Us on Instagram</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Portfolio Search & Category Filter Bar -->
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 bg-surface border border-white/[0.08] rounded-2xl p-3.5">
+        <div id="portfolioFilters" class="flex flex-wrap items-center gap-1.5" role="tablist" aria-label="Filter Concept Projects"></div>
+
+        <div class="relative w-full md:w-64">
+          <input type="text" id="portfolioSearch" oninput="filterPortfolio()"
+                 placeholder="Search concept or category..."
+                 class="w-full ps-9 pe-3 py-2 rounded-xl bg-obsidian border border-white/10 text-xs text-white placeholder:text-ash/70 focus:outline-none focus:border-gold" />
+          <svg class="w-3.5 h-3.5 text-ash absolute start-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11A6 6 0 115 11a6 6 0 0112 0z" />
+          </svg>
+        </div>
+      </div>
+
+      <!-- Optional Selected Project Inspector Bar (with button to return to full portfolio) -->
+      <div id="portfolioInspector" class="hidden surface-card rounded-2xl p-6 border-gold/40 space-y-4"></div>
+
+      <!-- 8 Concept Project Cards Grid -->
+      <div id="portfolioGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 6. WHY CHOOSE SITEUP DIGITAL                                        -->
+    <!-- =================================================================== -->
+    <section id="why-us" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-14 border-t border-black/10 space-y-7">
+      <div class="max-w-2xl space-y-2">
+        <span class="mono text-[11px] font-bold uppercase tracking-[0.2em] text-[#9A742B]" data-i18n="why_kicker">WHY CHOOSE SITEUP DIGITAL</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#090909]" data-i18n="why_heading">Straightforward process and clear expectations.</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="reveal surface-card rounded-2xl p-6 space-y-2">
+          <h3 class="text-base font-bold text-white" data-i18n="why_1_t">Preview Before Final Payment</h3>
+          <p class="text-xs text-ash leading-relaxed" data-i18n="why_1_d">Website projects do not require a standard upfront payment—you review a preview within the agreed scope before final payment and handover.</p>
+        </div>
+        <div class="reveal surface-card rounded-2xl p-6 space-y-2">
+          <h3 class="text-base font-bold text-white" data-i18n="why_2_t">Bilingual & Mobile Ready</h3>
+          <p class="text-xs text-ash leading-relaxed" data-i18n="why_2_d">Built to adapt cleanly across phones, tablets, and desktops, with English and Arabic right-to-left support when needed.</p>
+        </div>
+        <div class="reveal surface-card rounded-2xl p-6 space-y-2">
+          <h3 class="text-base font-bold text-white" data-i18n="why_3_t">Realistic Scope & 14-Day Support</h3>
+          <p class="text-xs text-ash leading-relaxed" data-i18n="why_3_d">We state clearly what is included, what requires separate integration, and provide 14 days of post-delivery support after launch.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 7. HOW IT WORKS (ALL 7 STEPS)                                       -->
+    <!-- =================================================================== -->
+    <section id="how-it-works" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-14 border-t border-black/10 space-y-7">
+      <div class="max-w-2xl space-y-2">
+        <span class="mono text-[11px] font-semibold uppercase tracking-[0.2em] text-[#9A742B]" data-i18n="process_kicker">HOW IT WORKS</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-[#090909]" data-i18n="process_heading">Seven clear steps from inquiry to handover.</h2>
+      </div>
+
+      <div id="stepsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 8. BUSINESS POLICIES (ALL 7 REQUIRED POLICIES)                      -->
+    <!-- =================================================================== -->
+    <section id="policies" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-14 border-t border-black/10 space-y-7">
+      <div class="max-w-3xl space-y-2">
+        <span class="mono text-[11px] font-semibold uppercase tracking-[0.2em] text-[#9A742B]" data-i18n="policies_kicker">BUSINESS POLICIES</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-[#090909]" data-i18n="policies_heading">Clear terms before work begins.</h2>
+        <p class="text-xs sm:text-sm text-[#37373F]" data-i18n="policies_sub">Plain-language policies covering payment, ownership, revisions, support, hosting/domains, monthly services, and priority scheduling.</p>
+      </div>
+
+      <div id="policiesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 9. COMMUNITY FORUM (INTERACTIVE FORUM + ACCOUNTS + MODERATION)      -->
+    <!-- =================================================================== -->
+    <section id="forum" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-14 border-t border-black/10 space-y-7">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+        <div class="max-w-3xl space-y-2">
+          <span class="mono text-[11px] font-semibold uppercase tracking-[0.2em] text-[#9A742B]" data-i18n="forum_kicker">COMMUNITY FORUM</span>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-[#090909]" data-i18n="forum_heading">Discussions, questions, and feedback.</h2>
+          <div class="flex flex-wrap items-center gap-2 pt-0.5">
+            <span id="forumBackendBadge" class="mono text-[11px] font-semibold px-2.5 py-1 rounded-full bg-surface text-gold border border-gold/30">
+              Checking Forum Backend...
+            </span>
+            <button type="button" onclick="toggleSupabaseSetupGuide()" class="mono text-[11px] font-semibold text-[#9A742B] hover:underline">
+              Supabase &amp; RLS Setup Guide
+            </button>
+          </div>
+          <p class="text-xs sm:text-sm text-[#37373F] leading-relaxed" data-i18n="forum_backend_note">
+            Interactive forum preview: accounts store salted/hashed credentials and threads in local browser storage for demonstration. For multi-user persistence, row-level access controls, and automated email alerts to 4siteup@gmail.com, connect a backend database (such as Supabase) and transactional email service.
+          </p>
+        </div>
+
+        <!-- Account & Moderator Status Bar -->
+        <div id="forumAuthBar" class="flex flex-wrap items-center gap-2 shrink-0"></div>
+      </div>
+
+      <!-- Collapsible Supabase SQL Schema, RLS & 4siteup@gmail.com Notification Setup Guide -->
+      <div id="supabaseSetupGuide" class="hidden surface-card rounded-2xl p-5 sm:p-6 space-y-4 text-xs">
+        <div class="flex items-center justify-between border-b border-white/[0.08] pb-3">
+          <div>
+            <span class="mono text-[10px] uppercase tracking-wider text-gold">SUPABASE + RLS + EMAIL ALERTS</span>
+            <h3 class="text-base font-bold text-white">Connecting SiteUp Community Forum to Supabase</h3>
+          </div>
+          <button type="button" onclick="toggleSupabaseSetupGuide()" class="text-ash hover:text-white font-bold">✕</button>
+        </div>
+        <p class="text-ash leading-relaxed">
+          Set <code class="mono text-white">SITEUP_CONFIG.supabase.url</code> and <code class="mono text-white">SITEUP_CONFIG.supabase.anonKey</code> (publishable anon key only—never put service-role secrets in frontend HTML). Optionally set <code class="mono text-white">SITEUP_CONFIG.supabase.notificationsWebhookUrl</code> to a server/Edge Function that emails <strong class="text-white">4siteup@gmail.com</strong> on new discussions and reports.
+        </p>
+        <pre class="mono text-[11px] bg-obsidian border border-white/10 rounded-xl p-4 overflow-x-auto text-ash leading-relaxed">create table if not exists public.forum_categories (
+  id text primary key,
+  name text unique not null,
+  sort_order int default 0
+);
+
+create table if not exists public.forum_threads (
+  id text primary key,
+  category text not null,
+  title text not null,
+  body text not null,
+  author_id uuid references auth.users(id) on delete set null,
+  author_name text not null,
+  author_role text default 'member',
+  reported boolean default false,
+  report_reason text default '',
+  created_at timestamptz default now()
+);
+
+create table if not exists public.forum_replies (
+  id text primary key,
+  thread_id text not null references public.forum_threads(id) on delete cascade,
+  author_id uuid references auth.users(id) on delete set null,
+  author_name text not null,
+  author_role text default 'member',
+  text text not null,
+  reported boolean default false,
+  created_at timestamptz default now()
+);
+
+alter table public.forum_categories enable row level security;
+alter table public.forum_threads enable row level security;
+alter table public.forum_replies enable row level security;
+
+create policy "Public read forum" on public.forum_categories for select using (true);
+create policy "Public read threads" on public.forum_threads for select using (true);
+create policy "Public read replies" on public.forum_replies for select using (true);
+
+create policy "Authenticated insert threads" on public.forum_threads
+  for insert with check (auth.role() = 'authenticated');
+create policy "Authenticated insert replies" on public.forum_replies
+  for insert with check (auth.role() = 'authenticated');
+create policy "Owner or admin delete threads" on public.forum_threads
+  for delete using (auth.uid() = author_id or coalesce((auth.jwt() -&gt;&gt; 'role') = 'admin', false));</pre>
+      </div>
+
+      <!-- Category Tabs + Search + New Discussion CTA -->
+      <div class="bg-surface border border-white/[0.08] rounded-2xl p-4 space-y-4">
+        <div id="forumCategoryBar" class="flex flex-wrap items-center gap-1.5" role="tablist" aria-label="Forum Categories"></div>
+
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 pt-2 border-t border-white/[0.07]">
+          <div class="relative flex-1 max-w-md">
+            <input type="text" id="forumSearchInput" oninput="renderForum()"
+                   placeholder="Search forum discussions..."
+                   class="w-full ps-9 pe-3.5 py-2 rounded-xl bg-obsidian border border-white/10 text-xs text-white placeholder:text-ash/70 focus:outline-none focus:border-gold" />
+            <svg class="w-3.5 h-3.5 text-ash absolute start-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11A6 6 0 115 11a6 6 0 0112 0z" />
+            </svg>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" onclick="toggleModerationPanel()" id="modPanelBtn"
+                    class="px-3.5 py-2 rounded-xl bg-obsidian hover:bg-elevated border border-white/15 text-xs font-semibold text-ash hover:text-white transition-colors">
+              Moderation View
+            </button>
+            <button type="button" onclick="openNewThreadBox()"
+                    class="px-4 py-2 rounded-xl bg-gold hover:bg-gold-bright text-obsidian text-xs font-bold transition-colors">
+              + New Discussion
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div id="forumActionStatus" class="hidden"></div>
+
+      <!-- New Discussion Composer (Collapsible) -->
+      <div id="newThreadBox" class="hidden surface-card rounded-2xl p-5 sm:p-6 space-y-4">
+        <div class="flex items-center justify-between">
+          <h3 class="text-base font-bold text-white">Create a New Discussion</h3>
+          <button type="button" onclick="closeNewThreadBox()" class="text-xs text-ash hover:text-white">Cancel</button>
+        </div>
+        <form onsubmit="createForumThread(event)" class="space-y-3 text-xs">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-ash font-medium mb-1">Category *</label>
+              <select id="threadCategory" class="w-full px-3 py-2.5 rounded-xl bg-obsidian border border-white/10 text-white focus:outline-none focus:border-gold"></select>
+            </div>
+            <div>
+              <label class="block text-ash font-medium mb-1">Topic Title *</label>
+              <input type="text" id="threadTitle" required maxlength="140" placeholder="Ask a question or start a topic..."
+                     class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-white/10 text-white focus:outline-none focus:border-gold" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-ash font-medium mb-1">Post Content *</label>
+            <textarea id="threadBody" rows="3" required maxlength="2000" placeholder="Share context, details, or questions..."
+                      class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-white/10 text-white focus:outline-none focus:border-gold"></textarea>
+          </div>
+          <button type="submit" class="px-5 py-2.5 rounded-xl bg-gold hover:bg-gold-bright text-obsidian font-bold">
+            Publish Discussion
+          </button>
+        </form>
+      </div>
+
+      <!-- Administrator Moderation Panel (Collapsible) -->
+      <div id="moderationBox" class="hidden surface-card rounded-2xl p-5 sm:p-6 border-gold/40 space-y-5"></div>
+
+      <!-- Forum Main Layout: Thread List + Active Thread & Replies -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div id="forumThreadsList" class="lg:col-span-5 space-y-3"></div>
+        <div id="forumActiveThread" class="lg:col-span-7 surface-card rounded-2xl p-5 sm:p-6 space-y-5"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 10. FAQ SECTION (ALL 14 REQUIRED QUESTIONS + FINAL CTA)             -->
+    <!-- =================================================================== -->
+    <section id="faq" class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-10 py-14 border-t border-black/10 space-y-7">
+      <div class="space-y-2">
+        <span class="mono text-[11px] font-semibold uppercase tracking-[0.2em] text-[#9A742B]" data-i18n="faq_kicker">FREQUENTLY ASKED QUESTIONS</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-[#090909]" data-i18n="faq_heading">Answers to common questions.</h2>
+      </div>
+
+      <div id="faqAccordion" class="space-y-2.5"></div>
+
+      <!-- Required FAQ Closing Message + Instagram & Email Us Buttons -->
+      <div class="surface-card rounded-2xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <p class="text-sm font-semibold text-white" data-i18n="faq_closing">
+          Still have questions? Contact us on Instagram or email us.
+        </p>
+        <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+          <a href="#" data-ig-link target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gold hover:bg-gold-bright text-obsidian text-xs font-bold transition-colors">
+            <span data-ig-label data-i18n="cta_instagram">Message Us on Instagram</span>
+          </a>
+          <a href="#" data-mail-link
+             class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-obsidian hover:bg-elevated border border-white/15 text-white text-xs font-semibold transition-colors">
+            <span data-i18n="cta_email">Email Us</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 11. CONTACT SYSTEM & PROJECT INQUIRY + FINAL CTA                    -->
+    <!-- =================================================================== -->
+    <section id="contact" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-14 border-t border-black/10 space-y-8">
+      <div class="max-w-3xl space-y-2">
+        <span class="mono text-[11px] font-semibold uppercase tracking-[0.2em] text-[#9A742B]" data-i18n="contact_kicker">CONTACT & PROJECT INQUIRY</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-[#090909]" data-i18n="contact_heading">Start a conversation with SiteUp Digital.</h2>
+        <p class="text-xs sm:text-sm text-[#37373F] leading-relaxed" data-i18n="contact_sub">
+          Instagram is our primary contact channel for fast conversations, and email (4siteup@gmail.com) is available for formal project briefs and written inquiries.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <!-- Primary Instagram & Secondary Gmail Contact Cards -->
+        <div class="lg:col-span-5 space-y-4">
+          <div class="surface-card rounded-2xl p-6 border-gold/40 space-y-4">
+            <span class="mono text-[10px] font-semibold uppercase tracking-[0.2em] text-gold" data-i18n="primary_channel_label">
+              PRIMARY CONTACT CHANNEL
+            </span>
+            <h3 class="text-xl font-bold text-white" data-i18n="ig_card_title">Reach Us Directly on Instagram</h3>
+            <p class="text-xs text-ash leading-relaxed" data-i18n="ig_card_desc">
+              Send a direct message on Instagram to discuss your business, ask quick questions, or share what you are looking to build.
+            </p>
+            <a href="#" data-ig-link target="_blank" rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-gold hover:bg-gold-bright text-obsidian text-xs font-bold transition-colors">
+              <span data-ig-label data-i18n="cta_instagram">Message Us on Instagram</span>
+              <span class="mono">↗</span>
+            </a>
+          </div>
+
+          <div class="surface-card rounded-2xl p-6 space-y-3">
+            <span class="mono text-[10px] font-semibold uppercase tracking-[0.2em] text-ash" data-i18n="secondary_channel_label">
+              SECONDARY FORMAL CONTACT
+            </span>
+            <h3 class="text-lg font-bold text-white" data-i18n="email_card_title">Formal Inquiries via Gmail</h3>
+            <p class="text-xs text-ash leading-relaxed" data-i18n="email_card_desc">
+              Prefer email for project outlines or written details? Reach our official address directly:
+            </p>
+            <p class="mono text-sm font-semibold text-white">4siteup@gmail.com</p>
+            <a href="#" data-mail-link
+               class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-obsidian hover:bg-elevated border border-white/15 text-white text-xs font-semibold transition-colors">
+              <span data-i18n="cta_email">Email Us</span>
+              <span class="mono">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Inquiry & Project Brief Form -->
+        <div class="lg:col-span-7 surface-card rounded-2xl p-6 sm:p-8 space-y-4">
+          <div class="space-y-1">
+            <h3 class="text-xl font-bold text-white" data-i18n="form_heading">Project & Service Inquiry Form</h3>
+            <p class="text-xs text-ash leading-relaxed" data-i18n="form_config_note">
+              Submissions validate required fields and prepare a structured payload for 4siteup@gmail.com. Note: Direct browser-to-inbox delivery requires connecting an external form/backend endpoint (such as a server function or form provider) so secret keys stay off the frontend—until configured, you can copy or open the pre-filled email draft to 4siteup@gmail.com.
+            </p>
+          </div>
+
+          <form id="mainInquiryForm" onsubmit="handleInquirySubmit(event, 'main')" class="space-y-4 text-xs">
+            <!-- Honeypot spam trap -->
+            <input type="text" id="main_websiteTrap" name="websiteTrap" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true" />
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-ash font-medium mb-1">Full Name *</label>
+                <input type="text" id="main_name" required placeholder="Your full name"
+                       class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-white/10 text-white focus:outline-none focus:border-gold" />
+              </div>
+              <div>
+                <label class="block text-ash font-medium mb-1">Email Address *</label>
+                <input type="email" id="main_email" required placeholder="name@example.com"
+                       class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-white/10 text-white focus:outline-none focus:border-gold" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-ash font-medium mb-1">Business Name (Optional)</label>
+                <input type="text" id="main_business" placeholder="Your business name"
+                       class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-white/10 text-white focus:outline-none focus:border-gold" />
+              </div>
+              <div>
+                <label class="block text-ash font-medium mb-1">Service of Interest *</label>
+                <select id="main_service" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-white/10 text-white focus:outline-none focus:border-gold">
+                  <option value="Website Development">Website Development</option>
+                  <option value="AI Chatbots">AI Chatbots</option>
+                  <option value="Social Media Content Creation">Social Media Content Creation</option>
+                  <option value="Google Business Profile Setup and Optimization">Google Business Profile Setup and Optimization</option>
+                  <option value="Graphic Design and Branding">Graphic Design and Branding</option>
+                  <option value="Website Maintenance">Website Maintenance</option>
+                  <option value="Booking Systems">Booking Systems</option>
+                  <option value="Multiple / Custom Scope">Multiple / Custom Scope</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-ash font-medium mb-1">What Your Business Does</label>
+                <input type="text" id="main_what_business_does" placeholder="Industry, products, or services..."
+                       class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-white/10 text-white focus:outline-none focus:border-gold" />
+              </div>
+              <div>
+                <label class="block text-ash font-medium mb-1">Desired Website / Solution & Features</label>
+                <input type="text" id="main_features" placeholder="e.g. booking, showcase, chatbot, EN/AR..."
+                       class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-white/10 text-white focus:outline-none focus:border-gold" />
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-ash font-medium mb-1">Project Description *</label>
+              <textarea id="main_description" rows="4" required placeholder="Describe what you want to build, your goals, and any key requirements..."
+                        class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-white/10 text-white focus:outline-none focus:border-gold"></textarea>
+            </div>
+
+            <div>
+              <label class="block text-ash font-medium mb-1">Additional Information (Optional)</label>
+              <input type="text" id="main_extra" placeholder="Timeline notes, existing links, or questions..."
+                     class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-white/10 text-white focus:outline-none focus:border-gold" />
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <button type="submit" id="main_submit_btn"
+                      class="px-6 py-3 rounded-xl bg-gold hover:bg-gold-bright text-obsidian font-bold transition-colors">
+                Submit Inquiry
+              </button>
+              <a href="#" data-ig-link target="_blank" rel="noopener noreferrer"
+                 class="px-4 py-3 rounded-xl bg-obsidian hover:bg-elevated border border-white/15 text-white font-semibold transition-colors">
+                <span data-ig-label data-i18n="cta_instagram">Message Us on Instagram</span>
+              </a>
+            </div>
+          </form>
+
+          <div id="mainFormStatus" class="hidden rounded-xl p-4 text-xs border space-y-2"></div>
+        </div>
+      </div>
+
+      <!-- Final Call to Action Banner -->
+      <div class="surface-card rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-5">
+        <div class="space-y-1">
+          <p class="mono text-[10px] uppercase tracking-[0.2em] text-gold" data-i18n="final_cta_kicker">SITEUP DIGITAL · LEBANON</p>
+          <h3 class="text-xl sm:text-2xl font-extrabold text-white" data-i18n="final_cta_title">Ready to discuss your next digital project?</h3>
+          <p class="text-xs sm:text-sm text-ash" data-i18n="final_cta_desc">Start directly on Instagram or send a written project brief to 4siteup@gmail.com.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-3 shrink-0">
+          <a href="#" data-ig-link target="_blank" rel="noopener noreferrer"
+             class="px-5 py-3 rounded-xl bg-gold hover:bg-gold-bright text-obsidian text-xs font-bold transition-colors">
+            <span data-ig-label data-i18n="cta_instagram">Message Us on Instagram</span>
+          </a>
+          <a href="#" data-mail-link
+             class="px-5 py-3 rounded-xl bg-obsidian hover:bg-elevated border border-white/15 text-white text-xs font-semibold transition-colors">
+            <span data-i18n="cta_email">Email Us</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- 12. COMPLETE FOOTER (NO WHATSAPP ANYWHERE)                          -->
+  <!-- ===================================================================== -->
+  <footer class="bg-surface border-t border-white/[0.08]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-12 space-y-10">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-xs">
+        <div class="space-y-3">
+          <a href="#top" class="siteup-logo">
+            <span class="siteup-logo-wordmark text-xl">Site<span class="up-accent">Up.</span></span>
+            <span class="siteup-logo-sub" data-i18n="logo_sub">DIGITAL AGENCY</span>
+          </a>
+          <p class="text-ash leading-relaxed" data-i18n="footer_desc">
+            Digital agency in Lebanon offering website development, AI chatbots, social content, Google Business Profile setup, branding, maintenance, and booking systems.
+          </p>
+        </div>
+
+        <div class="space-y-2">
+          <h4 class="mono text-[11px] font-semibold uppercase tracking-[0.16em] text-white" data-i18n="footer_nav_title">Navigation & Sections</h4>
+          <ul class="space-y-1.5 text-ash">
+            <li><a href="#about" class="hover:text-gold transition-colors" data-i18n="nav_about">About</a></li>
+            <li><a href="#services" class="hover:text-gold transition-colors" data-i18n="nav_services">Services</a></li>
+            <li><a href="#portfolio" class="hover:text-gold transition-colors" data-i18n="nav_portfolio">Portfolio</a></li>
+            <li><a href="#how-it-works" class="hover:text-gold transition-colors" data-i18n="nav_process">How It Works</a></li>
+            <li><a href="#policies" class="hover:text-gold transition-colors" data-i18n="nav_policies">Policies</a></li>
+            <li><a href="#forum" class="hover:text-gold transition-colors" data-i18n="nav_forum">Forum</a></li>
+            <li><a href="#faq" class="hover:text-gold transition-colors" data-i18n="nav_faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-2">
+          <h4 class="mono text-[11px] font-semibold uppercase tracking-[0.16em] text-white" data-i18n="footer_services_title">Core Services</h4>
+          <ul class="space-y-1.5 text-ash">
+            <li><a href="#services" class="hover:text-gold transition-colors">Website Development</a></li>
+            <li><a href="#services" class="hover:text-gold transition-colors">AI Chatbots</a></li>
+            <li><a href="#services" class="hover:text-gold transition-colors">Social Media Content Creation</a></li>
+            <li><a href="#services" class="hover:text-gold transition-colors">Google Business Profile Setup</a></li>
+            <li><a href="#services" class="hover:text-gold transition-colors">Graphic Design & Branding</a></li>
+            <li><a href="#services" class="hover:text-gold transition-colors">Website Maintenance</a></li>
+            <li><a href="#services" class="hover:text-gold transition-colors">Booking Systems</a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-2.5">
+          <h4 class="mono text-[11px] font-semibold uppercase tracking-[0.16em] text-white" data-i18n="footer_contact_title">Contact Channels</h4>
+          <p class="text-ash">Lebanon</p>
+          <div>
+            <a href="#" data-ig-link target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-1.5 text-gold hover:text-gold-bright font-bold">
+              <span data-ig-label data-i18n="cta_instagram">Message Us on Instagram</span>
+              <span class="mono">↗</span>
+            </a>
+          </div>
+          <div>
+            <a href="#" data-mail-link class="text-white hover:text-gold font-medium mono">
+              <span data-i18n="cta_email">Email Us</span>: 4siteup@gmail.com
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="border-t border-white/[0.08] pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-ash">
+        <p data-i18n="footer_copyright">© 2026 SiteUp Digital. All rights reserved. Concept projects shown in portfolio are fictional demonstrations.</p>
+        <p class="mono text-[11px]">SiteUp Digital · Lebanon</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- 13. MODALS: SERVICE/PROJECT BRIEF MODAL & FORUM AUTH MODAL              -->
+  <!-- ===================================================================== -->
+  <div id="inquiryModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto" onclick="closeInquiryModal()">
+    <div class="bg-card border border-white/10 rounded-2xl max-w-lg w-full my-8 p-6 sm:p-7 shadow-2xl space-y-4" onclick="event.stopPropagation()">
+      <div class="flex items-start justify-between gap-3 border-b border-white/[0.08] pb-4">
+        <div>
+          <a href="#top" class="siteup-logo mb-2">
+            <span class="siteup-logo-wordmark text-lg">Site<span class="up-accent">Up.</span></span>
+            <span class="siteup-logo-sub" data-i18n="logo_sub">DIGITAL AGENCY</span>
+          </a>
+          <h2 id="modalInquiryTitle" class="text-lg font-bold text-white">Project Inquiry & Service Brief</h2>
+        </div>
+        <button type="button" onclick="closeInquiryModal()" aria-label="Close modal"
+                class="w-8 h-8 rounded-full bg-white/[0.06] hover:bg-white/[0.12] text-ash hover:text-white text-xs font-bold flex items-center justify-center">
+          ✕
+        </button>
+      </div>
+
+      <form onsubmit="handleInquirySubmit(event, 'modal')" class="space-y-3 text-xs">
+        <input type="text" id="mod_websiteTrap" name="websiteTrap" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true" />
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-ash font-medium mb-1">Full Name *</label>
+            <input type="text" id="mod_name" required placeholder="Your name"
+                   class="w-full px-3 py-2 rounded-xl bg-obsidian border border-white/10 text-white focus:outline-none focus:border-gold" />
+          </div>
+          <div>
+            <label class="block text-ash font-medium mb-1">Email Address *</label>
+            <input type="email" id="mod_email" required placeholder="name@example.com"
+                   class="w-full px-3 py-2 rounded-xl bg-obsidian border border-white/10 text-white focus:outline-none focus:border-gold" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-ash font-medium mb-1">Business Name (Optional)</label>
+            <input type="text" id="mod_business" placeholder="Business name"
+                   class="w-full px-3 py-2 rounded-xl bg-obsidian border border-white/10 text-white focus:outline-none focus:border-gold" />
+          </div>
+          <div>
+            <label class="block text-ash font-medium mb-1">Service of Interest *</label>
+            <select id="mod_service" class="w-full px-3 py-2 rounded-xl bg-obsidian border border-white/10 text-white focus:outline-none focus:border-gold">
+              <option value="Website Development">Website Development</option>
+              <option value="AI Chatbots">AI Chatbots</option>
+              <option value="Social Media Content Creation">Social Media Content Creation</option>
+              <option value="Google Business Profile Setup and Optimization">Google Business Profile Setup and Optimization</option>
+              <option value="Graphic Design and Branding">Graphic Design and Branding</option>
+              <option value="Website Maintenance">Website Maintenance</option>
+              <option value="Booking Systems">Booking Systems</option>
+              <option value="Multiple / Custom Scope">Multiple / Custom Scope</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-ash font-medium mb-1">Business Overview & Desired Features</label>
+          <input type="text" id="mod_features" placeholder="What your business does and features you want..."
+                 class="w-full px-3 py-2 rounded-xl bg-obsidian border border-white/10 text-white focus:outline-none focus:border-gold" />
+        </div>
+
+        <div>
+          <label class="block text-ash font-medium mb-1">Project Description *</label>
+          <textarea id="mod_description" rows="3" required placeholder="Project goals, pages, or requirements..."
+                    class="w-full px-3 py-2 rounded-xl bg-obsidian border border-white/10 text-white focus:outline-none focus:border-gold"></textarea>
+        </div>
+
+        <div>
+          <label class="block text-ash font-medium mb-1">Additional Information (Optional)</label>
+          <input type="text" id="mod_extra" placeholder="Optional notes..."
+                 class="w-full px-3 py-2 rounded-xl bg-obsidian border border-white/10 text-white focus:outline-none focus:border-gold" />
+        </div>
+
+        <button type="submit" class="w-full py-2.5 rounded-xl bg-gold hover:bg-gold-bright text-obsidian font-bold">
+          Submit Inquiry
+        </button>
+      </form>
+
+      <div id="modalFormStatus" class="hidden rounded-xl p-3.5 text-xs border space-y-2"></div>
+    </div>
+  </div>
+
+  <!-- FORUM ACCOUNT / PROFILE MODAL -->
+  <div id="forumAuthModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto" onclick="closeForumAuthModal()">
+    <div id="forumAuthBody" class="bg-card border border-white/10 rounded-2xl max-w-md w-full my-8 p-6 sm:p-7 shadow-2xl space-y-4" onclick="event.stopPropagation()"></div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 14. APPLICATION STATE, CONFIG & LOGIC                                 -->
+  <!-- ===================================================================== -->
+  <script>
+    // =========================================================================
+    // CENTRAL CONFIGURATION (INSTAGRAM PRIMARY + GMAIL 4siteup@gmail.com)
+    // =========================================================================
+    const SITEUP_CONFIG = {
+      agencyName: "SiteUp Digital",
+      location: "Lebanon",
+      // Leave empty ("") while Instagram account is not created yet; once created, set real URL here.
+      instagramUrl: "",
+      email: "4siteup@gmail.com",
+      // Backend inquiry endpoint URL (e.g. "https://your-api.example/api/inquiry")
+      inquiryBackendEndpoint: "",
+      // Centralized Supabase configuration (publishable anon key only—never service_role).
+      supabase: {
+        url: "",
+        anonKey: "",
+        notificationsWebhookUrl: ""
+      }
+    };
+
+    function hasValidInstagramUrl() {
+      const u = String(SITEUP_CONFIG.instagramUrl || "").trim();
+      return /^https?:\/\/(www\.)?instagram\.com\/[A-Za-z0-9._-]+\/?$/i.test(u);
+    }
+
+    function isSupabaseConfigured() {
+      return Boolean(
+        SITEUP_CONFIG.supabase &&
+        String(SITEUP_CONFIG.supabase.url || "").trim().startsWith("https://") &&
+        String(SITEUP_CONFIG.supabase.anonKey || "").trim().length > 10
+      );
+    }
+
+    function applyContactLinks() {
+      const validIg = hasValidInstagramUrl();
+      const comingSoonText = currentLang === "ar" ? "إنستغرام قريباً" : "Instagram Coming Soon";
+
+      document.querySelectorAll("[data-ig-link]").forEach((el) => {
+        if (validIg) {
+          el.setAttribute("href", SITEUP_CONFIG.instagramUrl.trim());
+          el.setAttribute("target", "_blank");
+          el.setAttribute("rel", "noopener noreferrer");
+          el.removeAttribute("aria-disabled");
+          el.classList.remove("opacity-60", "cursor-not-allowed");
+          el.onclick = null;
+        } else {
+          el.setAttribute("href", "#contact");
+          el.removeAttribute("target");
+          el.removeAttribute("rel");
+          el.setAttribute("aria-disabled", "true");
+          el.classList.add("opacity-60", "cursor-not-allowed");
+          el.onclick = (ev) => {
+            ev.preventDefault();
+          };
+        }
+      });
+
+      document.querySelectorAll("[data-ig-label]").forEach((span) => {
+        if (validIg) {
+          span.textContent = (I18N[currentLang] && I18N[currentLang].cta_instagram) || "Message Us on Instagram";
+        } else {
+          span.textContent = comingSoonText;
+        }
+      });
+
+      document.querySelectorAll("[data-mail-link]").forEach((el) => {
+        el.setAttribute("href", `mailto:${SITEUP_CONFIG.email}`);
+      });
+    }
+
+    // =========================================================================
+    // SAFE STORAGE HELPERS
+    // =========================================================================
+    function safeRead(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    function safeWrite(key, value) {
+      try {
+        localStorage.setItem(key, JSON.stringify(value));
+      } catch (e) {
+        // Ignore storage restrictions in sandboxed frames
+      }
+    }
+
+    // =========================================================================
+    // BILINGUAL TRANSLATIONS (ENGLISH LTR & ARABIC RTL)
+    // =========================================================================
+    const I18N = {
+      en: {
+        logo_sub: "DIGITAL AGENCY",
+        nav_home: "Home",
+        nav_about: "About",
+        nav_services: "Services",
+        nav_portfolio: "Portfolio",
+        nav_process: "How It Works",
+        nav_policies: "Policies",
+        nav_forum: "Forum",
+        nav_faq: "FAQ",
+        nav_contact: "Contact",
+        cta_instagram: "Message Us on Instagram",
+        cta_email: "Email Us",
+        cta_project_brief: "Project Inquiry",
+        hero_kicker: "SITEUP DIGITAL · LEBANON",
+        hero_headline: "Websites, AI chatbots, and digital foundations built for clarity.",
+        hero_desc: "SiteUp Digital is a digital agency based in Lebanon creating tailored websites, AI chatbots, social media content, Google Business Profile setups, branding assets, website maintenance, and booking workflows for businesses.",
+        hero_secondary_cta: "Explore Portfolio",
+        hero_panel_label: "AGENCY SNAPSHOT",
+        snap_1_title: "Website Development & Booking",
+        snap_1_desc: "Custom responsive layouts, showcases, search/filtering, and appointment flows scoped to your business.",
+        snap_2_title: "AI Chatbots & Digital Presence",
+        snap_2_desc: "FAQ and navigation assistance, social content visuals, branding, and Google Business Profile setup.",
+        snap_3_title: "Preview Before Final Payment",
+        snap_3_desc: "No standard upfront payment required for website builds, plus 14 days of post-delivery support.",
+        about_kicker: "ABOUT US",
+        about_heading: "Honest, practical digital work from Lebanon.",
+        about_intro: "SiteUp Digital is a digital agency in Lebanon focused on building clear, functional websites, AI chatbots, branding and social visuals, Google Business Profile setups, booking tools, and ongoing maintenance.",
+        about_c1_k: "OUR MISSION",
+        about_c1_t: "Clear Digital Tools",
+        about_c1_d: "Help businesses present what they offer clearly online, answer common customer questions, and organize inquiries without unnecessary complexity.",
+        about_c2_k: "OUR APPROACH",
+        about_c2_t: "Scope Before Building",
+        about_c2_d: "We define deliverables, features, and terms openly before development starts so every project matches real business goals.",
+        about_c3_k: "OUR COMMITMENT",
+        about_c3_t: "Usable Online Experiences",
+        about_c3_d: "We prioritize mobile readability, clean structure, honest capability descriptions, and 14 days of post-delivery support after launch.",
+        about_c4_k: "WHY DIGITAL PRESENCE MATTERS",
+        about_c4_t: "Be Found & Understood",
+        about_c4_d: "Every business deserves a reliable place online where prospective customers can check offerings, ask questions, and reach out easily.",
+        services_kicker: "SERVICES",
+        services_heading: "Seven focused digital services.",
+        services_sub: "Each project is tailored to agreed requirements—exact features, integrations, and deliverables depend on the chosen scope.",
+        portfolio_label: "Concept Projects & Website Demonstrations",
+        portfolio_heading: "Eight interactive concept websites.",
+        portfolio_disclaimer: "These eight websites are fictional concept projects created by SiteUp Digital to demonstrate design, layout, and interactive capabilities—they do not represent real clients or completed commercial client engagements.",
+        why_kicker: "WHY CHOOSE SITEUP DIGITAL",
+        why_heading: "Straightforward process and clear expectations.",
+        why_1_t: "Preview Before Final Payment",
+        why_1_d: "Website projects do not require a standard upfront payment—you review a preview within the agreed scope before final payment and handover.",
+        why_2_t: "Bilingual & Mobile Ready",
+        why_2_d: "Built to adapt cleanly across phones, tablets, and desktops, with English and Arabic right-to-left support when needed.",
+        why_3_t: "Realistic Scope & 14-Day Support",
+        why_3_d: "We state clearly what is included, what requires separate integration, and provide 14 days of post-delivery support after launch.",
+        process_kicker: "HOW IT WORKS",
+        process_heading: "Seven clear steps from inquiry to handover.",
+        policies_kicker: "BUSINESS POLICIES",
+        policies_heading: "Clear terms before work begins.",
+        policies_sub: "Plain-language policies covering payment, ownership, revisions, support, hosting/domains, monthly services, and priority scheduling.",
+        forum_kicker: "COMMUNITY FORUM",
+        forum_heading: "Discussions, questions, and feedback.",
+        forum_backend_note: "Configure Supabase URL & anon key in SITEUP_CONFIG to connect persistent multi-user discussions, row-level security, and email notifications to 4siteup@gmail.com.",
+        faq_kicker: "FREQUENTLY ASKED QUESTIONS",
+        faq_heading: "Answers to common questions.",
+        faq_closing: "Still have questions? Contact us on Instagram or email us.",
+        contact_kicker: "CONTACT & PROJECT INQUIRY",
+        contact_heading: "Start a conversation with SiteUp Digital.",
+        contact_sub: "Instagram is our intended primary contact channel once created, and email (4siteup@gmail.com) is available for formal project briefs and written inquiries.",
+        primary_channel_label: "PRIMARY CONTACT CHANNEL",
+        ig_card_title: "Instagram Channel",
+        ig_card_desc: "Our official Instagram account is not created yet. Once configured, direct messages will open here.",
+        secondary_channel_label: "SECONDARY FORMAL CONTACT",
+        email_card_title: "Formal Inquiries via Gmail",
+        email_card_desc: "Prefer email for project outlines or written details? Reach our official address directly:",
+        form_heading: "Project & Service Inquiry Form",
+        form_config_note: "Submissions validate required fields and send to 4siteup@gmail.com via your configured backend endpoint (keeping secret keys off the frontend). Until connected, no fake confirmation is shown.",
+        final_cta_kicker: "SITEUP DIGITAL · LEBANON",
+        final_cta_title: "Ready to discuss your next digital project?",
+        final_cta_desc: "Reach out on Instagram once live or send a written project brief to 4siteup@gmail.com.",
+        footer_desc: "Digital agency in Lebanon offering website development, AI chatbots, social content, Google Business Profile setup, branding, maintenance, and booking systems.",
+        footer_nav_title: "Navigation & Sections",
+        footer_services_title: "Core Services",
+        footer_contact_title: "Contact Channels",
+        footer_copyright: "© 2026 SiteUp Digital. All rights reserved. Concept projects shown in portfolio are fictional demonstrations."
+      },
+      ar: {
+        logo_sub: "وكالة رقمية",
+        nav_home: "الرئيسية",
+        nav_about: "من نحن",
+        nav_services: "الخدمات",
+        nav_portfolio: "الأعمال",
+        nav_process: "آلية العمل",
+        nav_policies: "السياسات",
+        nav_forum: "المنتدى",
+        nav_faq: "الأسئلة الشائعة",
+        nav_contact: "تواصل معنا",
+        cta_instagram: "راسلنا على إنستغرام",
+        cta_email: "راسلنا عبر البريد",
+        cta_project_brief: "طلب مشروع",
+        hero_kicker: "SITEUP DIGITAL · لبنان",
+        hero_headline: "مواقع إلكترونية، شات بوت بالذكاء الاصطناعي، وأساسات رقمية واضحة.",
+        hero_desc: "SiteUp Digital وكالة رقمية في لبنان تعمل على تطوير المواقع الإلكترونية، الشات بوت الذكي، محتوى السوشيال ميديا، إعداد ملف نشاطي التجاري على Google، الهوية البصرية، صيانة المواقع، وأنظمة الحجز.",
+        hero_secondary_cta: "استكشف النماذج",
+        hero_panel_label: "لمحة عن الوكالة",
+        snap_1_title: "تطوير المواقع وأنظمة الحجز",
+        snap_1_desc: "تصميم متجاوب، عرض الخدمات والمنتجات، بحث وتصفية، وتدفقات حجز بحسب نطاق المشروع.",
+        snap_2_title: "الشات بوت والحضور الرقمي",
+        snap_2_desc: "الإجابة عن الأسئلة الشائعة والمساعدة في التصفح، وتصاميم السوشيال ميديا والهوية وملف Google.",
+        snap_3_title: "معاينة قبل الدفع النهائي",
+        snap_3_desc: "لا يُشترط دفعة أولى قياسية لمشاريع المواقع، مع دعم فني لمدة 14 يوماً بعد التسليم.",
+        about_kicker: "من نحن",
+        about_heading: "عمل رقمي واضح وعملي من لبنان.",
+        about_intro: "SiteUp Digital وكالة رقمية في لبنان تركز على بناء مواقع عملية، وشات بوت بالذكاء الاصطناعي، وتصاميم الهوية والسوشيال ميديا، وإعداد ملف Google التجاري، وأنظمة الحجز، وصيانة المواقع.",
+        about_c1_k: "مهمتنا",
+        about_c1_t: "أدوات رقمية واضحة",
+        about_c1_d: "مساعدة الأعمال على عرض خدماتها بوضوح، والإجابة عن استفسارات العملاء الشائعة، وتنظيم الطلبات دون تعقيد غير ضروري.",
+        about_c2_k: "منهجيتنا",
+        about_c2_t: "تحديد النطاق قبل البدء",
+        about_c2_d: "نوضح المخرجات والمزايا والشروط بوضوح قبل بدء التنفيذ ليتوافق كل مشروع مع احتياجات العمل الفعلية.",
+        about_c3_k: "التزامنا",
+        about_c3_t: "تجربة استخدام موثوقة",
+        about_c3_d: "نولي أهمية للتصفح السلس على الجوال، والوضوح في عرض الإمكانات، وتقديم 14 يوماً من الدعم بعد التسليم.",
+        about_c4_k: "أهمية الحضور الرقمي",
+        about_c4_t: "سهولة الوصول والثقة",
+        about_c4_d: "يستحق كل نشاط تجاري مساحة رقمية واضحة ليتمكن العملاء المحتملون من معرفة التفاصيل والتواصل بسهولة.",
+        services_kicker: "الخدمات",
+        services_heading: "سبع خدمات رقمية متخصصة.",
+        services_sub: "يتم تخصيص كل مشروع وفق المتطلبات المتفق عليها؛ وتعتمد المزايا والتكاملات النهائية على نطاق العمل.",
+        portfolio_label: "Concept Projects & Website Demonstrations — مشاريع تجريبية وعروض توضيحية",
+        portfolio_heading: "ثمانية نماذج مواقع تفاعلية.",
+        portfolio_disclaimer: "هذه المواقع الثمانية هي مشاريع تجريبية افتراضية أنشأتها SiteUp Digital لعرض قدرات التصميم والواجهة والتفاعل، ولا تمثل عملاء حقيقيين أو مشاريع تجارية منفذة لعملاء.",
+        why_kicker: "لماذا تختار SITEUP DIGITAL",
+        why_heading: "خطوات واضحة وتوقعات واقعية.",
+        why_1_t: "معاينة قبل الدفع النهائي",
+        why_1_d: "لا تتطلب مشاريع المواقع دفعة أولى قياسية؛ يمكنك مراجعة المعاينة ضمن النطاق المتفق عليه قبل الدفع النهائي والتسليم.",
+        why_2_t: "متجاوبة وداعمة للعربية",
+        why_2_d: "مصممة لتعمل بسلاسة على الجوال والأجهزة اللوحية والحواسيب مع دعم العربية من اليمين إلى اليسار عند الحاجة.",
+        why_3_t: "نطاق صريح ودعم 14 يوماً",
+        why_3_d: "نوضح بوضوح ما يشمله النطاق وما يتطلب تكاملاً إضافياً، مع توفير 14 يوماً من الدعم بعد التسليم.",
+        process_kicker: "آلية العمل",
+        process_heading: "سبع خطوات واضحة من التواصل حتى التسليم.",
+        policies_kicker: "السياسات التجارية",
+        policies_heading: "شروط واضحة قبل بدء العمل.",
+        policies_sub: "سياسات بلغة واضحة حول الدفع، الملكية، التعديلات، الدعم، الاستضافة والنطاقات، الخدمات الشهرية، والأولوية.",
+        forum_kicker: "منتدى المجتمع",
+        forum_heading: "نقاشات، أسئلة، وملاحظات.",
+        forum_backend_note: "قم بإعداد رابط Supabase ومفتاح anon في SITEUP_CONFIG لتفعيل قاعدة البيانات الدائمة وصلاحيات الوصول وإشعارات البريد إلى 4siteup@gmail.com.",
+        faq_kicker: "الأسئلة الشائعة",
+        faq_heading: "إجابات عن الأسئلة المتكررة.",
+        faq_closing: "لا تزال لديك أسئلة؟ تواصل معنا عبر إنستغرام أو راسلنا عبر البريد الإلكتروني.",
+        contact_kicker: "التواصل وطلب مشروع",
+        contact_heading: "ابدأ المحادثة مع SiteUp Digital.",
+        contact_sub: "إنستغرام هو قناة التواصل الأساسية المستهدفة بعد إنشائه، والبريد الإلكتروني (4siteup@gmail.com) متاح للاستفسارات الرسمية وتفاصيل المشاريع.",
+        primary_channel_label: "قناة التواصل الأساسية",
+        ig_card_title: "قناة إنستغرام",
+        ig_card_desc: "لم يتم إنشاء حساب إنستغرام الرسمي بعد؛ وبمجرد ضبط الرابط سيتم تفعيل الرسائل المباشرة.",
+        secondary_channel_label: "قناة التواصل الرسمية الثانوية",
+        email_card_title: "الاستفسارات الرسمية عبر Gmail",
+        email_card_desc: "تفضل إرسال تفاصيل المشروع كتابياً؟ راسل بريدنا الرسمي مباشرة:",
+        form_heading: "نموذج الاستفسار وطلب المشروع",
+        form_config_note: "يتحقق النموذج من الحقول ويرسل إلى 4siteup@gmail.com عبر نقطة نهاية خلفية مهيأة (مع إبقاء المفاتيح السرية خارج الواجهة الأمامية). ولا يتم عرض تأكيد وهمي قبل التوصيل الفعلي.",
+        final_cta_kicker: "SITEUP DIGITAL · لبنان",
+        final_cta_title: "هل أنت مستعد لمناقشة مشروعك الرقمي القادم؟",
+        final_cta_desc: "تواصل عبر إنستغرام عند تفعيله أو أرسل تفاصيل مشروعك إلى 4siteup@gmail.com.",
+        footer_desc: "وكالة رقمية في لبنان تقدم تطوير المواقع، الشات بوت بالذكاء الاصطناعي، محتوى السوشيال ميديا، إعداد ملف Google التجاري، الهوية البصرية، الصيانة، وأنظمة الحجز.",
+        footer_nav_title: "التنقل والأقسام",
+        footer_services_title: "الخدمات الأساسية",
+        footer_contact_title: "قنوات التواصل",
+        footer_copyright: "© 2026 SiteUp Digital. جميع الحقوق محفوظة. المشاريع المعروضة في المعرض هي نماذج تجريبية افتراضية."
+      }
+    };
+
+    // =========================================================================
+    // 1. ALL 7 SERVICES DATA
+    // =========================================================================
+    const SERVICES_DATA = [
+      {
+        id: "web-dev",
+        code: "01",
+        titleEn: "Website Development",
+        titleAr: "تطوير المواقع الإلكترونية",
+        descEn: "We create tailored websites designed around your business goals, offering clear information, structured pages, and responsive layouts.",
+        descAr: "نصمم ونطور مواقع إلكترونية مخصصة لأهداف نشاطك التجاري مع عرض واضح للمعلومات وتجاوب مناسب لمختلف الشاشات.",
+        includesEn: "Custom design, mobile-friendly layouts, business/service/product displays, contact forms, social links, booking flows, search/filtering, interactive elements, landing pages, portfolios, and e-commerce when agreed (features depend on project scope).",
+        includesAr: "تصميم مخصص، تخطيط متجاوب للجوال، عرض الأعمال والخدمات والمنتجات، نماذج تواصل، روابط اجتماعية، حجز، بحث وتصفية، عناصر تفاعلية، صفحات هبوط، معرض أعمال، وتجارة إلكترونية عند الاتفاق (تختلف المزايا حسب نطاق المشروع).",
+        benefitsEn: "Presents your business clearly to visitors on mobile and desktop and supports key actions like inquiries or bookings.",
+        benefitsAr: "يعرض نشاطك بوضوح للزوار على الجوال والحاسوب ويدعم خطوات التواصل أو الحجز.",
+        exampleEn: "Service business site with clear sections, inquiry form, and portfolio or catalog view.",
+        exampleAr: "موقع خدمي بأقسام واضحة ونموذج استفسار وعرض للخدمات أو النماذج.",
+        serviceValue: "Website Development"
+      },
+      {
+        id: "ai-chatbots",
+        code: "02",
+        titleEn: "AI Chatbots",
+        titleAr: "الشات بوت بالذكاء الاصطناعي",
+        descEn: "We build chatbots that help businesses answer common questions, share information, and guide visitors smoothly.",
+        descAr: "نطور روبوتات محادثة ذكية تساعد الأعمال في الإجابة عن الأسئلة الشائعة وتوضيح المعلومات وتوجيه الزوار.",
+        includesEn: "Answering FAQs, sharing product/service details, guiding site navigation, assisting inquiries, automated replies, and saving time (basic chatbots vs. custom integrations vary by scope; unimplemented integrations are never promised).",
+        includesAr: "الإجابة عن الأسئلة المتكررة، توضيح الخدمات والمنتجات، المساعدة في التنقل، دعم الاستفسارات، والردود التلقائية لتوفير الوقت (تختلف الشات بوت الأساسية عن التكاملات المخصصة حسب النطاق).",
+        benefitsEn: "Reduces repetitive routine questions and gives visitors quick answers when they browse.",
+        benefitsAr: "يقلل الأسئلة المتكررة ويمنح الزوار إجابات سريعة أثناء التصفح.",
+        exampleEn: "Website assistant answering opening hours, service categories, and how to submit an inquiry.",
+        exampleAr: "مساعد على الموقع يجيب عن ساعات العمل والخدمات وكيفية إرسال طلب.",
+        serviceValue: "AI Chatbots"
+      },
+      {
+        id: "social-media",
+        code: "03",
+        titleEn: "Social Media Content Creation",
+        titleAr: "صناعة محتوى السوشيال ميديا",
+        descEn: "We help businesses maintain a consistent visual presence across social channels with clean, brand-aligned creatives.",
+        descAr: "نساعد الأعمال في الحفاظ على حضور بصري متناسق على منصات التواصل بتصاميم منسجمة مع الهوية.",
+        includesEn: "Promotional posts, social media graphics, story designs, product announcements, campaign visuals, and branded content.",
+        includesAr: "منشورات ترويجية، تصاميم سوشيال ميديا، تصاميم القصص (Stories)، إعلانات المنتجات، مرئيات الحملات، ومحتوى يحمل هوية العلامة.",
+        benefitsEn: "Keeps announcements and promotions visually organized and aligned with your brand.",
+        benefitsAr: "يجعل الإعلانات والعروض منظمة بصرياً ومتطابقة مع هوية العلامة.",
+        exampleEn: "Coordinated launch visuals and story templates for a new offering or seasonal update.",
+        exampleAr: "تصاميم إطلاق وقوالب قصص متناسقة لتحديث أو خدمة جديدة.",
+        serviceValue: "Social Media Content Creation"
+      },
+      {
+        id: "gbp",
+        code: "04",
+        titleEn: "Google Business Profile Setup and Optimization",
+        titleAr: "إعداد وتحسين ملف Google التجاري",
+        descEn: "We set up and organize Google Business Profiles so local customers can view accurate business details.",
+        descAr: "نعمل على إعداد وتنظيم ملف Google Business Profile ليعرض معلومات النشاط التجاري بدقة.",
+        includesEn: "Profile setup assistance, organizing business info, descriptions, category selection, photo/visual recommendations, optimization, and maintenance guidance (search rankings or specific business results are never guaranteed).",
+        includesAr: "المساعدة في إعداد الملف، تنظيم البيانات، كتابة الوصف، اختيار الفئات، توصيات الصور، التحسين، وإرشادات التحديث (لا يتم ضمان ترتيب محدد في البحث أو نتائج تجارية محددة).",
+        benefitsEn: "Keeps hours, contact details, and categories accurate and easy for visitors to check.",
+        benefitsAr: "يحافظ على دقة ساعات العمل وبيانات التواصل والفئات أمام الزوار.",
+        exampleEn: "Setting up categories, hours, and profile details for a local business listing.",
+        exampleAr: "إعداد الفئات وساعات العمل وتفاصيل الملف لنشاط محلي.",
+        serviceValue: "Google Business Profile Setup and Optimization"
+      },
+      {
+        id: "branding",
+        code: "05",
+        titleEn: "Graphic Design and Branding",
+        titleAr: "التصميم الجرافيكي والهوية البصرية",
+        descEn: "We shape cohesive visual identities and marketing graphics so a brand looks intentional and recognizable.",
+        descAr: "نصمم هويات بصرية متماسكة ومواد تسويقية تمنح العلامة مظهراً واضحاً ومتناسقاً.",
+        includesEn: "Logo design, brand identity, color palettes, typography selection, social graphics, promotional designs, and marketing materials.",
+        includesAr: "تصميم الشعارات، الهوية البصرية، لوحات الألوان، اختيار الخطوط، تصاميم السوشيال ميديا، التصاميم الترويجية، والمواد التسويقية.",
+        benefitsEn: "Establishes visual consistency across your website, social profiles, and printed or digital assets.",
+        benefitsAr: "يحقق تناسقاً بصرياً بين الموقع وحسابات التواصل والمواد التسويقية.",
+        exampleEn: "Defining primary/accent colors, font pairings, and promotional graphics for a brand launch.",
+        exampleAr: "تحديد الألوان والخطوط والتصاميم الترويجية لإطلاق علامة تجارية.",
+        serviceValue: "Graphic Design and Branding"
+      },
+      {
+        id: "maintenance",
+        code: "06",
+        titleEn: "Website Maintenance",
+        titleAr: "صيانة المواقع الإلكترونية",
+        descEn: "Ongoing care to keep an existing website accurate, functional, and checked—distinct from full redesigns or new builds.",
+        descAr: "متابعة مستمرة للحفاظ على دقة الموقع وعمله السليم، وهي خدمة مستقلة عن إعادة التصميم الكامل أو البناء الجديد.",
+        includesEn: "Content updates, minor website fixes, technical checks, general maintenance, and assistance with website issues (distinct from major redesigns or new development).",
+        includesAr: "تحديث المحتوى، إصلاحات طفيفة، فحوصات تقنية، صيانة عامة، ومساعدة في معالجة أعطال الموقع (تختلف عن إعادة التصميم الكبرى أو التطوير الجديد).",
+        benefitsEn: "Helps keep information up to date and addresses routine issues without starting from scratch.",
+        benefitsAr: "يساعد على إبقاء المعلومات محدثة ومعالجة الملاحظات الروتينية بسهولة.",
+        exampleEn: "Updating text, swapping visuals, or resolving a minor layout issue on an active site.",
+        exampleAr: "تحديث النصوص أو الصور أو معالجة ملاحظة عرض بسيطة على موقع قائم.",
+        serviceValue: "Website Maintenance"
+      },
+      {
+        id: "booking-systems",
+        code: "07",
+        titleEn: "Booking Systems",
+        titleAr: "أنظمة الحجز والمواعيد",
+        descEn: "Structured booking flows that help businesses collect appointment or reservation requests cleanly.",
+        descAr: "مسارات حجز منظمة تساعد الأعمال على استقبال طلبات المواعيد أو الحجوزات بشكل مرتب.",
+        includesEn: "Service selection, date/time selection, customer details, booking submissions, confirmation messages, booking management, and notifications where supported (advanced features may require additional integrations).",
+        includesAr: "اختيار الخدمة، تحديد التاريخ والوقت، بيانات العميل، إرسال طلب الحجز، رسائل التأكيد، إدارة الحجوزات، والإشعارات حيثما يدعمها النظام (قد تتطلب المزايا المتقدمة تكاملات إضافية).",
+        benefitsEn: "Organizes incoming requests with clear customer details and confirmation feedback.",
+        benefitsAr: "ينظم طلبات الحجز ببيانات واضحة وتأكيد فوري للمستخدم.",
+        exampleEn: "Appointment or reservation request form capturing service, preferred time, and contact info.",
+        exampleAr: "نموذج طلب موعد أو حجز يجمع الخدمة والوقت المفضل وبيانات التواصل.",
+        serviceValue: "Booking Systems"
+      }
+    ];
+
+    // =========================================================================
+    // 2. ALL 8 CONCEPT PROJECT DEMONSTRATIONS (EXACT URLS & CATEGORIES)
+    // =========================================================================
+    const CONCEPT_PROJECTS = [
+      {
+        id: "marlowe",
+        num: "01",
+        name: "The Marlowe Club",
+        category: "Premium Barbershop",
+        location: "Beirut, Lebanon",
+        url: "https://website-demos.4siteup.workers.dev/the_marlowe_club_premium_barbershop_beirut.html",
+        summaryEn: "Concept barbershop website demonstrating appointment booking flows, service showcases, and bilingual layout structure.",
+        summaryAr: "نموذج تجريبي لموقع صالون حلاقة يستعرض مسارات حجز المواعيد وعرض الخدمات وتعدد اللغات.",
+        notesEn: "Fictional concept demonstration built by SiteUp Digital to showcase barbershop UX and booking concepts.",
+        notesAr: "عرض تجريبي افتراضي من تطوير SiteUp Digital لاستعراض تصميم وتدفقات حجز صالونات الحلاقة.",
+        thumb: "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        id: "nerovelle",
+        num: "02",
+        name: "The Nerovelle",
+        category: "Five-Star Luxury Boutique Hotel",
+        location: "Beirut, Lebanon",
+        url: "https://website-demos.4siteup.workers.dev/the_nerovelle_beirut_five_star_luxury_boutique_hotel.html",
+        summaryEn: "Concept boutique hotel website highlighting suite presentation, amenities, dining sections, and reservation flows.",
+        summaryAr: "نموذج تجريبي لفندق بوتيك يستعرض عرض الأجنحة والمرافق وتجارب الضيافة وطلبات الحجز.",
+        notesEn: "Fictional concept demonstration built by SiteUp Digital for hospitality storytelling and room reservation UI.",
+        notesAr: "عرض تجريبي افتراضي من تطوير SiteUp Digital لتجربة الضيافة وواجهة حجز الغرف.",
+        thumb: "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        id: "zenthra",
+        num: "03",
+        name: "Zenthra Gaming",
+        category: "Gaming Store",
+        location: "Beirut, Lebanon",
+        url: "https://website-demos.4siteup.workers.dev/zenthra_gaming_light_editorial_gaming_storefront.html",
+        summaryEn: "Concept gaming storefront illustrating catalog filtering, product detail views, cart interactions, and order tracking UI.",
+        summaryAr: "نموذج تجريبي لمتجر ألعاب يوضح تصفية المنتجات وصفحات التفاصيل وسلة التسوق وتتبع الطلبات.",
+        notesEn: "Fictional concept demonstration built by SiteUp Digital for multi-category catalog browsing and storefront UI.",
+        notesAr: "عرض تجريبي افتراضي من تطوير SiteUp Digital لتصفح الفئات المتعددة وواجهة المتجر.",
+        thumb: "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        id: "aurelane",
+        num: "04",
+        name: "Aurelane Estates",
+        category: "Luxury Real Estate Agency",
+        location: "Beirut, Lebanon",
+        url: "https://website-demos.4siteup.workers.dev/aurelane_estates_luxury_real_estate_beirut.html",
+        summaryEn: "Concept real estate platform demonstrating property search filters, listing details, and inquiry workflows.",
+        summaryAr: "نموذج تجريبي لمنصة عقارية يوضح فلاتر البحث وتفاصيل العقارات ونماذج الاستفسار.",
+        notesEn: "Fictional concept demonstration built by SiteUp Digital for property filtering and listing presentation.",
+        notesAr: "عرض تجريبي افتراضي من تطوير SiteUp Digital لتصفية العقارات وعرض تفاصيلها.",
+        thumb: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        id: "casa-velora",
+        num: "05",
+        name: "Casa Velora",
+        category: "Italian Restaurant",
+        location: "Hamra, Beirut, Lebanon",
+        url: "https://website-demos.4siteup.workers.dev/casa_velora_italian_restaurant_hamra_beirut.html",
+        summaryEn: "Concept restaurant website featuring menu categories, table reservation requests, gallery views, and contact info.",
+        summaryAr: "نموذج تجريبي لمطعم يستعرض فئات القائمة وطلبات حجز الطاولات والمعرض ومعلومات التواصل.",
+        notesEn: "Fictional concept demonstration built by SiteUp Digital for restaurant menu presentation and table booking UI.",
+        notesAr: "عرض تجريبي افتراضي من تطوير SiteUp Digital لعرض القوائم وواجهة حجز الطاولات.",
+        thumb: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        id: "korvane",
+        num: "06",
+        name: "Korvane Motors",
+        category: "Luxury Automobile Dealership",
+        location: "Dbayeh, Lebanon",
+        url: "https://website-demos.4siteup.workers.dev/korvane_motors_luxury_automobile_dealership_dbayeh.html",
+        summaryEn: "Concept dealership website showing vehicle filtering, specifications, comparison views, and test drive requests.",
+        summaryAr: "نموذج تجريبي لمعرض سيارات يوضح تصفية المركبات والمواصفات والمقارنة وطلبات تجربة القيادة.",
+        notesEn: "Fictional concept demonstration built by SiteUp Digital for automotive catalog presentation and booking UI.",
+        notesAr: "عرض تجريبي افتراضي من تطوير SiteUp Digital لعرض المركبات وواجهة طلب تجربة القيادة.",
+        thumb: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        id: "orova",
+        num: "07",
+        name: "Orova Studio",
+        category: "Minimalist Fashion and Apparel Store",
+        location: "Beirut, Lebanon",
+        url: "https://website-demos.4siteup.workers.dev/orova_studio_minimalist_fashion_apparel_beirut.html",
+        summaryEn: "Concept apparel storefront demonstrating collection browsing, size/color selection, cart drawer, and checkout UI.",
+        summaryAr: "نموذج تجريبي لمتجر أزياء يوضح تصفح التشكيلات واختيار المقاسات والألوان وسلة التسوق وإتمام الطلب.",
+        notesEn: "Fictional concept demonstration built by SiteUp Digital for editorial apparel layout and shopping flow UI.",
+        notesAr: "عرض تجريبي افتراضي من تطوير SiteUp Digital لتصميم الأزياء ومسار التسوق.",
+        thumb: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        id: "steelvane",
+        num: "08",
+        name: "Steelvane Fitness",
+        category: "Premium Fitness Gym",
+        location: "Verdun, Beirut, Lebanon",
+        url: "https://website-demos.4siteup.workers.dev/steelvane_fitness_gym_verdun_beirut.html",
+        summaryEn: "Concept fitness club website showcasing facilities, class schedules, trainer profiles, and membership registration UI.",
+        summaryAr: "نموذج تجريبي لنادٍ رياضي يعرض المرافق وجداول الحصص والمدربين وواجهة تسجيل العضوية.",
+        notesEn: "Fictional concept demonstration built by SiteUp Digital for gym schedules, profiles, and registration UI.",
+        notesAr: "عرض تجريبي افتراضي من تطوير SiteUp Digital لجداول الحصص وملفات المدربين والتسجيل.",
+        thumb: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=80"
+      }
+    ];
+
+    // =========================================================================
+    // 3. ALL 7 PROCESS STEPS
+    // =========================================================================
+    const PROCESS_STEPS = [
+      {
+        step: "01",
+        titleEn: "Get in Touch",
+        titleAr: "التواصل الأولي",
+        descEn: "The client contacts us through Instagram or the website inquiry form.",
+        descAr: "يتواصل العميل معنا عبر إنستغرام أو نموذج الاستفسار في الموقع."
+      },
+      {
+        step: "02",
+        titleEn: "Discuss Requirements",
+        titleAr: "مناقشة المتطلبات",
+        descEn: "We discuss the business, its goals, desired features and project requirements.",
+        descAr: "نناقش النشاط التجاري وأهدافه والمزايا المطلوبة ومتطلبات المشروع."
+      },
+      {
+        step: "03",
+        titleEn: "Project Planning",
+        titleAr: "تخطيط المشروع",
+        descEn: "We agree on the scope, deliverables, timeline and terms before starting.",
+        descAr: "نتفق على النطاق والمخرجات والجدول الزمني والشروط قبل البدء."
+      },
+      {
+        step: "04",
+        titleEn: "Development",
+        titleAr: "التطوير والتنفيذ",
+        descEn: "We design and develop the agreed solution.",
+        descAr: "نصمم ونطور الحل المتفق عليه وفق المعايير المحددة."
+      },
+      {
+        step: "05",
+        titleEn: "Preview and Review",
+        titleAr: "المعاينة والمراجعة",
+        descEn: "The client receives a preview and can request revisions within the agreed project scope.",
+        descAr: "يحصل العميل على معاينة ويمكنه طلب التعديلات ضمن نطاق المشروع المتفق عليه."
+      },
+      {
+        step: "06",
+        titleEn: "Final Payment and Delivery",
+        titleAr: "الدفع النهائي والتسليم",
+        descEn: "The remaining payment is completed before final delivery and ownership handover.",
+        descAr: "تتم تسوية الدفعة المتبقية قبل التسليم النهائي ونقل الملكية."
+      },
+      {
+        step: "07",
+        titleEn: "Post-Delivery Support",
+        titleAr: "الدعم بعد التسليم",
+        descEn: "The client receives 14 days of website support after delivery, according to the agreed scope.",
+        descAr: "يحصل العميل على 14 يوماً من الدعم الفني للموقع بعد التسليم وفق النطاق المتفق عليه."
+      }
+    ];
+
+    // =========================================================================
+    // 4. ALL 7 BUSINESS POLICIES
+    // =========================================================================
+    const BUSINESS_POLICIES = [
+      {
+        key: "PAYMENT POLICY",
+        titleEn: "Payment Policy",
+        titleAr: "سياسة الدفع",
+        bulletsEn: [
+          "No standard upfront payment is required for website projects.",
+          "Clients can preview the website before final payment.",
+          "Full payment is required before final delivery and ownership handover.",
+          "Project scope and terms must be agreed upon before work begins."
+        ],
+        bulletsAr: [
+          "لا يُشترط دفعة أولى قياسية لمشاريع المواقع الإلكترونية.",
+          "يمكن للعملاء معاينة الموقع قبل الدفع النهائي.",
+          "يُشترط إتمام الدفع الكامل قبل التسليم النهائي ونقل الملكية.",
+          "يجب الاتفاق على نطاق المشروع وشروطه قبل بدء العمل."
+        ]
+      },
+      {
+        key: "OWNERSHIP",
+        titleEn: "Ownership",
+        titleAr: "الملكية",
+        bulletsEn: [
+          "The client receives ownership of the completed website after full payment.",
+          "Any ongoing administrative access or management arrangement must be agreed upon with the client."
+        ],
+        bulletsAr: [
+          "يحصل العميل على ملكية الموقع المكتمل بعد إتمام الدفع الكامل.",
+          "يتم الاتفاق مع العميل على أي ترتيبات تتعلق بالصلاحيات الإدارية أو الإدارة المستمرة."
+        ]
+      },
+      {
+        key: "REVISIONS",
+        titleEn: "Revisions",
+        titleAr: "التعديلات",
+        bulletsEn: [
+          "Revisions are handled during the review process according to the agreed project scope.",
+          "Additional features or major changes outside the original scope may require a separate agreement."
+        ],
+        bulletsAr: [
+          "تُنفذ التعديلات خلال مرحلة المراجعة وفق نطاق المشروع المتفق عليه.",
+          "قد تتطلب المزايا الإضافية أو التغييرات الجوهرية خارج النطاق الأصلي اتفاقاً مستقلاً."
+        ]
+      },
+      {
+        key: "SUPPORT",
+        titleEn: "Support",
+        titleAr: "الدعم الفني",
+        bulletsEn: [
+          "Website projects include 14 days of post-delivery support.",
+          "Ongoing maintenance can be arranged separately."
+        ],
+        bulletsAr: [
+          "تشمل مشاريع المواقع 14 يوماً من الدعم بعد التسليم.",
+          "يمكن ترتيب الصيانة المستمرة بشكل منفصل."
+        ]
+      },
+      {
+        key: "HOSTING AND DOMAINS",
+        titleEn: "Hosting and Domains",
+        titleAr: "الاستضافة والنطاقات",
+        bulletsEn: [
+          "Clients may use an available free hosting option where suitable.",
+          "Custom domains and paid hosting may involve third-party costs.",
+          "Domain and hosting services are not automatically included."
+        ],
+        bulletsAr: [
+          "يمكن للعملاء الاستفادة من خيار استضافة مجاني متاح عندما يكون مناسباً.",
+          "قد تترتب تكاليف لطرف ثالث على النطاقات المخصصة والاستضافة المدفوعة.",
+          "خدمات النطاق والاستضافة غير مشمولة تلقائياً."
+        ]
+      },
+      {
+        key: "MONTHLY SERVICES",
+        titleEn: "Monthly Services",
+        titleAr: "الخدمات الشهرية",
+        bulletsEn: [
+          "Monthly services can be cancelled by the client at any time, subject to the agreed terms."
+        ],
+        bulletsAr: [
+          "يمكن للعميل إلغاء الخدمات الشهرية في أي وقت وفق الشروط المتفق عليها."
+        ]
+      },
+      {
+        key: "PRIORITY SERVICE",
+        titleEn: "Priority Service",
+        titleAr: "الخدمة ذات الأولوية",
+        bulletsEn: [
+          "Priority service is available as an optional upgrade.",
+          "Priority requests receive additional scheduling priority."
+        ],
+        bulletsAr: [
+          "تتوفر الخدمة ذات الأولوية كخيار إضافي.",
+          "تحصل الطلبات ذات الأولوية على أولوية إضافية في الجدولة."
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 5. ALL 14 REQUIRED FAQ ITEMS
+    // =========================================================================
+    const FAQ_ITEMS = [
+      {
+        qEn: "What does SiteUp Digital do?",
+        qAr: "ماذا تقدم SiteUp Digital؟",
+        aEn: "SiteUp Digital is a digital agency in Lebanon providing website development, AI chatbots, social media content creation, Google Business Profile setup and optimization, graphic design and branding, website maintenance, and booking systems.",
+        aAr: "SiteUp Digital وكالة رقمية في لبنان تقدم تطوير المواقع، الشات بوت بالذكاء الاصطناعي، صناعة محتوى السوشيال ميديا، إعداد وتحسين ملف Google التجاري، التصميم الجرافيكي والهوية، صيانة المواقع، وأنظمة الحجز."
+      },
+      {
+        qEn: "What services do you offer?",
+        qAr: "ما هي الخدمات التي توفرونها؟",
+        aEn: "We offer seven core services: Website Development, AI Chatbots, Social Media Content Creation, Google Business Profile Setup and Optimization, Graphic Design and Branding, Website Maintenance, and Booking Systems.",
+        aAr: "نقدم سبع خدمات رئيسية: تطوير المواقع الإلكترونية، الشات بوت بالذكاء الاصطناعي، صناعة محتوى السوشيال ميديا، إعداد وتحسين ملف Google التجاري، التصميم الجرافيكي والهوية، صيانة المواقع، وأنظمة الحجز."
+      },
+      {
+        qEn: "Can you create a website for my business?",
+        qAr: "هل يمكنكم إنشاء موقع إلكتروني لنشاطي التجاري؟",
+        aEn: "Yes. We build websites tailored to agreed business requirements, including informational sites, showcases, landing pages, portfolios, and interactive features depending on project scope.",
+        aAr: "نعم، ننشئ مواقع إلكترونية مصممة وفق متطلبات العمل المتفق عليها، بما في ذلك المواقع التعريفية، عروض الخدمات أو المنتجات، صفحات الهبوط، ومعارض الأعمال حسب النطاق."
+      },
+      {
+        qEn: "Can you create an online store?",
+        qAr: "هل يمكنكم إنشاء متجر إلكتروني؟",
+        aEn: "E-commerce functionality can be included when agreed upon as part of a website development project scope.",
+        aAr: "يمكن تضمين وظائف المتجر الإلكتروني عند الاتفاق عليها ضمن نطاق مشروع تطوير الموقع."
+      },
+      {
+        qEn: "Can you build an AI chatbot?",
+        qAr: "هل يمكنكم بناء شات بوت بالذكاء الاصطناعي؟",
+        aEn: "Yes. We develop chatbots that help answer FAQs, share product or service information, assist site navigation, and support customer inquiries, scaled to the agreed scope.",
+        aAr: "نعم، نطور شات بوت يساعد في الإجابة عن الأسئلة الشائعة وتوضيح معلومات الخدمات أو المنتجات وتوجيه الزوار ودعم الاستفسارات وفق النطاق المتفق عليه."
+      },
+      {
+        qEn: "Can I request a custom website design?",
+        qAr: "هل يمكنني طلب تصميم موقع مخصص؟",
+        aEn: "Yes. Custom website design is part of our website development offering, aligned with your brand identity and agreed project requirements.",
+        aAr: "نعم، يُعد التصميم المخصص جزءاً من تطوير المواقع بما يتماشى مع هوية نشاطك والمتطلبات المتفق عليها."
+      },
+      {
+        qEn: "How does the development process work?",
+        qAr: "كيف تسير خطوات العمل والتطوير؟",
+        aEn: "Our process follows seven steps: 1) Get in touch via Instagram or the inquiry form, 2) Discuss requirements, 3) Agree on scope, deliverables, timeline, and terms in project planning, 4) Development, 5) Preview and review within agreed scope, 6) Final payment before delivery and ownership handover, and 7) 14 days of post-delivery support.",
+        aAr: "تسير العملية عبر سبع خطوات: 1) التواصل عبر إنستغرام أو نموذج الاستفسار، 2) مناقشة المتطلبات، 3) الاتفاق على النطاق والمخرجات والمدة والشروط، 4) التطوير، 5) المعاينة والمراجعة ضمن النطاق، 6) الدفع النهائي قبل التسليم ونقل الملكية، و7) دعم لمدة 14 يوماً بعد التسليم."
+      },
+      {
+        qEn: "Can I preview my website before final payment?",
+        qAr: "هل يمكنني معاينة الموقع قبل الدفع النهائي؟",
+        aEn: "Yes. No standard upfront payment is required for website projects, and you can preview the site before final payment is completed.",
+        aAr: "نعم، لا يُشترط دفعة أولى قياسية لمشاريع المواقع ويمكنك معاينة الموقع قبل إتمام الدفع النهائي."
+      },
+      {
+        qEn: "Who owns the website after payment?",
+        qAr: "لمن تعود ملكية الموقع بعد الدفع؟",
+        aEn: "The client receives ownership of the completed website after full payment, with any ongoing administrative access or management arranged with the client.",
+        aAr: "يحصل العميل على ملكية الموقع المكتمل بعد الدفع الكامل، ويتم الاتفاق معه على أي ترتيبات تتعلق بالصلاحيات الإدارية أو الإدارة المستمرة."
+      },
+      {
+        qEn: "Is website maintenance available?",
+        qAr: "هل تتوفر خدمة صيانة المواقع؟",
+        aEn: "Yes. Every website project includes 14 days of post-delivery support, and ongoing maintenance (content updates, minor fixes, technical checks, issue assistance) can be arranged separately—distinct from major redesigns or new builds.",
+        aAr: "نعم، يتضمن كل مشروع موقع 14 يوماً من الدعم بعد التسليم، ويمكن ترتيب الصيانة المستمرة (تحديث المحتوى، إصلاحات طفيفة، فحوصات تقنية، ومعالجة الملاحظات) بشكل منفصل عن إعادة التصميم أو البناء الجديد."
+      },
+      {
+        qEn: "Do you provide booking systems?",
+        qAr: "هل توفرون أنظمة حجز؟",
+        aEn: "Yes. We build booking systems supporting service selection, date and time selection, customer details, booking submissions, confirmation messages, and management, with advanced integrations added where agreed and supported.",
+        aAr: "نعم، نوفر أنظمة حجز تدعم اختيار الخدمة، تحديد التاريخ والوقت، بيانات العميل، إرسال الحجز، رسائل التأكيد، والإدارة، مع إضافة التكاملات المتقدمة عند الاتفاق ودعمها."
+      },
+      {
+        qEn: "Can I contact you through Instagram?",
+        qAr: "هل يمكنني التواصل معكم عبر إنستغرام؟",
+        aEn: "Instagram is our intended primary contact channel once our account URL is configured. Until created, buttons show 'Instagram Coming Soon' and you can reach us at 4siteup@gmail.com.",
+        aAr: "إنستغرام هو قناة التواصل الأساسية المستهدفة بعد ضبط رابط الحساب؛ وحتى إنشائه يظهر خيار 'إنستغرام قريباً' ويمكن التواصل عبر 4siteup@gmail.com."
+      },
+      {
+        qEn: "How do I request a project?",
+        qAr: "كيف أطلب مشروعاً؟",
+        aEn: "You can use the Project Inquiry / Service brief form on this page, email 4siteup@gmail.com with your business details and what you need, or message us on Instagram once configured.",
+        aAr: "يمكنك استخدام نموذج طلب المشروع في الصفحة أو مراسلتنا عبر 4siteup@gmail.com مع توضيح تفاصيل نشاطك وما تحتاجه، أو عبر إنستغرام بعد تفعيله."
+      },
+      {
+        qEn: "How does the community forum work?",
+        qAr: "كيف يعمل منتدى المجتمع؟",
+        aEn: "Visitors can browse discussions across six categories, search topics, register/sign in via Supabase Auth to post and reply, report posts, and manage notification preferences once Supabase and the notification endpoint for 4siteup@gmail.com are configured.",
+        aAr: "يمكن للزوار تصفح النقاشات ضمن ست فئات، والبحث في المواضيع، وإنشاء حساب أو تسجيل الدخول عبر Supabase Auth للنشر والرد، والإبلاغ عن المشاركات، وضبط تفضيلات الإشعارات بعد ربط Supabase ونقطة إشعارات 4siteup@gmail.com."
+      }
+    ];
+
+    // =========================================================================
+    // 6. COMMUNITY FORUM STATE, SUPABASE AUTH & DATABASE INTEGRATION
+    // =========================================================================
+    const DEFAULT_FORUM_CATEGORIES = [
+      "General Discussions",
+      "Website Development",
+      "AI and Automation",
+      "Digital Marketing",
+      "Business Questions",
+      "Suggestions and Feedback"
+    ];
+
+    // Non-member demonstration previews (clearly marked as demonstration previews, not real community users)
+    const DEMO_PREVIEW_THREADS = [
+      {
+        id: "demo-preview-1",
+        category: "Website Development",
+        title: "Demo Preview: Scoping a service site with a booking request section",
+        authorName: "Demonstration Preview",
+        authorRole: "preview",
+        date: "2026-11-24",
+        reported: false,
+        reportReason: "",
+        body: "Demonstration preview only (connect Supabase to load real community discussions). Clarifying core services, booking fields, and required content early keeps project scope clear.",
+        replies: []
+      }
+    ];
+
+    let currentLang = safeRead("siteup_lang", "en");
+    let activePortfolioCategory = "All";
+    let inspectedProjectId = null;
+
+    let forumState = safeRead("siteup_forum_v2", {
+      categories: [...DEFAULT_FORUM_CATEGORIES],
+      threads: [...DEMO_PREVIEW_THREADS],
+      currentUser: null,
+      activeCategory: "All",
+      selectedThreadId: DEMO_PREVIEW_THREADS[0].id,
+      moderationOpen: false,
+      newThreadOpen: false
+    });
+
+    function persistForum() {
+      safeWrite("siteup_forum_v2", forumState);
+    }
+
+    let supabaseSession = safeRead("siteup_sb_session", null);
+
+    function toggleSupabaseSetupGuide() {
+      const el = document.getElementById("supabaseSetupGuide");
+      if (el) el.classList.toggle("hidden");
+    }
+
+    function updateForumBackendBadge(statusOverride = null) {
+      const badge = document.getElementById("forumBackendBadge");
+      if (!badge) return;
+      if (statusOverride) {
+        badge.textContent = statusOverride;
+        return;
+      }
+      if (isSupabaseConfigured()) {
+        badge.textContent = currentLang === "ar"
+          ? "Supabase متصل · قاعدة بيانات وصلاحيات RLS"
+          : "Supabase Connected · Persistent DB & RLS";
+        badge.className = "mono text-[11px] font-semibold px-2.5 py-1 rounded-full bg-emerald-950/90 text-emerald-300 border border-emerald-500/40";
+      } else {
+        badge.textContent = currentLang === "ar"
+          ? "بانتظار إعداد Supabase (معاينة تجريبية)"
+          : "Supabase Not Configured (Preview Mode)";
+        badge.className = "mono text-[11px] font-semibold px-2.5 py-1 rounded-full bg-surface text-gold border border-gold/30";
+      }
+    }
+
+    function sbBaseUrl() {
+      return String(SITEUP_CONFIG.supabase.url || "").trim().replace(/\/+$/, "");
+    }
+
+    function sbHeaders(extra = {}, useUserToken = true) {
+      const token =
+        useUserToken && supabaseSession && supabaseSession.access_token
+          ? supabaseSession.access_token
+          : SITEUP_CONFIG.supabase.anonKey;
+      return {
+        "apikey": SITEUP_CONFIG.supabase.anonKey,
+        "Authorization": `Bearer ${token}`,
+        "Content-Type": "application/json",
+        ...extra
+      };
+    }
+
+    async function fetchServerProfile(userId, accessToken) {
+      const res = await fetch(
+        `${sbBaseUrl()}/rest/v1/profiles?id=eq.${encodeURIComponent(userId)}&select=id,display_name,role,notify_on_replies`,
+        {
+          headers: {
+            "apikey": SITEUP_CONFIG.supabase.anonKey,
+            "Authorization": `Bearer ${accessToken}`
+          }
+        }
+      );
+      if (!res.ok) return null;
+      const rows = await res.json();
+      return Array.isArray(rows) && rows[0] ? rows[0] : null;
+    }
+
+    async function dispatchForumAlert(eventType, payload) {
+      const url = String((SITEUP_CONFIG.supabase && SITEUP_CONFIG.supabase.notificationsWebhookUrl) || "").trim();
+      if (!url || !supabaseSession || !supabaseSession.access_token) return;
+      try {
+        await fetch(url, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Authorization": `Bearer ${supabaseSession.access_token}`
+          },
+          body: JSON.stringify({
+            event: eventType,
+            ...payload
+          })
+        });
+      } catch (e) {
+        // Surface notification delivery issues if needed
+      }
+    }
+
+    async function syncForumFromSupabase() {
+      updateForumBackendBadge();
+      if (!isSupabaseConfigured()) return;
+
+      try {
+        const base = sbBaseUrl();
+
+        // Restore or refresh Supabase Auth session if present
+        if (supabaseSession && supabaseSession.access_token) {
+          const uRes = await fetch(`${base}/auth/v1/user`, {
+            headers: {
+              "apikey": SITEUP_CONFIG.supabase.anonKey,
+              "Authorization": `Bearer ${supabaseSession.access_token}`
+            }
+          });
+          if (uRes.ok) {
+            const uData = await uRes.json();
+            const prof = await fetchServerProfile(uData.id, supabaseSession.access_token);
+            forumState.currentUser = {
+              id: uData.id,
+              email: uData.email,
+              name: (prof && prof.display_name) || uData.email.split("@")[0],
+              role: (prof && prof.role) === "admin" ? "admin" : "member",
+              notifyReplies: prof ? Boolean(prof.notify_on_replies) : true
+            };
+          } else {
+            supabaseSession = null;
+            forumState.currentUser = null;
+            safeWrite("siteup_sb_session", null);
+          }
+        }
+
+        const [catRes, thrRes, repRes, profRes] = await Promise.all([
+          fetch(`${base}/rest/v1/forum_categories?select=id,name,sort_order&order=sort_order.asc`, { headers: sbHeaders({}, false) }),
+          fetch(`${base}/rest/v1/forum_discussions?select=*&order=created_at.desc`, { headers: sbHeaders({}, false) }),
+          fetch(`${base}/rest/v1/forum_replies?select=*&order=created_at.asc`, { headers: sbHeaders({}, false) }),
+          fetch(`${base}/rest/v1/profiles?select=id,display_name,role`, { headers: sbHeaders({}, false) })
+        ]);
+
+        if (!catRes.ok || !thrRes.ok || !repRes.ok) {
+          throw new Error("Failed reading Supabase forum tables");
+        }
+
+        const catRows = await catRes.json();
+        const thrRows = await thrRes.json();
+        const repRows = await repRes.json();
+        const profRows = profRes.ok ? await profRes.json() : [];
+
+        const profileMap = new Map();
+        if (Array.isArray(profRows)) {
+          profRows.forEach((p) => profileMap.set(p.id, p));
+        }
+
+        const catMap = new Map();
+        if (Array.isArray(catRows) && catRows.length) {
+          forumState.categories = catRows.map((c) => c.name);
+          catRows.forEach((c) => catMap.set(c.id, c.name));
+        }
+
+        let openReports = [];
+        if (forumState.currentUser && forumState.currentUser.role === "admin") {
+          const rptRes = await fetch(
+            `${base}/rest/v1/content_reports?status=eq.open&select=*&order=created_at.desc`,
+            { headers: sbHeaders({}, true) }
+          );
+          if (rptRes.ok) {
+            openReports = await rptRes.json();
+          }
+        }
+
+        forumState.threads = Array.isArray(thrRows)
+          ? thrRows.map((t) => {
+              const authorProf = profileMap.get(t.author_id);
+              const tReports = openReports.filter((r) => r.target_type === "discussion" && r.discussion_id === t.id);
+              return {
+                id: t.id,
+                authorId: t.author_id,
+                category: catMap.get(t.category_id) || "General Discussions",
+                title: t.title,
+                body: t.body,
+                authorName: (authorProf && authorProf.display_name) || "Member",
+                authorRole: (authorProf && authorProf.role) || "member",
+                date: String(t.created_at || new Date().toISOString()).slice(0, 10),
+                reported: tReports.length > 0,
+                reportIds: tReports.map((r) => r.id),
+                replies: Array.isArray(repRows)
+                  ? repRows
+                      .filter((r) => r.discussion_id === t.id)
+                      .map((r) => {
+                        const rProf = profileMap.get(r.author_id);
+                        const rReports = openReports.filter((x) => x.target_type === "reply" && x.reply_id === r.id);
+                        return {
+                          id: r.id,
+                          authorId: r.author_id,
+                          authorName: (rProf && rProf.display_name) || "Member",
+                          authorRole: (rProf && rProf.role) || "member",
+                          date: String(r.created_at || new Date().toISOString()).slice(0, 10),
+                          reported: rReports.length > 0,
+                          reportIds: rReports.map((x) => x.id),
+                          text: r.body
+                        };
+                      })
+                  : []
+              };
+            })
+          : [];
+
+        if (forumState.threads[0] && !forumState.threads.some((x) => x.id === forumState.selectedThreadId)) {
+          forumState.selectedThreadId = forumState.threads[0].id;
+        }
+
+        persistForum();
+        renderForum();
+      } catch (err) {
+        updateForumBackendBadge("Supabase Query Error · Check Config/RLS");
+      }
+    }
+
+    // =========================================================================
+    // 7. LANGUAGE SWITCHER (EN LTR / AR RTL)
+    // =========================================================================
+    function applyLanguage(lang) {
+      currentLang = lang === "ar" ? "ar" : "en";
+      safeWrite("siteup_lang", currentLang);
+
+      document.documentElement.setAttribute("lang", currentLang);
+      document.documentElement.setAttribute("dir", currentLang === "ar" ? "rtl" : "ltr");
+
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        const active = btn.getAttribute("data-lang-btn") === currentLang;
+        btn.className = active
+          ? "lang-btn px-2.5 py-1 rounded-full mono text-[11px] font-semibold bg-gold text-obsidian transition-colors"
+          : "lang-btn px-2.5 py-1 rounded-full text-[11px] font-semibold text-ash hover:text-white transition-colors";
+      });
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (I18N[currentLang] && I18N[currentLang][key]) {
+          el.textContent = I18N[currentLang][key];
+        }
+      });
+
+      applyContactLinks();
+
+      const pSearch = document.getElementById("portfolioSearch");
+      if (pSearch) {
+        pSearch.placeholder = currentLang === "ar" ? "ابحث عن مشروع أو فئة..." : "Search concept or category...";
+      }
+      const fSearch = document.getElementById("forumSearchInput");
+      if (fSearch) {
+        fSearch.placeholder = currentLang === "ar" ? "ابحث في نقاشات المنتدى..." : "Search forum discussions...";
+      }
+
+      renderServices();
+      renderPortfolioFilters();
+      filterPortfolio();
+      renderSteps();
+      renderPolicies();
+      renderForum();
+      renderFaq();
+      setTimeout(runRevealObserver, 30);
+    }
+
+    function setLanguage(lang) {
+      applyLanguage(lang);
+    }
+
+    function toggleMobileNav() {
+      document.getElementById("mobileNav").classList.toggle("hidden");
+    }
+
+    function closeMobileNav() {
+      document.getElementById("mobileNav").classList.add("hidden");
+    }
+
+    // =========================================================================
+    // 8. RENDER SERVICES, PORTFOLIO, STEPS, POLICIES & FAQ
+    // =========================================================================
+    function renderServices() {
+      const grid = document.getElementById("servicesGrid");
+      if (!grid) return;
+
+      const isAr = currentLang === "ar";
+      grid.innerHTML = SERVICES_DATA.map((s) => `
+        <article class="reveal surface-card rounded-2xl p-6 flex flex-col justify-between gap-5" onmousemove="trackCardSpotlight(event, this)">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="mono text-xs font-bold text-gold">${s.code}</span>
+              <span class="mono text-[10px] uppercase tracking-wider px-2 py-0.5 rounded bg-white/[0.04] border border-white/[0.08] text-ash">
+                ${isAr ? "خدمة" : "SERVICE"}
+              </span>
+            </div>
+
+            <h3 class="text-lg font-bold text-white">${isAr ? s.titleAr : s.titleEn}</h3>
+            <p class="text-xs text-ash leading-relaxed">${isAr ? s.descAr : s.descEn}</p>
+
+            <div class="space-y-2 pt-2 border-t border-white/[0.07] text-xs">
+              <div>
+                <span class="font-semibold text-white">${isAr ? "ما تشمله الخدمة: " : "What It Includes: "}</span>
+                <span class="text-ash">${isAr ? s.includesAr : s.includesEn}</span>
+              </div>
+              <div>
+                <span class="font-semibold text-white">${isAr ? "الفائدة للأعمال: " : "Business Benefits: "}</span>
+                <span class="text-ash">${isAr ? s.benefitsAr : s.benefitsEn}</span>
+              </div>
+              <div>
+                <span class="font-semibold text-white">${isAr ? "مثال عملي: " : "Example Use: "}</span>
+                <span class="text-ash">${isAr ? s.exampleAr : s.exampleEn}</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-2">
+            <button type="button" onclick="openInquiryModal('${escapeAttr(s.serviceValue)}')"
+                    class="w-full py-2.5 px-4 rounded-xl bg-obsidian hover:bg-gold hover:text-obsidian border border-white/15 hover:border-gold text-white text-xs font-bold transition-colors">
+              ${isAr ? "استفسر عن هذه الخدمة" : "Inquire About Service"}
+            </button>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function renderPortfolioFilters() {
+      const bar = document.getElementById("portfolioFilters");
+      if (!bar) return;
+      const categories = ["All", ...CONCEPT_PROJECTS.map((p) => p.category)];
+      bar.innerHTML = categories.map((cat) => {
+        const active = activePortfolioCategory === cat;
+        const label = cat === "All" ? (currentLang === "ar" ? "الكل (8)" : "All (8)") : cat;
+        return `
+          <button type="button" onclick="selectPortfolioCategory('${escapeAttr(cat)}')"
+                  class="px-3 py-1.5 rounded-full text-[11px] font-semibold transition-colors ${
+                    active
+                      ? "bg-gold text-obsidian font-bold"
+                      : "bg-obsidian text-ash hover:text-white border border-white/[0.08]"
+                  }">
+            ${label}
+          </button>
+        `;
+      }).join("");
+    }
+
+    function selectPortfolioCategory(cat) {
+      activePortfolioCategory = cat;
+      renderPortfolioFilters();
+      filterPortfolio();
+    }
+
+    function filterPortfolio() {
+      const grid = document.getElementById("portfolioGrid");
+      if (!grid) return;
+
+      const q = ((document.getElementById("portfolioSearch") || {}).value || "").trim().toLowerCase();
+      const isAr = currentLang === "ar";
+
+      const matches = CONCEPT_PROJECTS.filter((p) => {
+        const matchCat = activePortfolioCategory === "All" || p.category === activePortfolioCategory;
+        const matchText =
+          !q ||
+          p.name.toLowerCase().includes(q) ||
+          p.category.toLowerCase().includes(q) ||
+          p.location.toLowerCase().includes(q) ||
+          p.summaryEn.toLowerCase().includes(q) ||
+          p.summaryAr.toLowerCase().includes(q);
+        return matchCat && matchText;
+      });
+
+      if (!matches.length) {
+        grid.innerHTML = `
+          <div class="col-span-full surface-card rounded-2xl p-8 text-center space-y-3">
+            <p class="text-xs text-ash">${isAr ? "لا توجد نماذج مطابقة للبحث أو الفئة." : "No concept projects match your search or category filter."}</p>
+            <button type="button" onclick="resetPortfolioFilter()" class="px-4 py-2 rounded-xl bg-gold text-obsidian text-xs font-bold">
+              ${isAr ? "إعادة ضبط الفلاتر" : "Reset Filters"}
+            </button>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = matches.map((p) => `
+        <article class="reveal surface-card rounded-2xl overflow-hidden flex flex-col justify-between" onmousemove="trackCardSpotlight(event, this)">
+          <div>
+            <div class="relative h-40 bg-obsidian border-b border-white/[0.07] overflow-hidden">
+              <img src="${p.thumb}"
+                   onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=80';"
+                   alt="${escapeAttr(p.name)} — ${escapeAttr(p.category)} concept preview"
+                   class="w-full h-full object-cover opacity-85 hover:scale-105 transition-transform duration-500"
+                   loading="lazy" />
+              <span class="mono absolute top-2.5 start-2.5 text-[10px] font-bold px-2 py-0.5 rounded bg-obsidian/90 text-gold border border-gold/30">
+                ${p.num} · ${isAr ? "نموذج تجريبي" : "CONCEPT"}
+              </span>
+            </div>
+
+            <div class="p-4 space-y-2">
+              <p class="mono text-[10px] uppercase tracking-wider text-gold">${p.category}</p>
+              <h3 class="text-base font-bold text-white">${p.name}</h3>
+              <p class="mono text-[11px] text-ash">${p.location}</p>
+              <p class="text-xs text-ash leading-relaxed">${isAr ? p.summaryAr : p.summaryEn}</p>
+            </div>
+          </div>
+
+          <div class="px-4 pb-4 pt-2 flex items-center gap-2">
+            <a href="${p.url}" target="_blank" rel="noopener noreferrer"
+               class="flex-1 text-center py-2 px-3 rounded-xl bg-gold hover:bg-gold-bright text-obsidian text-xs font-bold transition-colors">
+              ${isAr ? "معاينة الموقع" : "Visit Live Demo"} ↗
+            </a>
+            <button type="button" onclick="inspectProject('${p.id}')"
+                    class="py-2 px-3 rounded-xl bg-obsidian hover:bg-elevated border border-white/15 text-white text-xs font-semibold transition-colors">
+              ${isAr ? "تفاصيل" : "Details"}
+            </button>
+          </div>
+        </article>
+      `).join("");
+
+      setTimeout(runRevealObserver, 25);
+    }
+
+    function resetPortfolioFilter() {
+      activePortfolioCategory = "All";
+      const inp = document.getElementById("portfolioSearch");
+      if (inp) inp.value = "";
+      renderPortfolioFilters();
+      filterPortfolio();
+    }
+
+    function inspectProject(id) {
+      inspectedProjectId = id;
+      const box = document.getElementById("portfolioInspector");
+      const proj = CONCEPT_PROJECTS.find((p) => p.id === id);
+      if (!proj || !box) return;
+
+      const isAr = currentLang === "ar";
+      box.innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-white/[0.08] pb-3">
+          <div>
+            <span class="mono text-[10px] uppercase tracking-wider text-gold">${proj.num} · ${proj.category} · ${proj.location}</span>
+            <h3 class="text-xl font-bold text-white mt-0.5">${proj.name}</h3>
+          </div>
+          <button type="button" onclick="closeProjectInspector()"
+                  class="px-3.5 py-1.5 rounded-xl bg-obsidian hover:bg-elevated border border-white/15 text-xs font-semibold text-white">
+            ← ${isAr ? "العودة إلى كامل المعرض" : "Return to Full Portfolio"}
+          </button>
+        </div>
+
+        <p class="text-xs sm:text-sm text-ash leading-relaxed">${isAr ? proj.notesAr : proj.notesEn}</p>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <a href="${proj.url}" target="_blank" rel="noopener noreferrer"
+             class="px-5 py-2.5 rounded-xl bg-gold hover:bg-gold-bright text-obsidian text-xs font-bold">
+            ${isAr ? "فتح العرض المباشر" : "Open Live Demo"} ↗
+          </a>
+          <a href="#" data-ig-link target="_blank" rel="noopener noreferrer"
+             class="px-4 py-2.5 rounded-xl bg-obsidian hover:bg-elevated border border-white/15 text-white text-xs font-semibold">
+            <span data-ig-label>${isAr ? "راسلنا على إنستغرام" : "Message Us on Instagram"}</span>
+          </a>
+        </div>
+      `;
+      applyContactLinks();
+      box.classList.remove("hidden");
+      box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+
+    function closeProjectInspector() {
+      inspectedProjectId = null;
+      document.getElementById("portfolioInspector").classList.add("hidden");
+    }
+
+    function renderSteps() {
+      const grid = document.getElementById("stepsGrid");
+      if (!grid) return;
+      const isAr = currentLang === "ar";
+      grid.innerHTML = PROCESS_STEPS.map((st) => `
+        <div class="reveal surface-card rounded-2xl p-5 space-y-2">
+          <span class="mono text-xs font-bold text-gold">${isAr ? "الخطوة " : "STEP "}${st.step}</span>
+          <h3 class="text-base font-bold text-white">${isAr ? st.titleAr : st.titleEn}</h3>
+          <p class="text-xs text-ash leading-relaxed">${isAr ? st.descAr : st.descEn}</p>
+        </div>
+      `).join("");
+    }
+
+    function renderPolicies() {
+      const grid = document.getElementById("policiesGrid");
+      if (!grid) return;
+      const isAr = currentLang === "ar";
+      grid.innerHTML = BUSINESS_POLICIES.map((pol) => {
+        const items = isAr ? pol.bulletsAr : pol.bulletsEn;
+        return `
+          <div class="reveal surface-card rounded-2xl p-5 space-y-3">
+            <span class="mono text-[10px] font-semibold uppercase tracking-[0.18em] text-gold">${pol.key}</span>
+            <h3 class="text-base font-bold text-white">${isAr ? pol.titleAr : pol.titleEn}</h3>
+            <ul class="space-y-2 text-xs text-ash leading-relaxed list-disc ps-4">
+              ${items.map((b) => `<li>${b}</li>`).join("")}
+            </ul>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function renderFaq() {
+      const wrap = document.getElementById("faqAccordion");
+      if (!wrap) return;
+      const isAr = currentLang === "ar";
+
+      wrap.innerHTML = FAQ_ITEMS.map((item, idx) => `
+        <div class="bg-card border border-white/[0.08] rounded-xl overflow-hidden">
+          <button type="button" onclick="toggleFaqItem(${idx})" aria-expanded="false" id="faqBtn-${idx}"
+                  class="w-full px-5 py-4 text-start flex items-center justify-between gap-4 hover:bg-white/[0.02] transition-colors">
+            <span class="text-xs sm:text-sm font-bold text-white">${isAr ? item.qAr : item.qEn}</span>
+            <span id="faqIcon-${idx}" class="mono text-gold text-sm shrink-0">+</span>
+          </button>
+          <div id="faqPanel-${idx}" class="hidden px-5 pb-4 text-xs sm:text-sm text-ash leading-relaxed border-t border-white/[0.06] pt-3">
+            ${isAr ? item.aAr : item.aEn}
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function toggleFaqItem(idx) {
+      const panel = document.getElementById(`faqPanel-${idx}`);
+      const icon = document.getElementById(`faqIcon-${idx}`);
+      const btn = document.getElementById(`faqBtn-${idx}`);
+      if (!panel) return;
+      const opening = panel.classList.contains("hidden");
+      panel.classList.toggle("hidden", !opening);
+      if (icon) icon.textContent = opening ? "−" : "+";
+      if (btn) btn.setAttribute("aria-expanded", String(opening));
+    }
+
+    // =========================================================================
+    // 9. COMMUNITY FORUM LOGIC (SINGLE CLEAN DEFINITIONS FOR CREATE & REPLY)
+    // =========================================================================
+    function renderForumAuthBar() {
+      const bar = document.getElementById("forumAuthBar");
+      if (!bar) return;
+
+      const user = forumState.currentUser;
+      if (user) {
+        bar.innerHTML = `
+          <span class="mono text-[11px] font-semibold px-3 py-1.5 rounded-xl bg-surface border border-white/10 text-white">
+            ${escapeHtml(user.name)} (${user.role === "admin" ? "Admin" : "Member"})
+          </span>
+          <button type="button" onclick="openForumAuthModal('profile')"
+                  class="px-3.5 py-1.5 rounded-xl bg-surface hover:bg-elevated border border-white/15 text-xs font-semibold text-ash hover:text-white transition-colors">
+            Profile &amp; Alerts
+          </button>
+          <button type="button" onclick="logoutForumUser()"
+                  class="px-3.5 py-1.5 rounded-xl bg-obsidian hover:bg-elevated border border-white/15 text-xs font-semibold text-ash hover:text-white transition-colors">
+            Sign Out
+          </button>
+        `;
+      } else {
+        bar.innerHTML = `
+          <button type="button" onclick="openForumAuthModal('login')"
+                  class="px-3.5 py-1.5 rounded-xl bg-surface hover:bg-elevated border border-white/15 text-xs font-semibold text-white transition-colors">
+            Sign In
+          </button>
+          <button type="button" onclick="openForumAuthModal('register')"
+                  class="px-3.5 py-1.5 rounded-xl bg-gold hover:bg-gold-bright text-obsidian text-xs font-bold transition-colors">
+            Create Account
+          </button>
+        `;
+      }
+    }
+
+    function renderForum() {
+      updateForumBackendBadge();
+      renderForumAuthBar();
+      renderForumCategories();
+      populateThreadCategorySelect();
+      renderForumThreads();
+      renderForumActiveThread();
+      if (forumState.moderationOpen) renderModerationBox();
+    }
+
+    function renderForumCategories() {
+      const bar = document.getElementById("forumCategoryBar");
+      if (!bar) return;
+      const cats = ["All", ...forumState.categories];
+      bar.innerHTML = cats.map((cat) => {
+        const active = forumState.activeCategory === cat;
+        return `
+          <button type="button" onclick="setForumCategory('${escapeAttr(cat)}')"
+                  class="px-3 py-1.5 rounded-full text-[11px] font-semibold transition-colors ${
+                    active
+                      ? "bg-gold text-obsidian font-bold"
+                      : "bg-obsidian text-ash hover:text-white border border-white/[0.08]"
+                  }">
+            ${cat === "All" ? "All Discussions" : escapeHtml(cat)}
+          </button>
+        `;
+      }).join("");
+    }
+
+    function setForumCategory(cat) {
+      forumState.activeCategory = cat;
+      persistForum();
+      renderForum();
+    }
+
+    function populateThreadCategorySelect() {
+      const sel = document.getElementById("threadCategory");
+      if (!sel) return;
+      sel.innerHTML = forumState.categories
+        .map((c) => `<option value="${escapeAttr(c)}">${escapeHtml(c)}</option>`)
+        .join("");
+    }
+
+    function openNewThreadBox() {
+      if (!isSupabaseConfigured()) {
+        alert("Supabase is not configured yet. Set SITEUP_CONFIG.supabase.url and anonKey first.");
+        return;
+      }
+      if (!forumState.currentUser || !supabaseSession) {
+        openForumAuthModal("login");
+        return;
+      }
+      forumState.newThreadOpen = true;
+      document.getElementById("newThreadBox").classList.remove("hidden");
+    }
+
+    function closeNewThreadBox() {
+      forumState.newThreadOpen = false;
+      document.getElementById("newThreadBox").classList.add("hidden");
+    }
+
+    // Single authoritative createForumThread() implementation
+    async function createForumThread(e) {
+      e.preventDefault();
+      if (!isSupabaseConfigured()) {
+        alert("Configure Supabase in SITEUP_CONFIG before creating discussions.");
+        return;
+      }
+      if (!forumState.currentUser || !supabaseSession) {
+        openForumAuthModal("login");
+        return;
+      }
+
+      const catName = document.getElementById("threadCategory").value;
+      const title = document.getElementById("threadTitle").value.trim();
+      const body = document.getElementById("threadBody").value.trim();
+      if (!title || !body) return;
+
+      try {
+        const base = sbBaseUrl();
+        const catRes = await fetch(
+          `${base}/rest/v1/forum_categories?name=eq.${encodeURIComponent(catName)}&select=id`,
+          { headers: sbHeaders({}, false) }
+        );
+        const catRows = await catRes.json();
+        const categoryId = Array.isArray(catRows) && catRows[0] ? catRows[0].id : null;
+        if (!categoryId) {
+          throw new Error("Selected forum category not found in database.");
+        }
+
+        const insertRes = await fetch(`${base}/rest/v1/forum_discussions`, {
+          method: "POST",
+          headers: sbHeaders({ Prefer: "return=representation" }, true),
+          body: JSON.stringify({
+            category_id: categoryId,
+            author_id: forumState.currentUser.id,
+            title,
+            body
+          })
+        });
+
+        if (!insertRes.ok) {
+          const errText = await insertRes.text();
+          throw new Error(errText || "Failed to publish discussion.");
+        }
+
+        const createdRows = await insertRes.json();
+        const created = Array.isArray(createdRows) && createdRows[0] ? createdRows[0] : null;
+        if (created && created.id) {
+          forumState.selectedThreadId = created.id;
+        }
+
+        e.target.reset();
+        closeNewThreadBox();
+        await syncForumFromSupabase();
+        await dispatchForumAlert("new_discussion", {
+          discussionId: created ? created.id : null,
+          title,
+          body
+        });
+      } catch (err) {
+        alert(err.message || "Could not create discussion.");
+      }
+    }
+
+    function getFilteredThreads() {
+      const q = ((document.getElementById("forumSearchInput") || {}).value || "").trim().toLowerCase();
+      return forumState.threads.filter((t) => {
+        const matchCat = forumState.activeCategory === "All" || t.category === forumState.activeCategory;
+        const matchQ =
+          !q ||
+          t.title.toLowerCase().includes(q) ||
+          t.body.toLowerCase().includes(q) ||
+          t.authorName.toLowerCase().includes(q) ||
+          t.category.toLowerCase().includes(q);
+        return matchCat && matchQ;
+      });
+    }
+
+    function renderForumThreads() {
+      const listEl = document.getElementById("forumThreadsList");
+      if (!listEl) return;
+      const threads = getFilteredThreads();
+
+      if (!threads.length) {
+        listEl.innerHTML = `<div class="surface-card rounded-2xl p-6 text-xs text-ash text-center">No discussions match the current filter.</div>`;
+        return;
+      }
+
+      if (!threads.some((t) => t.id === forumState.selectedThreadId)) {
+        forumState.selectedThreadId = threads[0].id;
+      }
+
+      listEl.innerHTML = threads.map((t) => {
+        const selected = t.id === forumState.selectedThreadId;
+        const replyCount = (t.replies || []).length;
+        return `
+          <div onclick="selectForumThread('${t.id}')"
+               class="cursor-pointer rounded-2xl p-4 border transition-colors space-y-2 ${
+                 selected
+                   ? "bg-card border-gold/60"
+                   : "bg-surface/80 hover:bg-card border-white/[0.08]"
+               }">
+            <div class="flex items-center justify-between gap-2 text-[10px]">
+              <span class="mono font-semibold text-gold">${escapeHtml(t.category)}</span>
+              <span class="mono text-ash">${t.date}</span>
+            </div>
+            <h3 class="text-sm font-bold text-white leading-snug">${escapeHtml(t.title)}</h3>
+            <div class="flex items-center justify-between text-[11px] text-ash pt-1">
+              <span>${escapeHtml(t.authorName)}</span>
+              <span class="mono">${replyCount} ${replyCount === 1 ? "reply" : "replies"}</span>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function selectForumThread(id) {
+      forumState.selectedThreadId = id;
+      persistForum();
+      renderForumThreads();
+      renderForumActiveThread();
+    }
+
+    function renderForumActiveThread() {
+      const box = document.getElementById("forumActiveThread");
+      if (!box) return;
+      const threads = getFilteredThreads();
+      const thread = threads.find((t) => t.id === forumState.selectedThreadId) || threads[0];
+
+      if (!thread) {
+        box.innerHTML = `<p class="text-xs text-ash">Select or create a discussion to read replies.</p>`;
+        return;
+      }
+
+      const canDeleteOwn =
+        forumState.currentUser &&
+        (forumState.currentUser.id === thread.authorId || forumState.currentUser.role === "admin");
+
+      box.innerHTML = `
+        <div class="space-y-3 border-b border-white/[0.08] pb-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 text-[11px]">
+            <span class="mono font-semibold text-gold">${escapeHtml(thread.category)}</span>
+            <span class="mono text-ash">Posted ${thread.date} by ${escapeHtml(thread.authorName)}</span>
+          </div>
+          <h3 class="text-xl font-bold text-white">${escapeHtml(thread.title)}</h3>
+          <p class="text-xs sm:text-sm text-ash leading-relaxed whitespace-pre-line">${escapeHtml(thread.body)}</p>
+
+          <div class="flex flex-wrap items-center gap-3 pt-1 text-xs">
+            <button type="button" onclick="reportForumItem('${thread.id}', null)" class="text-ash hover:text-amber-400 underline">
+              ${thread.reported ? "Reported for Review" : "Report Discussion"}
+            </button>
+            ${
+              canDeleteOwn
+                ? `<button type="button" onclick="deleteForumThread('${thread.id}')" class="text-rose-400 hover:underline">Delete Discussion</button>`
+                : ""
+            }
+          </div>
+        </div>
+
+        <div class="space-y-3">
+          <h4 class="mono text-[11px] font-semibold uppercase tracking-wider text-ash">
+            Replies (${(thread.replies || []).length})
+          </h4>
+          ${
+            (thread.replies || []).length
+              ? thread.replies
+                  .map((r) => {
+                    const canDeleteReply =
+                      forumState.currentUser &&
+                      (forumState.currentUser.id === r.authorId || forumState.currentUser.role === "admin");
+                    return `
+                <div class="bg-obsidian/90 border border-white/[0.07] rounded-xl p-3.5 space-y-1.5 text-xs">
+                  <div class="flex items-center justify-between text-[11px]">
+                    <span class="font-bold text-white">${escapeHtml(r.authorName)}</span>
+                    <span class="mono text-ash">${r.date}</span>
+                  </div>
+                  <p class="text-ash leading-relaxed">${escapeHtml(r.text)}</p>
+                  <div class="flex items-center gap-3 pt-0.5">
+                    <button type="button" onclick="reportForumItem('${thread.id}', '${r.id}')" class="text-[11px] text-ash hover:text-amber-400 underline">
+                      ${r.reported ? "Reported" : "Report Reply"}
+                    </button>
+                    ${
+                      canDeleteReply
+                        ? `<button type="button" onclick="modDeleteReply('${thread.id}', '${r.id}')" class="text-[11px] text-rose-400 hover:underline">Delete Reply</button>`
+                        : ""
+                    }
+                  </div>
+                </div>
+              `;
+                  })
+                  .join("")
+              : `<p class="text-xs text-ash">No replies yet.</p>`
+          }
+        </div>
+
+        <form onsubmit="addForumReply(event, '${thread.id}')" class="pt-3 border-t border-white/[0.08] space-y-2.5 text-xs">
+          <label class="block text-ash font-medium">Write a Reply</label>
+          <textarea id="replyText-${thread.id}" rows="2" required maxlength="2500"
+                    placeholder="${forumState.currentUser ? "Add your reply..." : "Sign in via Supabase Auth to post a reply..."}"
+                    class="w-full px-3.5 py-2 rounded-xl bg-obsidian border border-white/10 text-white focus:outline-none focus:border-gold"></textarea>
+          <button type="submit" class="px-4 py-2 rounded-xl bg-gold hover:bg-gold-bright text-obsidian font-bold">
+            Post Reply
+          </button>
+        </form>
+      `;
+    }
+
+    // Single authoritative addForumReply() implementation
+    async function addForumReply(e, threadId) {
+      e.preventDefault();
+      if (!isSupabaseConfigured()) {
+        alert("Configure Supabase in SITEUP_CONFIG before posting replies.");
+        return;
+      }
+      if (!forumState.currentUser || !supabaseSession) {
+        openForumAuthModal("login");
+        return;
+      }
+
+      const inp = document.getElementById(`replyText-${threadId}`);
+      const text = (inp ? inp.value : "").trim();
+      if (!text) return;
+
+      try {
+        const res = await fetch(`${sbBaseUrl()}/rest/v1/forum_replies`, {
+          method: "POST",
+          headers: sbHeaders({ Prefer: "return=representation" }, true),
+          body: JSON.stringify({
+            discussion_id: threadId,
+            author_id: forumState.currentUser.id,
+            body: text
+          })
+        });
+        if (!res.ok) {
+          const errText = await res.text();
+          throw new Error(errText || "Failed to post reply.");
+        }
+
+        if (inp) inp.value = "";
+        await syncForumFromSupabase();
+        await dispatchForumAlert("new_reply", { discussionId: threadId, body: text });
+      } catch (err) {
+        alert(err.message || "Could not post reply.");
+      }
+    }
+
+    async function reportForumItem(threadId, replyId) {
+      if (!isSupabaseConfigured()) {
+        alert("Configure Supabase in SITEUP_CONFIG to store content reports.");
+        return;
+      }
+      if (!forumState.currentUser || !supabaseSession) {
+        openForumAuthModal("login");
+        return;
+      }
+
+      try {
+        const payload = replyId
+          ? {
+              reporter_id: forumState.currentUser.id,
+              target_type: "reply",
+              discussion_id: threadId,
+              reply_id: replyId,
+              reason: "Reported by member for moderator review"
+            }
+          : {
+              reporter_id: forumState.currentUser.id,
+              target_type: "discussion",
+              discussion_id: threadId,
+              reason: "Reported by member for moderator review"
+            };
+
+        const res = await fetch(`${sbBaseUrl()}/rest/v1/content_reports`, {
+          method: "POST",
+          headers: sbHeaders({ Prefer: "return=representation" }, true),
+          body: JSON.stringify(payload)
+        });
+        if (!res.ok) {
+          const errText = await res.text();
+          throw new Error(errText || "Could not submit report.");
+        }
+
+        await syncForumFromSupabase();
+        await dispatchForumAlert("content_reported", {
+          discussionId: threadId,
+          replyId: replyId || null,
+          reason: payload.reason
+        });
+        alert("Report submitted to the moderator queue.");
+      } catch (err) {
+        alert(err.message || "Failed to report content.");
+      }
+    }
+
+    async function deleteForumThread(threadId) {
+      if (!isSupabaseConfigured() || !supabaseSession) return;
+      try {
+        const res = await fetch(`${sbBaseUrl()}/rest/v1/forum_discussions?id=eq.${encodeURIComponent(threadId)}`, {
+          method: "DELETE",
+          headers: sbHeaders({ Prefer: "return=minimal" }, true)
+        });
+        if (!res.ok) {
+          const errText = await res.text();
+          throw new Error(errText || "Delete rejected by server policy.");
+        }
+        if (forumState.selectedThreadId === threadId) {
+          forumState.selectedThreadId = null;
+        }
+        await syncForumFromSupabase();
+      } catch (err) {
+        alert(err.message || "Unable to delete discussion.");
+      }
+    }
+
+    function toggleModerationPanel() {
+      forumState.moderationOpen = !forumState.moderationOpen;
+      persistForum();
+      const box = document.getElementById("moderationBox");
+      if (!forumState.moderationOpen) {
+        box.classList.add("hidden");
+        return;
+      }
+      box.classList.remove("hidden");
+      renderModerationBox();
+    }
+
+    function renderModerationBox() {
+      const box = document.getElementById("moderationBox");
+      if (!box) return;
+      const isAdmin = forumState.currentUser && forumState.currentUser.role === "admin";
+
+      if (!isAdmin) {
+        box.innerHTML = `
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="space-y-1 text-xs">
+              <p class="mono text-[10px] uppercase tracking-wider text-gold">SERVER-VERIFIED ADMINISTRATOR ROLE REQUIRED</p>
+              <h3 class="text-base font-bold text-white">Administrator Moderation Dashboard</h3>
+              <p class="text-ash">Moderation controls are enforced via Supabase Auth and Row Level Security for accounts with <code class="mono text-white">profiles.role = 'admin'</code>. No default admin credentials exist in frontend code.</p>
+            </div>
+            <button type="button" onclick="openForumAuthModal('login')" class="px-4 py-2 rounded-xl bg-gold hover:bg-gold-bright text-obsidian text-xs font-bold shrink-0">
+              Sign In to Account
+            </button>
+          </div>
+        `;
+        return;
+      }
+
+      const reportedThreads = forumState.threads.filter((t) => t.reported);
+      const reportedReplies = [];
+      forumState.threads.forEach((t) => {
+        (t.replies || []).forEach((r) => {
+          if (r.reported) reportedReplies.push({ thread: t, reply: r });
+        });
+      });
+
+      box.innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/[0.08] pb-3">
+          <div>
+            <span class="mono text-[10px] uppercase tracking-wider text-gold">ADMINISTRATOR MODERATION</span>
+            <h3 class="text-lg font-bold text-white">Manage Discussions, Categories & Reports</h3>
+          </div>
+          <button type="button" onclick="toggleModerationPanel()" class="text-xs text-ash hover:text-white">Close</button>
+        </div>
+
+        <!-- Category Manager -->
+        <form onsubmit="modAddCategory(event)" class="flex flex-wrap gap-2 text-xs">
+          <input type="text" id="modNewCatName" required placeholder="New category name..."
+                 class="px-3.5 py-2 rounded-xl bg-obsidian border border-white/10 text-white focus:outline-none focus:border-gold" />
+          <button type="submit" class="px-4 py-2 rounded-xl bg-gold text-obsidian font-bold">Create Category</button>
+        </form>
+
+        <div class="flex flex-wrap gap-2 text-xs">
+          ${forumState.categories
+            .map(
+              (c) => `
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-obsidian border border-white/10 text-ash">
+              ${escapeHtml(c)}
+              ${
+                forumState.categories.length > 1
+                  ? `<button type="button" onclick="modRemoveCategory('${escapeAttr(c)}')" class="text-rose-400 hover:text-rose-300 font-bold">✕</button>`
+                  : ""
+              }
+            </span>
+          `
+            )
+            .join("")}
+        </div>
+
+        <!-- Reported Items -->
+        <div class="space-y-2 text-xs">
+          <h4 class="font-bold text-white">Open Reported Content (${reportedThreads.length + reportedReplies.length})</h4>
+          ${
+            reportedThreads.length === 0 && reportedReplies.length === 0
+              ? `<p class="text-ash">No open reports.</p>`
+              : `
+            ${reportedThreads
+              .map(
+                (t) => `
+              <div class="bg-obsidian border border-amber-500/30 rounded-xl p-3 flex flex-wrap items-center justify-between gap-2">
+                <div><strong class="text-white">Discussion:</strong> ${escapeHtml(t.title)} <span class="text-ash">by ${escapeHtml(t.authorName)}</span></div>
+                <div class="flex gap-2">
+                  <button type="button" onclick="modClearReport('${t.id}', null)" class="px-2.5 py-1 rounded bg-white/10 text-white">Clear Report</button>
+                  <button type="button" onclick="deleteForumThread('${t.id}')" class="px-2.5 py-1 rounded bg-rose-500/20 text-rose-300 font-bold">Delete Discussion</button>
+                </div>
+              </div>
+            `
+              )
+              .join("")}
+            ${reportedReplies
+              .map(
+                ({ thread, reply }) => `
+              <div class="bg-obsidian border border-amber-500/30 rounded-xl p-3 flex flex-wrap items-center justify-between gap-2">
+                <div><strong class="text-white">Reply in "${escapeHtml(thread.title)}":</strong> ${escapeHtml(reply.text)}</div>
+                <div class="flex gap-2">
+                  <button type="button" onclick="modClearReport('${thread.id}', '${reply.id}')" class="px-2.5 py-1 rounded bg-white/10 text-white">Clear Report</button>
+                  <button type="button" onclick="modDeleteReply('${thread.id}', '${reply.id}')" class="px-2.5 py-1 rounded bg-rose-500/20 text-rose-300 font-bold">Delete Reply</button>
+                </div>
+              </div>
+            `
+              )
+              .join("")}
+          `
+          }
+        </div>
+
+        <!-- All Discussions Quick Remove -->
+        <div class="space-y-2 text-xs">
+          <h4 class="font-bold text-white">All Discussions (${forumState.threads.length})</h4>
+          ${forumState.threads
+            .map(
+              (t) => `
+            <div class="bg-obsidian border border-white/[0.07] rounded-xl p-3 flex items-center justify-between gap-2">
+              <span class="text-white font-medium truncate">${escapeHtml(t.title)} <span class="text-ash mono">(${escapeHtml(t.category)})</span></span>
+              <button type="button" onclick="deleteForumThread('${t.id}')" class="px-2.5 py-1 rounded bg-rose-500/15 text-rose-300 font-semibold shrink-0">Delete</button>
+            </div>
+          `
+            )
+            .join("")}
+        </div>
+      `;
+    }
+
+    async function modAddCategory(e) {
+      e.preventDefault();
+      if (!isSupabaseConfigured() || !supabaseSession) return;
+      const name = document.getElementById("modNewCatName").value.trim();
+      if (!name) return;
+
+      try {
+        const res = await fetch(`${sbBaseUrl()}/rest/v1/forum_categories`, {
+          method: "POST",
+          headers: sbHeaders({ Prefer: "return=representation" }, true),
+          body: JSON.stringify({ name, sort_order: forumState.categories.length + 1 })
+        });
+        if (!res.ok) throw new Error(await res.text());
+        e.target.reset();
+        await syncForumFromSupabase();
+        await dispatchForumAlert("moderation_action", { title: "Category Created", body: name });
+      } catch (err) {
+        alert(err.message || "Could not create category.");
+      }
+    }
+
+    async function modRemoveCategory(cat) {
+      if (!isSupabaseConfigured() || !supabaseSession || forumState.categories.length <= 1) return;
+      try {
+        const res = await fetch(`${sbBaseUrl()}/rest/v1/forum_categories?name=eq.${encodeURIComponent(cat)}`, {
+          method: "DELETE",
+          headers: sbHeaders({ Prefer: "return=minimal" }, true)
+        });
+        if (!res.ok) throw new Error(await res.text());
+        if (forumState.activeCategory === cat) forumState.activeCategory = "All";
+        await syncForumFromSupabase();
+        await dispatchForumAlert("moderation_action", { title: "Category Removed", body: cat });
+      } catch (err) {
+        alert(err.message || "Could not remove category.");
+      }
+    }
+
+    async function modClearReport(threadId, replyId) {
+      if (!isSupabaseConfigured() || !supabaseSession) return;
+      try {
+        const filter = replyId
+          ? `target_type=eq.reply&reply_id=eq.${encodeURIComponent(replyId)}&status=eq.open`
+          : `target_type=eq.discussion&discussion_id=eq.${encodeURIComponent(threadId)}&status=eq.open`;
+
+        const res = await fetch(`${sbBaseUrl()}/rest/v1/content_reports?${filter}`, {
+          method: "PATCH",
+          headers: sbHeaders({ Prefer: "return=minimal" }, true),
+          body: JSON.stringify({ status: "cleared" })
+        });
+        if (!res.ok) throw new Error(await res.text());
+        await syncForumFromSupabase();
+      } catch (err) {
+        alert(err.message || "Could not clear report.");
+      }
+    }
+
+    async function modDeleteReply(threadId, replyId) {
+      if (!isSupabaseConfigured() || !supabaseSession) return;
+      try {
+        const res = await fetch(`${sbBaseUrl()}/rest/v1/forum_replies?id=eq.${encodeURIComponent(replyId)}`, {
+          method: "DELETE",
+          headers: sbHeaders({ Prefer: "return=minimal" }, true)
+        });
+        if (!res.ok) throw new Error(await res.text());
+        await syncForumFromSupabase();
+      } catch (err) {
+        alert(err.message || "Could not delete reply.");
+      }
+    }
+
+    // Supabase Auth Registration / Login / Password Reset / Profile Modal
+    function openForumAuthModal(mode) {
+      const body = document.getElementById("forumAuthBody");
+      const user = forumState.currentUser;
+
+      if (!isSupabaseConfigured()) {
+        body.innerHTML = `
+          <div class="flex items-center justify-between border-b border-white/[0.08] pb-3">
+            <h3 class="text-lg font-bold text-white">Supabase Auth Not Configured</h3>
+            <button type="button" onclick="closeForumAuthModal()" class="w-8 h-8 rounded-full bg-white/[0.06] text-ash hover:text-white text-xs font-bold">✕</button>
+          </div>
+          <p class="text-xs text-ash leading-relaxed">
+            Set <code class="mono text-white">SITEUP_CONFIG.supabase.url</code> and <code class="mono text-white">SITEUP_CONFIG.supabase.anonKey</code> (publishable anon key only) in <code class="mono text-white">index.html</code> and run <code class="mono text-white">supabase_schema.sql</code> in Supabase to enable real registration, login, sessions, password reset, and moderation.
+          </p>
+        `;
+        document.getElementById("forumAuthModal").classList.remove("hidden");
+        return;
+      }
+
+      if (mode === "profile" && user) {
+        body.innerHTML = `
+          <div class="flex items-center justify-between border-b border-white/[0.08] pb-3">
+            <h3 class="text-lg font-bold text-white">Profile &amp; Notification Preferences</h3>
+            <button type="button" onclick="closeForumAuthModal()" class="w-8 h-8 rounded-full bg-white/[0.06] text-ash hover:text-white text-xs font-bold">✕</button>
+          </div>
+          <form onsubmit="handleProfileSave(event)" class="space-y-3 text-xs">
+            <div>
+              <label class="block text-ash font-medium mb-1">Display Name</label>
+              <input type="text" id="profDisplayName" required value="${escapeAttr(user.name)}" class="w-full px-3 py-2 rounded-xl bg-obsidian border border-white/10 text-white" />
+            </div>
+            <p class="text-ash"><strong class="text-white">Email:</strong> ${escapeHtml(user.email)}</p>
+            <p class="text-ash"><strong class="text-white">Role:</strong> ${user.role === "admin" ? "admin" : "member"}</p>
+            <label class="flex items-center gap-2 text-ash cursor-pointer pt-1">
+              <input type="checkbox" id="prefReplyNotify" ${user.notifyReplies !== false ? "checked" : ""} class="accent-gold" />
+              <span>Email me when someone replies to my discussions</span>
+            </label>
+            <button type="submit" class="w-full py-2.5 rounded-xl bg-gold text-obsidian font-bold">Save Preferences</button>
+          </form>
+        `;
+      } else if (mode === "reset") {
+        body.innerHTML = `
+          <div class="flex items-center justify-between border-b border-white/[0.08] pb-3">
+            <h3 class="text-lg font-bold text-white">Reset Password</h3>
+            <button type="button" onclick="closeForumAuthModal()" class="w-8 h-8 rounded-full bg-white/[0.06] text-ash hover:text-white text-xs font-bold">✕</button>
+          </div>
+          <form onsubmit="handlePasswordReset(event)" class="space-y-3 text-xs">
+            <div>
+              <label class="block text-ash font-medium mb-1">Account Email *</label>
+              <input type="email" id="resetEmail" required placeholder="you@example.com" class="w-full px-3 py-2 rounded-xl bg-obsidian border border-white/10 text-white" />
+            </div>
+            <button type="submit" class="w-full py-2.5 rounded-xl bg-gold text-obsidian font-bold">Send Reset Email</button>
+          </form>
+        `;
+      } else if (mode === "register") {
+        body.innerHTML = `
+          <div class="flex items-center justify-between border-b border-white/[0.08] pb-3">
+            <h3 class="text-lg font-bold text-white">Create Forum Account</h3>
+            <button type="button" onclick="closeForumAuthModal()" class="w-8 h-8 rounded-full bg-white/[0.06] text-ash hover:text-white text-xs font-bold">✕</button>
+          </div>
+          <form onsubmit="handleForumRegister(event)" class="space-y-3 text-xs">
+            <div>
+              <label class="block text-ash font-medium mb-1">Display Name *</label>
+              <input type="text" id="regName" required placeholder="Your name" class="w-full px-3 py-2 rounded-xl bg-obsidian border border-white/10 text-white" />
+            </div>
+            <div>
+              <label class="block text-ash font-medium mb-1">Email *</label>
+              <input type="email" id="regEmail" required placeholder="you@example.com" class="w-full px-3 py-2 rounded-xl bg-obsidian border border-white/10 text-white" />
+            </div>
+            <div>
+              <label class="block text-ash font-medium mb-1">Password *</label>
+              <input type="password" id="regPass" required minlength="8" placeholder="At least 8 characters" class="w-full px-3 py-2 rounded-xl bg-obsidian border border-white/10 text-white" />
+            </div>
+            <button type="submit" class="w-full py-2.5 rounded-xl bg-gold text-obsidian font-bold">Register</button>
+          </form>
+        `;
+      } else {
+        body.innerHTML = `
+          <div class="flex items-center justify-between border-b border-white/[0.08] pb-3">
+            <h3 class="text-lg font-bold text-white">Sign In to Forum</h3>
+            <button type="button" onclick="closeForumAuthModal()" class="w-8 h-8 rounded-full bg-white/[0.06] text-ash hover:text-white text-xs font-bold">✕</button>
+          </div>
+          <form onsubmit="handleForumLogin(event)" class="space-y-3 text-xs">
+            <div>
+              <label class="block text-ash font-medium mb-1">Email *</label>
+              <input type="email" id="loginEmail" required placeholder="you@example.com" class="w-full px-3 py-2 rounded-xl bg-obsidian border border-white/10 text-white" />
+            </div>
+            <div>
+              <label class="block text-ash font-medium mb-1">Password *</label>
+              <input type="password" id="loginPass" required placeholder="Password" class="w-full px-3 py-2 rounded-xl bg-obsidian border border-white/10 text-white" />
+            </div>
+            <button type="submit" class="w-full py-2.5 rounded-xl bg-gold text-obsidian font-bold">Sign In</button>
+            <div class="flex items-center justify-between pt-1">
+              <button type="button" onclick="openForumAuthModal('reset')" class="text-ash hover:text-white underline">Forgot password?</button>
+              <button type="button" onclick="openForumAuthModal('register')" class="text-gold hover:underline">Need an account?</button>
+            </div>
+          </form>
+        `;
+      }
+
+      document.getElementById("forumAuthModal").classList.remove("hidden");
+    }
+
+    function closeForumAuthModal() {
+      document.getElementById("forumAuthModal").classList.add("hidden");
+    }
+
+    async function handleForumRegister(e) {
+      e.preventDefault();
+      if (!isSupabaseConfigured()) return;
+      const displayName = document.getElementById("regName").value.trim();
+      const email = document.getElementById("regEmail").value.trim();
+      const password = document.getElementById("regPass").value;
+
+      try {
+        const res = await fetch(`${sbBaseUrl()}/auth/v1/signup`, {
+          method: "POST",
+          headers: sbHeaders({}, false),
+          body: JSON.stringify({
+            email,
+            password,
+            data: { display_name: displayName }
+          })
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          throw new Error(data.msg || data.error_description || "Registration failed.");
+        }
+
+        if (data.session && data.session.access_token) {
+          supabaseSession = data.session;
+          safeWrite("siteup_sb_session", supabaseSession);
+          await syncForumFromSupabase();
+          closeForumAuthModal();
+        } else {
+          closeForumAuthModal();
+          alert("Registration submitted. Check your inbox to verify your email address, then sign in.");
+        }
+      } catch (err) {
+        alert(err.message || "Could not register account.");
+      }
+    }
+
+    async function handleForumLogin(e) {
+      e.preventDefault();
+      if (!isSupabaseConfigured()) return;
+      const email = document.getElementById("loginEmail").value.trim();
+      const password = document.getElementById("loginPass").value;
+
+      try {
+        const res = await fetch(`${sbBaseUrl()}/auth/v1/token?grant_type=password`, {
+          method: "POST",
+          headers: sbHeaders({}, false),
+          body: JSON.stringify({ email, password })
+        });
+        const data = await res.json();
+        if (!res.ok || !data.access_token) {
+          throw new Error(data.error_description || data.msg || "Invalid email or password.");
+        }
+
+        supabaseSession = data;
+        safeWrite("siteup_sb_session", supabaseSession);
+        await syncForumFromSupabase();
+        closeForumAuthModal();
+        renderForum();
+      } catch (err) {
+        alert(err.message || "Sign-in failed.");
+      }
+    }
+
+    async function handlePasswordReset(e) {
+      e.preventDefault();
+      if (!isSupabaseConfigured()) return;
+      const email = document.getElementById("resetEmail").value.trim();
+      try {
+        const res = await fetch(`${sbBaseUrl()}/auth/v1/recover`, {
+          method: "POST",
+          headers: sbHeaders({}, false),
+          body: JSON.stringify({ email })
+        });
+        if (!res.ok) throw new Error(await res.text());
+        closeForumAuthModal();
+        alert("Password reset email sent if an account exists for that address.");
+      } catch (err) {
+        alert(err.message || "Unable to send password reset email.");
+      }
+    }
+
+    async function handleProfileSave(e) {
+      e.preventDefault();
+      if (!isSupabaseConfigured() || !supabaseSession || !forumState.currentUser) return;
+      const displayName = document.getElementById("profDisplayName").value.trim();
+      const notifyReplies = Boolean(document.getElementById("prefReplyNotify").checked);
+      const uid = forumState.currentUser.id;
+
+      try {
+        const pRes = await fetch(`${sbBaseUrl()}/rest/v1/profiles?id=eq.${encodeURIComponent(uid)}`, {
+          method: "PATCH",
+          headers: sbHeaders({ Prefer: "return=minimal" }, true),
+          body: JSON.stringify({ display_name: displayName, notify_on_replies: notifyReplies })
+        });
+        if (!pRes.ok) throw new Error(await pRes.text());
+
+        await fetch(`${sbBaseUrl()}/rest/v1/user_notification_preferences?user_id=eq.${encodeURIComponent(uid)}`, {
+          method: "PATCH",
+          headers: sbHeaders({ Prefer: "return=minimal" }, true),
+          body: JSON.stringify({ reply_notifications: notifyReplies })
+        });
+
+        await syncForumFromSupabase();
+        closeForumAuthModal();
+      } catch (err) {
+        alert(err.message || "Could not update profile.");
+      }
+    }
+
+    async function logoutForumUser() {
+      if (isSupabaseConfigured() && supabaseSession && supabaseSession.access_token) {
+        try {
+          await fetch(`${sbBaseUrl()}/auth/v1/logout`, {
+            method: "POST",
+            headers: sbHeaders({}, true)
+          });
+        } catch (err) {
+          // Proceed with clearing local session token
+        }
+      }
+      supabaseSession = null;
+      forumState.currentUser = null;
+      forumState.moderationOpen = false;
+      safeWrite("siteup_sb_session", null);
+      persistForum();
+      renderForum();
+    }
+
+    // =========================================================================
+    // 10. INQUIRY MODAL & FORM SUBMISSION (4siteup@gmail.com)
+    // =========================================================================
+    function openInquiryModal(preselectedService = null) {
+      const sel = document.getElementById("mod_service");
+      if (sel && preselectedService) {
+        sel.value = preselectedService;
+      }
+      const statusEl = document.getElementById("modalFormStatus");
+      if (statusEl) {
+        statusEl.classList.add("hidden");
+        statusEl.innerHTML = "";
+      }
+      document.getElementById("inquiryModal").classList.remove("hidden");
+    }
+
+    function closeInquiryModal() {
+      document.getElementById("inquiryModal").classList.add("hidden");
+    }
+
+    async function handleInquirySubmit(e, source) {
+      e.preventDefault();
+      const prefix = source === "modal" ? "mod_" : "main_";
+      const statusBox = document.getElementById(source === "modal" ? "modalFormStatus" : "mainFormStatus");
+
+      const trapEl = document.getElementById(`${prefix}websiteTrap`);
+      if (trapEl && trapEl.value.trim()) {
+        return;
+      }
+
+      const name = (document.getElementById(`${prefix}name`).value || "").trim();
+      const email = (document.getElementById(`${prefix}email`).value || "").trim();
+      const business = (document.getElementById(`${prefix}business`).value || "").trim();
+      const service = (document.getElementById(`${prefix}service`).value || "").trim();
+      const featuresEl = document.getElementById(`${prefix}features`);
+      const desiredFeatures = featuresEl ? featuresEl.value.trim() : "";
+      const bizDescEl = document.getElementById(`${prefix}what_business_does`);
+      const businessDescription = bizDescEl ? bizDescEl.value.trim() : "";
+      const description = (document.getElementById(`${prefix}description`).value || "").trim();
+      const extra = (document.getElementById(`${prefix}extra`).value || "").trim();
+
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!name || !emailRegex.test(email) || !description) {
+        statusBox.className = "rounded-xl p-3.5 text-xs border bg-rose-500/10 border-rose-500/30 text-rose-200 space-y-1";
+        statusBox.innerHTML = "<p class='font-bold'>Please complete your full name, a valid email address, and a project description.</p>";
+        statusBox.classList.remove("hidden");
+        return;
+      }
+
+      const endpoint = String(SITEUP_CONFIG.inquiryBackendEndpoint || "").trim();
+      if (!endpoint) {
+        statusBox.className = "rounded-xl p-3.5 text-xs border bg-amber-500/10 border-amber-500/35 text-amber-100 space-y-1.5";
+        statusBox.innerHTML = `
+          <p class="font-bold text-gold">Backend email endpoint not configured yet.</p>
+          <p class="text-ash leading-relaxed">
+            Set <code class="mono text-white">SITEUP_CONFIG.inquiryBackendEndpoint</code> to your deployed server endpoint (such as <code class="mono text-white">/api/inquiry</code>) so submissions are delivered to <strong class="text-white">4siteup@gmail.com</strong> with server-side credentials. You can also email <a href="mailto:4siteup@gmail.com" class="underline text-white">4siteup@gmail.com</a> directly.
+          </p>
+        `;
+        statusBox.classList.remove("hidden");
+        return;
+      }
+
+      statusBox.className = "rounded-xl p-3.5 text-xs border bg-white/[0.04] border-white/15 text-ash";
+      statusBox.innerHTML = "<p>Sending inquiry to 4siteup@gmail.com...</p>";
+      statusBox.classList.remove("hidden");
+
+      try {
+        const res = await fetch(endpoint, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            name,
+            email,
+            business,
+            service,
+            businessDescription,
+            desiredFeatures,
+            description,
+            extra
+          })
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) {
+          throw new Error(data.error || "Delivery failed on backend.");
+        }
+
+        statusBox.className = "rounded-xl p-3.5 text-xs border bg-emerald-500/10 border-emerald-500/30 text-emerald-200 space-y-1";
+        statusBox.innerHTML = `<p class="font-bold">Inquiry delivered to ${SITEUP_CONFIG.email}.</p>`;
+        e.target.reset();
+      } catch (err) {
+        statusBox.className = "rounded-xl p-3.5 text-xs border bg-rose-500/10 border-rose-500/30 text-rose-200 space-y-1";
+        statusBox.innerHTML = `
+          <p class="font-bold">Could not deliver inquiry.</p>
+          <p>${escapeHtml(err.message || "Please try again or email 4siteup@gmail.com directly.")}</p>
+        `;
+      }
+    }
+
+    // =========================================================================
+    // 11. UTILITIES, SPOTLIGHT, REVEAL OBSERVER & INIT
+    // =========================================================================
+    function trackCardSpotlight(e, el) {
+      const rect = el.getBoundingClientRect();
+      el.style.setProperty("--mx", `${e.clientX - rect.left}px`);
+      el.style.setProperty("--my", `${e.clientY - rect.top}px`);
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function escapeAttr(str) {
+      return String(str || "").replace(/'/g, "&#39;").replace(/"/g, "&quot;");
+    }
+
+    function runRevealObserver() {
+      if (!("IntersectionObserver" in window)) {
+        document.querySelectorAll(".reveal").forEach((el) => el.classList.add("is-visible"));
+        return;
+      }
+      const obs = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              obs.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.06 }
+      );
+      document.querySelectorAll(".reveal").forEach((el) => obs.observe(el));
+    }
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        closeInquiryModal();
+        closeForumAuthModal();
+        closeMobileNav();
+      }
+    });
+
+    window.addEventListener("DOMContentLoaded", () => {
+      applyLanguage(currentLang);
+      syncForumFromSupabase();
+      setTimeout(runRevealObserver, 40);
+    });
+  </script>
+</body>
+</html>
